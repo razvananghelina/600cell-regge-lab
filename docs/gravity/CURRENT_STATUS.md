@@ -45,7 +45,7 @@ nonzero cannot be deleted to manufacture the missing physical phase space.
 The current coarse action therefore supplies a mathematically valid
 symplectic evolution but not an exact GR-like gauge reduction.
 
-The canonical nested-carrier feasibility gate has now passed:
+The canonical nested-carrier feasibility gate first passed on `K0 -> K1`:
 
 ```text
 NESTED_TANGENTIAL_VERTEX_CARRIER_DERIVED
@@ -69,12 +69,31 @@ This is **DERIVED COMPUTATIONAL / STRUCTURAL INFRASTRUCTURE**, not restored
 gauge.  It transports neither normal/lapse displacements nor momenta; the
 existing five-parameter inverse cotangent ambiguity remains.
 
-The audit then exposed a missing link: the coarse no-go lives on the original
-120-vertex `K600`, while this accepted map starts at `K0=P(sd K600)`.  The
-active preregistered test is now the normalized-face prolongation
-`K600 -> K0` and its composition with `K0 -> K1`.  Only if that exact source
-left inverse passes may the route formulate a matched on-shell background.
-No refined Hessian is licensed before both gates.
+The subsequent preregistered source-link test has now also passed twice with
+a byte-identical artifact:
+
+```text
+COMPLETE_K600_K0_K1_TANGENTIAL_CHAIN_DERIVED
+14/14 PASS.
+```
+
+Artifact SHA-256:
+
+```text
+d1b5439d76d6271cb92859262e6497a003b4f0fdb37bd4f7346af3bbd04f62a9
+```
+
+The normalized projected-face map supplies the missing `K600 -> K0` link,
+and composition with the accepted midpoint map supplies `K600 -> K1`.
+Singleton restrictions prove exact rank `360` at both levels; all `17040`
+K0 and `134880` K1 edge derivatives pass, together with both `O(4)` classes.
+
+This closes the spatial configuration-alignment gap only.  The active gate is
+now a level-matched on-shell background and conserved-matter normalization.
+The static equations already select slightly different masses at fixed
+physical volume across finite levels, so equal radius, equal mass and exact
+stationarity cannot be assumed together.  No refined Hessian is licensed
+until that normalization is derived and frozen.
 
 The repository's stationary refined `H4` constrained response is a method
 control, not that family: it uses one barycentric level, `tau0=0.0102`,

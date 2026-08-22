@@ -44,7 +44,7 @@
     {"source": "F-ACTION", "target": "S-SCALE-NOGO", "provides": "the complete classical action whose global scaling covariance is proved"},
     {"source": "NH-SECOND-TANGENT", "target": "P-CONSTRAINT-QUOTIENT", "provides": "the two complete pre-Legendre systems and their regular local canonical maps"},
     {"source": "P-CONSTRAINT-QUOTIENT", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the original K600 coarse no-go and the weak pseudo-constraint directions that a refinement family must track"},
-    {"source": "CTRL-NESTED-TANGENTIAL-CARRIER", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the canonical K0-to-K1 tangential prolongation and exact old-vertex left inverse"},
+    {"source": "CTRL-NESTED-TANGENTIAL-CARRIER", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the canonical complete K600-to-K0-to-K1 tangential configuration chain, including exact source left inverses and the full K0-to-K1 prolongation"},
     {"source": "NH-SECOND-TANGENT", "target": "P-WAVES", "provides": "two consecutive regular current-branch tangent maps from which the current three-slice Jacobi coefficients can be derived without fitting"},
     {"source": "P-WAVES", "target": "P-C", "provides": "temporal kinetic and spatial stiffness coefficients on common candidate propagation sectors"},
     {"source": "R-FRIEDMANN", "target": "P-CONTINUUM-LIMIT", "provides": "an explicit three-level spatial refinement family and its target-free homogeneous convergence data"},
@@ -548,14 +548,15 @@
     },
     {
       "id": "CTRL-NESTED-TANGENTIAL-CARRIER",
-      "title": "Canonical nested tangential displacement carrier",
+      "title": "Complete canonical nested tangential displacement carrier",
       "branch": "repository-control",
       "status": "DERIVED",
       "route_state": "METHOD_CONTROL",
-      "claim": "The normalized edgewise refinement from K0=P(sd K_600) to K1=P(Esd_2(sd K_600)) selects an injective O(4)-covariant prolongation of all 7920 coarse spatial tangential vertex-displacement directions, with an exact old-vertex left inverse.",
-      "scope": "Configuration-space tangential displacements only on the two frozen spatial carriers; no normal/lapse transport, inverse cotangent lift, matched K1 on-shell seed, Hessian convergence or restored constraint is included.",
+      "claim": "The normalized projected-face and edgewise refinements select a canonical O(4)-covariant K600-to-K0-to-K1 configuration chain: all 360 original tangential directions have exact source left inverses at both levels, and the full K0-to-K1 map injects all 7920 K0 tangential directions.",
+      "scope": "Configuration-space tangential displacements only on the three frozen spatial carriers; no normal/lapse transport, inverse cotangent lift, matched on-shell seed, Hessian convergence or restored constraint is included.",
       "hypotheses": [
-        "the accepted projected rank-edgewise spatial carriers K0 and K1",
+        "the exact K600 face poset and accepted projected rank-edgewise spatial carriers K0 and K1",
+        "the normalized projected-face rule defining K0",
         "the normalized midpoint rule defining K1",
         "spatial tangent fields on the declared round S3",
         "no post-hoc eigenvector or momentum matching"
@@ -565,6 +566,7 @@
         "docs/gravity/gravity_600cell_nested_vertex_displacement_protocol.md",
         "docs/gravity/gravity_600cell_nested_vertex_displacement_first_failure.md",
         "docs/gravity/gravity_600cell_nested_vertex_displacement_result.md",
+        "docs/gravity/gravity_600cell_complete_nested_displacement_result.md",
         "reproducible/gravity_600cell_nested_vertex_displacement.json"
       ],
       "depends_on": [
@@ -669,8 +671,8 @@
       "branch": "physics-gates",
       "status": "OPEN",
       "route_state": "ACTIVE_GATE",
-      "claim": "A canonical K0-to-K1 tangential configuration carrier exists, but the original K600 carrier of the coarse no-go has not yet been connected to it; no matched on-shell refinement family shows convergence to an exact constraint kernel.",
-      "scope": "The intended K600 to K0=P(sd K600) to K1=P(Esd2(sd K600)) spatial chain, followed only later by matched finite-height actions and matter normalization; the accepted K0-to-K1 map alone is not a refinement of the coarse Legendre no-go.",
+      "claim": "The complete canonical K600-to-K0-to-K1 tangential configuration chain now exists, but no level-matched on-shell finite-height family or conserved-matter normalization shows convergence toward an exact constraint kernel.",
+      "scope": "The accepted three-level spatial tangential chain followed by matched finite-height actions and matter normalization; configuration alignment alone is not constraint restoration and transports neither normal/lapse nor momentum directions.",
       "hypotheses": [
         "P-CONSTRAINT-QUOTIENT",
         "CTRL-NESTED-TANGENTIAL-CARRIER",
@@ -685,7 +687,8 @@
         "docs/gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md",
         "docs/gravity/gravity_600cell_nested_vertex_displacement_result.md",
         "docs/gravity/gravity_600cell_complete_nested_displacement_correction.md",
-        "docs/gravity/gravity_600cell_complete_nested_displacement_protocol.md"
+        "docs/gravity/gravity_600cell_complete_nested_displacement_protocol.md",
+        "docs/gravity/gravity_600cell_complete_nested_displacement_result.md"
       ],
       "depends_on": [
         "P-CONSTRAINT-QUOTIENT",
@@ -698,7 +701,7 @@
         "vertex displacement refinement carrier",
         "perfect action gauge restoration"
       ],
-      "next_test": "First certify the missing K600-to-K0 normalized-face prolongation, its exact source left inverse and its composition with the accepted K0-to-K1 map. Only after the complete spatial chain passes may the route formulate a level-matched on-shell background normalization; no Hessian comparison is licensed before both gates."
+      "next_test": "Derive and preregister a level-matched on-shell background and conserved-matter normalization across K600, K0 and K1. The existing finite-level static mass mismatch must be resolved without fitting before any Hessian or constraint-scaling comparison."
     },
     {
       "id": "P-WAVES",

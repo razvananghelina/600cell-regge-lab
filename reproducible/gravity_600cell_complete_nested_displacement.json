@@ -1,0 +1,128 @@
+{
+  "alignment_correction_commit": "839c246",
+  "classification": "DERIVED_COMPUTATIONAL_STRUCTURAL_INFRASTRUCTURE",
+  "date": "2026-08-22",
+  "derivative_controls": {
+    "K0_edge_errors": [
+      [
+        1.669556826773208e-14,
+        5.119624511926591e-14
+      ],
+      [
+        1.5014134599082357e-14,
+        5.964474316462638e-14
+      ]
+    ],
+    "K0_vertex_errors": [
+      [
+        1.9012569296705806e-14,
+        7.898542930817598e-14
+      ],
+      [
+        1.9203388879063255e-14,
+        8.650719030001142e-14
+      ]
+    ],
+    "K1_edge_errors": [
+      [
+        1.03076769193103e-14,
+        3.665153067383773e-14
+      ],
+      [
+        9.224927408329336e-15,
+        3.715535031778756e-14
+      ]
+    ],
+    "K1_vertex_errors": [
+      [
+        2.3668567106227556e-14,
+        9.352067731338565e-14
+      ],
+      [
+        2.478572902475662e-14,
+        8.341764778929672e-14
+      ]
+    ],
+    "O4_covariance_residual": 2.220446049250313e-16,
+    "O4_determinants": [
+      1.0,
+      -1.0
+    ]
+  },
+  "face_routes": {
+    "coordinate_residual": 0.0,
+    "flag_occurrences": 57600,
+    "minimum_face_sum_denominator": 1.0,
+    "parent_coordinate_residual": 0.0,
+    "parent_tangent_residual": 3.179800655392251e-17,
+    "route_A_faces": 2640,
+    "route_B_faces": 2640
+  },
+  "input_sha256": {
+    "commons/cell600.py": "840d921355e040bd4125dc8f8688b9702d63d9119e6f955f6e40b444c2d7d7a7",
+    "reproducible/gravity_600cell_nested_vertex_displacement.json": "ef7f565fd54487885e9de459d97fbe61af8dcc6e9add30768ae2fe94ca7d4250",
+    "reproducible/gravity_600cell_overlay_face_poset.json": "439a3d067d50415f0a47c79091ec746c12dd7975b2246b6143f3f7a70847ce13",
+    "reproducible/gravity_600cell_projected_rank_edgewise_carrier.json": "b57955b85a972df00b5673ddf7ee295757848f5afb43314857cf3de2dc85ac84",
+    "reproducible/verify_gravity_600cell_nested_vertex_displacement.py": "2b4351258e0e2f0f1a6fccb61abd6d8f11e574e1975ed28f07fb34d69088250d",
+    "reproducible/verify_gravity_600cell_overlay_face_poset.py": "d732964501c090a2d49e09b59ab7ceb5bddc5a2c2421ca91460c9d15daf43ad9",
+    "reproducible/verify_gravity_600cell_projected_rank_edgewise_carrier.py": "50876c582cf22d86296f3f2b715ff1cf3276a9f1320baa3b37d365ce91f2aa23"
+  },
+  "levels": {
+    "K0_f_vector": [
+      2640,
+      17040,
+      28800,
+      14400
+    ],
+    "K1_f_vector": [
+      19680,
+      134880,
+      230400,
+      115200
+    ],
+    "K_minus_f_vector": [
+      120,
+      720,
+      1200,
+      600
+    ]
+  },
+  "negative_controls": {
+    "corrupted_face_weight_distance": 0.10783371692787849,
+    "omitted_singleton_detected": true
+  },
+  "outcome": "COMPLETE_K600_K0_K1_TANGENTIAL_CHAIN_DERIVED",
+  "passed": 14,
+  "protocol_commit": "5fa4e0e",
+  "rank_certificates": {
+    "K0_left_inverse_residual": 1.3877787807814457e-17,
+    "K1_left_inverse_residual": 1.3877787807814457e-17,
+    "K_minus_to_K0_rank": 360,
+    "K_minus_to_K1_composed_rank": 360,
+    "certificate": "singleton-face and nested-old-vertex exact left inverses",
+    "source_tangential_dimension": 360
+  },
+  "scope": {
+    "constraint_restoration": "OPEN",
+    "cotangent_lift": "OPEN",
+    "fine_only_directions_identified": false,
+    "matched_on_shell_background": "OPEN",
+    "normal_lapse_transport": "OPEN",
+    "spatial_tangential_configuration_chain_only": true
+  },
+  "target_firewall": {
+    "G_target_loaded": false,
+    "action_loaded": false,
+    "c_target_loaded": false,
+    "continuum_eigenvalue_loaded": false,
+    "graviton_target_loaded": false,
+    "hessian_constructed": false,
+    "momentum_lift_claimed": false,
+    "normal_lapse_transport_claimed": false,
+    "particle_target_loaded": false,
+    "planck_target_loaded": false,
+    "temporal_schedule_loaded": false
+  },
+  "tests": 14,
+  "title": "Complete K600 to K0 to K1 tangential displacement chain"
+}

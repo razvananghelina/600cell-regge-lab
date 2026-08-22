@@ -74,7 +74,7 @@ flowchart TB
         N4["NH-FIRST-TANGENT<br/>first 1440D symplectic response"]
         N5["NH-SECOND-TANGENT<br/>accepted two-step response"]
         N6["P-CONSTRAINT-QUOTIENT<br/>no exact coarse quotient"]
-        N6R["P-REFINEMENT-CONSTRAINT<br/>ACTIVE: complete K600/K0/K1 alignment"]
+        N6R["P-REFINEMENT-CONSTRAINT<br/>ACTIVE: matched on-shell refinement levels"]
         N7["P-WAVES<br/>independent spatial/wave diagnostic open"]
         N8["P-C<br/>limiting speed open"]
     end
@@ -84,7 +84,7 @@ flowchart TB
         C2["CTRL-OLD-JACOBI<br/>old acceleration-drift-stiffness form"]
         C3["R-FRIEDMANN<br/>three-level refinement pattern"]
         C4["CTRL-REFINED-H4-CONSTRAINT<br/>single refined constrained control"]
-        C5["CTRL-NESTED-TANGENTIAL-CARRIER<br/>canonical K0/K1 displacement map"]
+        C5["CTRL-NESTED-TANGENTIAL-CARRIER<br/>complete K600/K0/K1 displacement chain"]
     end
 
     subgraph SCALE["Scale and downstream physics"]
@@ -177,11 +177,11 @@ purple node is the only active calculation.
 | `CTRL-OLD-TWO-STEP` | DERIVED | METHOD_CONTROL | Two-step tangent machinery already exists on the old near-static `tau=0.0102` background | [old two-step result](gravity/gravity_600cell_dust_two_step_full_tangent_result.md) |
 | `CTRL-OLD-JACOBI` | DERIVED | METHOD_CONTROL | Three-slice acceleration-drift-stiffness machinery already exists on that old background | [old Jacobi result](gravity/gravity_600cell_dust_three_slice_jacobi_result.md) |
 | `CTRL-REFINED-H4-CONSTRAINT` | DERIVED | METHOD_CONTROL | A different stationary barycentric `H4` sector has one exact internal null, a compatibility hyperplane and a schedule-independent constrained response | [null coupling](gravity/gravity_600cell_refined_h4_null_coupling_result.md); [constrained response](gravity/gravity_600cell_refined_h4_constrained_response_result.md) |
-| `CTRL-NESTED-TANGENTIAL-CARRIER` | DERIVED | METHOD_CONTROL | The normalized `K0 -> K1` refinement canonically prolongs all 7920 spatial tangential vertex-displacement directions with an exact old-vertex left inverse | [nested carrier result](gravity/gravity_600cell_nested_vertex_displacement_result.md) |
+| `CTRL-NESTED-TANGENTIAL-CARRIER` | DERIVED | METHOD_CONTROL | The complete `K600 -> K0 -> K1` chain transports the 360 source tangential directions with exact left inverses; the full `K0 -> K1` map also transports all 7920 K0 tangential directions | [complete chain](gravity/gravity_600cell_complete_nested_displacement_result.md) |
 | `R-FRIEDMANN` | PATTERN | PATTERN_CONTROL | Three refinement levels approach the homogeneous Friedmann acceleration; no convergence theorem | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONSTRAINT-QUOTIENT` | DERIVED | BOUNDED_NO_GO | The regular two-slab map has open pre/post images and no exact local quotient selected by coarse Legendre degeneracy | [bounded no-go](gravity/gravity_600cell_finite_height_constraint_quotient_result.md) |
-| `P-REFINEMENT-CONSTRAINT` | OPEN | ACTIVE_GATE | The K0/K1 tangential carrier is canonical, but its missing K600/K0 source link must be certified before it can test the original coarse pseudo-constraints | [alignment correction](gravity/gravity_600cell_complete_nested_displacement_correction.md) |
+| `P-REFINEMENT-CONSTRAINT` | OPEN | ACTIVE_GATE | The three-level tangential carrier is canonical; the active missing object is a level-matched on-shell action and matter normalization before any constraint-scaling test | [complete chain](gravity/gravity_600cell_complete_nested_displacement_result.md) |
 | `P-WAVES` | OPEN | OPEN_GATE | The accepted current-branch two-step response licenses an independent Jacobi/spatial-operator diagnostic now; current-branch `M,N,V` are not yet derived and no physical graviton or stable wave law exists | [two-step response](gravity/gravity_600cell_second_full_boundary_tangent_result.md); [old Jacobi control](gravity/gravity_600cell_dust_three_slice_jacobi_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
@@ -209,26 +209,21 @@ finite-dimensional proofs give zero local pre/post-constraint codimension.
 Resolved nonzero pseudo-constraint directions cannot be removed by a chosen
 threshold without changing the finite theory.
 
-The `CTRL-NESTED-TANGENTIAL-CARRIER` feasibility gate has passed.  Two
-constructions give the same `K0 -> K1` normalized-midpoint map, its old-vertex
-restriction is an exact left inverse and the spatial tangential rank is 7920.
-This removes post-hoc eigenvector matching for that declared carrier, but it
-does not transport momenta or the normal/lapse component.
-
-The coarse quotient no-go, however, lives on the original 120-vertex
-`K600`, not on `K0`.  The active calculation is therefore the missing
-`K600 -> K0` normalized-face derivative and its composition with `K0 -> K1`.
-Until that source link passes, the accepted two-level map cannot be cited as
-tracking the coarse pseudo-constraint carrier under refinement.
+The `CTRL-NESTED-TANGENTIAL-CARRIER` gate has passed completely.  The
+normalized projected-face and midpoint derivatives give a canonical
+`K600 -> K0 -> K1` chain.  Exact singleton restrictions prove rank `360` for
+the original source carrier at both refinement levels, while the accepted
+second link separately transports all `7920` K0 tangential directions.  This
+removes post-hoc eigenvector matching and closes the former carrier-alignment
+gap, but it does not transport momenta or the normal/lapse component.
 
 The existing `CTRL-REFINED-H4-CONSTRAINT` result remains a different
-stationary, homogeneous, single-level control.  The active route must now
-complete the three-level spatial chain, then formulate a level-matched
-on-shell background normalization.  Existing static constraints already warn
-that exact finite-level radius, mass and stationarity cannot simply be assumed
-simultaneously.  Only after both gates may it preregister scaling toward an
-exact kernel; comparing unmatched Hessians or post-hoc mode overlaps is
-forbidden.
+stationary, homogeneous, single-level control.  The active route is now the
+level-matched on-shell background normalization.  Existing static constraints
+already warn that exact finite-level radius, conserved mass and stationarity
+cannot simply be assumed simultaneously.  Only after this gate may the route
+preregister scaling toward an exact kernel; comparing unmatched Hessians or
+post-hoc mode overlaps is forbidden.
 
 `P-WAVES` is not logically serialized behind this refinement gate.  The
 accepted current-branch two-step response supplies the two regular tangent

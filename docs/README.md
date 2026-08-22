@@ -41,6 +41,7 @@ Read in this order:
 18. [finite-height full-boundary canonical tangent](gravity/gravity_600cell_finite_height_full_boundary_tangent_result.md).
 19. [adversarially replicated second tangent and two-step response](gravity/gravity_600cell_second_full_boundary_tangent_result.md).
 20. [bounded no-go for an exact coarse constraint quotient](gravity/gravity_600cell_finite_height_constraint_quotient_result.md).
+21. [complete canonical `K600 -> K0 -> K1` tangential chain](gravity/gravity_600cell_complete_nested_displacement_result.md).
 
 The chain proves the exact continuous limiting family and, by induction in a
 rigorous invariant region, a unique physical successor at every later finite
@@ -79,17 +80,18 @@ by a fitted threshold. The physical mode interpretation therefore remains
 **OPEN**, but rerunning a quotient on the same fixed carrier is closed.
 
 The single active gate is constraint restoration under a coherent refinement
-or improved-action family. The canonical configuration-carrier subgate has
-passed: the normalized `K0 -> K1` midpoint derivative injectively transports
-all 7920 coarse spatial tangential displacement directions and has an exact
-old-vertex left inverse. Read the
-[nested-carrier result](gravity/gravity_600cell_nested_vertex_displacement_result.md).
+or improved-action family.  The complete canonical configuration-carrier
+subgate has passed: normalized projected-face and midpoint derivatives give
+an exact-left-inverse `K600 -> K0 -> K1` chain for all 360 original spatial
+tangential directions, while the second link separately transports all 7920
+K0 directions.  Read the [complete-chain
+result](gravity/gravity_600cell_complete_nested_displacement_result.md).
 
-This does not transport momenta or the normal/lapse component. The next task
-is a matched on-shell `K1` finite-height seed with the same action, physical
-radius and conserved-matter normalization as `K0`, not another spectrum. The
-existing stationary refined `H4` constraint result is a single-level
-homogeneous method control and must not be presented as convergence.
+This does not transport momenta or the normal/lapse component.  The next task
+is a level-matched on-shell finite-height background and conserved-matter
+normalization, not another spectrum.  The existing stationary refined `H4`
+constraint result is a single-level homogeneous method control and must not
+be presented as convergence.
 
 ## Continuum-control chain
 
