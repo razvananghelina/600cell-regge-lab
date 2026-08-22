@@ -182,7 +182,7 @@ purple node is the only active calculation.
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONSTRAINT-QUOTIENT` | DERIVED | BOUNDED_NO_GO | The regular two-slab map has open pre/post images and no exact local quotient selected by coarse Legendre degeneracy | [bounded no-go](gravity/gravity_600cell_finite_height_constraint_quotient_result.md) |
 | `P-REFINEMENT-CONSTRAINT` | OPEN | ACTIVE_GATE | The K0/K1 tangential carrier is canonical, but its missing K600/K0 source link must be certified before it can test the original coarse pseudo-constraints | [alignment correction](gravity/gravity_600cell_complete_nested_displacement_correction.md) |
-| `P-WAVES` | OPEN | OPEN_GATE | The accepted three-slice Jacobi operator licenses an independent blind spatial-operator diagnostic now; no physical graviton or stable wave law is derived | [Jacobi operator and firewall](gravity/gravity_600cell_dust_three_slice_jacobi_result.md) |
+| `P-WAVES` | OPEN | OPEN_GATE | The accepted current-branch two-step response licenses an independent Jacobi/spatial-operator diagnostic now; current-branch `M,N,V` are not yet derived and no physical graviton or stable wave law exists | [two-step response](gravity/gravity_600cell_second_full_boundary_tangent_result.md); [old Jacobi control](gravity/gravity_600cell_dust_three_slice_jacobi_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -231,14 +231,17 @@ exact kernel; comparing unmatched Hessians or post-hoc mode overlaps is
 forbidden.
 
 `P-WAVES` is not logically serialized behind this refinement gate.  The
-already accepted `K600` three-slice Jacobi equation supplies a separate,
-target-free test: classify its `M,N,V` operators and compare its blind
-generalized stiffness sectors with an independently fixed spatial operator.
-That diagnostic can run in parallel.  What remains blocked until a physical
-carrier or invariant observable is derived is the interpretation of any such
-sector as a graviton.  `P-C` and the independent `P-MATTER-SM` construction
-remain open; `P-G-PLANCK` remains blocked.  The accepted tangent by itself is
-not a graviton, a value of `c`, a physical tick or local general relativity.
+accepted current-branch two-step response supplies the two regular tangent
+maps needed to derive a separate three-slice test.  Its current-branch
+`M,N,V` operators have **not** yet been constructed; the explicit operators
+already in the repository belong to the older near-static method control.
+Deriving the current operators and comparing their blind generalized
+stiffness sectors with an independently fixed spatial operator can run in
+parallel.  What remains blocked until a physical carrier or invariant
+observable is derived is the interpretation of any such sector as a
+graviton.  `P-C` and the independent `P-MATTER-SM` construction remain open;
+`P-G-PLANCK` remains blocked.  The accepted tangent by itself is not a
+graviton, a value of `c`, a physical tick or local general relativity.
 
 `P-G-PLANCK` is now explicitly `BLOCKED_GATE`, not merely an ordinary open
 descendant.  `S-SCALE-NOGO` proves that the present classical theory supplies

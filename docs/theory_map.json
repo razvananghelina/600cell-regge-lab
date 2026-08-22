@@ -45,7 +45,7 @@
     {"source": "NH-SECOND-TANGENT", "target": "P-CONSTRAINT-QUOTIENT", "provides": "the two complete pre-Legendre systems and their regular local canonical maps"},
     {"source": "P-CONSTRAINT-QUOTIENT", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the original K600 coarse no-go and the weak pseudo-constraint directions that a refinement family must track"},
     {"source": "CTRL-NESTED-TANGENTIAL-CARRIER", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the canonical K0-to-K1 tangential prolongation and exact old-vertex left inverse"},
-    {"source": "NH-SECOND-TANGENT", "target": "P-WAVES", "provides": "the accepted three-slice K600 Jacobi coefficients M, N and V on the unreduced boundary carrier"},
+    {"source": "NH-SECOND-TANGENT", "target": "P-WAVES", "provides": "two consecutive regular current-branch tangent maps from which the current three-slice Jacobi coefficients can be derived without fitting"},
     {"source": "P-WAVES", "target": "P-C", "provides": "temporal kinetic and spatial stiffness coefficients on common candidate propagation sectors"},
     {"source": "R-FRIEDMANN", "target": "P-CONTINUUM-LIMIT", "provides": "an explicit three-level spatial refinement family and its target-free homogeneous convergence data"},
     {"source": "P-REFINEMENT-CONSTRAINT", "target": "P-CONTINUUM-LIMIT", "provides": "a common physical tangent carrier and constraint-scaling classifier across the nested levels, if the active gate passes"},
@@ -706,11 +706,11 @@
       "branch": "physics-gates",
       "status": "OPEN",
       "route_state": "OPEN_GATE",
-      "claim": "The accepted three-slice Jacobi equation permits an independent blind spatial-operator diagnostic now, but no physical graviton, stable anisotropic propagation law or spatial tensor-Laplacian correspondence has been derived.",
-      "scope": "The target-free classification of the existing K600 operators M, N and V and their intertwining with an independently fixed spatial operator need not wait for K600/K0/K1 alignment. A physical graviton interpretation still requires an independently derived invariant observable or physical constraint carrier and refinement stability.",
+      "claim": "The accepted current-branch two-step response permits an independent construction and blind spatial-operator diagnostic now, but its three-slice M, N and V operators have not yet been derived and no physical graviton, stable anisotropic propagation law or spatial tensor-Laplacian correspondence exists.",
+      "scope": "Derive the current finite-height K600 Jacobi operators M, N and V, then classify and compare them with an independently fixed spatial operator without waiting for K600/K0/K1 alignment. The existing explicit M, N and V belong only to the older near-static control. A physical graviton interpretation still requires an independently derived invariant observable or physical constraint carrier and refinement stability.",
       "hypotheses": [
         "NH-SECOND-TANGENT",
-        "a finite-height three-slice Jacobi operator",
+        "regular momentum elimination to a current-branch three-slice Jacobi operator",
         "an independently derived intrinsic spatial operator",
         "for a physical rather than structural interpretation, an invariant observable or physical constraint carrier"
       ],
@@ -728,7 +728,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "In parallel with refinement, preregister a target-free classification of the already derived M, N and V operators and compare the blind generalized-stiffness sectors with an independently fixed intrinsic spatial operator. Any match remains STRUCTURAL until an invariant physical carrier and refinement stability are supplied."
+      "next_test": "In parallel with refinement, first preregister and derive the current-branch three-slice M, N and V operators from NH-SECOND-TANGENT; before reading their spectra freeze the kinetic/stiffness classifier and intrinsic spatial comparator. Any match remains STRUCTURAL until an invariant physical carrier and refinement stability are supplied."
     },
     {
       "id": "P-C",

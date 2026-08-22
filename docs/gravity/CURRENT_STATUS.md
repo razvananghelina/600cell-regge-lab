@@ -82,8 +82,11 @@ selected rank masses and only the homogeneous invariant sector.  Do not rerun
 it or present it as convergence.
 
 The spatial/wave diagnostic is not logically serialized behind this
-refinement calculation.  The accepted `K600` three-slice Jacobi equation
-already supplies target-free operators `M,N,V`, so their kinetic/stiffness
+refinement calculation.  The accepted current-branch two-step response
+supplies the two regular tangent maps from which a three-slice Jacobi equation
+can be derived without fitting.  Its current-branch `M,N,V` have not yet been
+constructed; the explicit operators already in the repository belong to the
+older near-static method control.  Their derivation, kinetic/stiffness
 classification and comparison with an independently fixed intrinsic spatial
 operator can proceed as a parallel probe.  Without a physical constraint
 carrier or invariant observable, however, any spectral correspondence is
