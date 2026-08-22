@@ -14,9 +14,44 @@
     "ACCEPTED",
     "BOUNDED_NO_GO",
     "OPEN_GATE",
+    "BLOCKED_GATE",
     "ACTIVE_GATE",
     "METHOD_CONTROL",
     "PATTERN_CONTROL"
+  ],
+  "dependency_edges": [
+    {"source": "F-CARRIER", "target": "F-ACTION", "provides": "the 600-cell incidence complex and labelled spatial simplices on which the slab action is evaluated"},
+    {"source": "F-ACTION", "target": "H-ONE-SLAB", "provides": "the homogeneous Euler-Lagrange and boundary Legendre equations whose positive-height roots are classified"},
+    {"source": "H-ONE-SLAB", "target": "H-NONUNIQUE", "provides": "the accepted first outgoing canonical state used as the input to the second-slab root problem"},
+    {"source": "H-NONUNIQUE", "target": "H-LOCAL-SELECTORS", "provides": "the two explicit admissible second-slab roots on which every local selector is evaluated"},
+    {"source": "H-NONUNIQUE", "target": "H-EXTENDIBILITY", "provides": "the two explicit branch states whose third-slab continuation sets are compared"},
+    {"source": "H-EXTENDIBILITY", "target": "H-INVARIANT-REGION", "provides": "the selected branch-B entry state and its exact normalized successor map"},
+    {"source": "H-INVARIANT-REGION", "target": "H-INFINITE-LIMIT", "provides": "the infinite sequence of well-defined finite iterates and height terms whose convergence and sum are the open objects"},
+    {"source": "H-EXTENDIBILITY", "target": "H-UNIVERSAL-LIMIT", "provides": "the exact scale-free normalized map whose compactified fixed set is classified"},
+    {"source": "H-INVARIANT-REGION", "target": "H-GENERIC-BASIN", "provides": "the certified terminal region used to classify which incoming branches have guaranteed later successors"},
+    {"source": "H-ONE-SLAB", "target": "NH-CARRIER", "provides": "the on-shell first finite-height background at which the nonhomogeneous carrier is linearized"},
+    {"source": "NH-CARRIER", "target": "NH-INTERNAL-RANK", "provides": "the exact rank-240 domain and its geometry-selected basis for the internal equation map"},
+    {"source": "NH-INTERNAL-RANK", "target": "NH-FREE-TICK", "provides": "the unique one-dimensional internal kernel whose canonical meaning is tested"},
+    {"source": "H-ONE-SLAB", "target": "NH-FIRST-TANGENT", "provides": "the on-shell first slab and boundary edge identification at which the complete Legendre derivative is formed"},
+    {"source": "NH-FIRST-TANGENT", "target": "NH-SECOND-TANGENT", "provides": "the first canonical tangent factor required in every two-step composition"},
+    {"source": "H-EXTENDIBILITY", "target": "NH-SECOND-TANGENT", "provides": "the selected physical branch-B second slab at which the second tangent factor is evaluated"},
+    {"source": "S-SCALE-NOGO", "target": "NH-SECOND-TANGENT", "provides": "the exact degree-two scale-conjugation law used to compare normalized and physical tangent maps"},
+    {"source": "F-ACTION", "target": "CTRL-OLD-TWO-STEP", "provides": "the same Regge-plus-dust variational and boundary-momentum conventions used by the older control"},
+    {"source": "CTRL-OLD-TWO-STEP", "target": "CTRL-OLD-JACOBI", "provides": "two consecutive regular Legendre maps from which the old three-position recurrence is eliminated"},
+    {"source": "F-ACTION", "target": "CTRL-REFINED-H4-CONSTRAINT", "provides": "the Regge-plus-dust action form restricted to the stationary barycentric control carrier"},
+    {"source": "F-CARRIER", "target": "CTRL-NESTED-TANGENTIAL-CARRIER", "provides": "the exact source 600-cell face poset from which K0 and K1 are constructed"},
+    {"source": "F-ACTION", "target": "R-FRIEDMANN", "provides": "the homogeneous Regge equations evaluated on the three declared refinement levels"},
+    {"source": "F-ACTION", "target": "S-SCALE-NOGO", "provides": "the complete classical action whose global scaling covariance is proved"},
+    {"source": "NH-SECOND-TANGENT", "target": "P-CONSTRAINT-QUOTIENT", "provides": "the two complete pre-Legendre systems and their regular local canonical maps"},
+    {"source": "P-CONSTRAINT-QUOTIENT", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the original K600 coarse no-go and the weak pseudo-constraint directions that a refinement family must track"},
+    {"source": "CTRL-NESTED-TANGENTIAL-CARRIER", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the canonical K0-to-K1 tangential prolongation and exact old-vertex left inverse"},
+    {"source": "NH-SECOND-TANGENT", "target": "P-WAVES", "provides": "the accepted three-slice K600 Jacobi coefficients M, N and V on the unreduced boundary carrier"},
+    {"source": "P-WAVES", "target": "P-C", "provides": "temporal kinetic and spatial stiffness coefficients on common candidate propagation sectors"},
+    {"source": "R-FRIEDMANN", "target": "P-CONTINUUM-LIMIT", "provides": "an explicit three-level spatial refinement family and its target-free homogeneous convergence data"},
+    {"source": "P-REFINEMENT-CONSTRAINT", "target": "P-CONTINUUM-LIMIT", "provides": "a common physical tangent carrier and constraint-scaling classifier across the nested levels, if the active gate passes"},
+    {"source": "P-DIMENSIONAL-SOURCE", "target": "P-G-PLANCK", "provides": "a non-fitted dimensionful and quantum normalization converting scale-covariant lattice units to absolute units"},
+    {"source": "P-C", "target": "P-G-PLANCK", "provides": "a physically interpreted causal speed entering the conversion among Planck length, time and mass"},
+    {"source": "P-CONTINUUM-LIMIT", "target": "P-G-PLANCK", "provides": "the continuum action normalization needed to compare a Regge coupling with Newton's constant"}
   ],
   "routes": [
     {
@@ -169,8 +204,7 @@
         "docs/gravity/gravity_600cell_finite_height_asymptotic_map_result.md"
       ],
       "depends_on": [
-        "H-NONUNIQUE",
-        "H-LOCAL-SELECTORS"
+        "H-NONUNIQUE"
       ],
       "search_terms": [
         "future extendibility selector",
@@ -383,7 +417,7 @@
         "docs/gravity/gravity_600cell_finite_height_full_boundary_tangent_result.md"
       ],
       "depends_on": [
-        "NH-FREE-TICK"
+        "H-ONE-SLAB"
       ],
       "search_terms": [
         "finite-height full boundary tangent",
@@ -422,8 +456,7 @@
       "depends_on": [
         "NH-FIRST-TANGENT",
         "H-EXTENDIBILITY",
-        "S-SCALE-NOGO",
-        "CTRL-OLD-TWO-STEP"
+        "S-SCALE-NOGO"
       ],
       "search_terms": [
         "second finite-height full boundary tangent",
@@ -432,7 +465,7 @@
         "four schedule compositions",
         "two-step finite-height canonical response"
       ],
-      "next_test": "Use this accepted response only as input to the bounded P-CONSTRAINT-QUOTIENT verdict and the active P-REFINEMENT-CONSTRAINT route; do not interpret its unreduced coordinates as physical modes."
+      "next_test": "Use this accepted response as input to the bounded P-CONSTRAINT-QUOTIENT verdict and, independently, to the blind P-WAVES operator diagnostic; do not interpret its unreduced coordinates as physical modes."
     },
     {
       "id": "CTRL-OLD-TWO-STEP",
@@ -636,8 +669,8 @@
       "branch": "physics-gates",
       "status": "OPEN",
       "route_state": "ACTIVE_GATE",
-      "claim": "A canonical two-level tangential configuration carrier now exists, but no matched on-shell K0/K1 finite-height family yet shows that its pseudo-gauge response converges to an exact constraint kernel.",
-      "scope": "The K0/K1 normalized edgewise family with the same finite-height action, physical background and conserved-matter normalization; the present configuration prolongation, homogeneous Friedmann pattern and single refined stationary H4 control are not a constraint-convergence proof.",
+      "claim": "A canonical K0-to-K1 tangential configuration carrier exists, but the original K600 carrier of the coarse no-go has not yet been connected to it; no matched on-shell refinement family shows convergence to an exact constraint kernel.",
+      "scope": "The intended K600 to K0=P(sd K600) to K1=P(Esd2(sd K600)) spatial chain, followed only later by matched finite-height actions and matter normalization; the accepted K0-to-K1 map alone is not a refinement of the coarse Legendre no-go.",
       "hypotheses": [
         "P-CONSTRAINT-QUOTIENT",
         "CTRL-NESTED-TANGENTIAL-CARRIER",
@@ -650,13 +683,13 @@
         "docs/gravity/gravity_600cell_refined_h4_null_coupling_result.md",
         "docs/gravity/gravity_600cell_refined_h4_constrained_response_result.md",
         "docs/gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md",
-        "docs/gravity/gravity_600cell_nested_vertex_displacement_result.md"
+        "docs/gravity/gravity_600cell_nested_vertex_displacement_result.md",
+        "docs/gravity/gravity_600cell_complete_nested_displacement_correction.md",
+        "docs/gravity/gravity_600cell_complete_nested_displacement_protocol.md"
       ],
       "depends_on": [
         "P-CONSTRAINT-QUOTIENT",
-        "CTRL-REFINED-H4-CONSTRAINT",
-        "CTRL-NESTED-TANGENTIAL-CARRIER",
-        "R-FRIEDMANN"
+        "CTRL-NESTED-TANGENTIAL-CARRIER"
       ],
       "search_terms": [
         "constraint restoration under refinement",
@@ -665,7 +698,7 @@
         "vertex displacement refinement carrier",
         "perfect action gauge restoration"
       ],
-      "next_test": "Before any Hessian spectrum, audit and preregister a matched K1 on-shell finite-height seed using the same Regge-plus-dust action, physical radius and conserved-matter normalization as K0. If no such seed exists or schedule ambiguity cannot be eliminated at the effective boundary level, close this refinement route rather than comparing unmatched Hessians."
+      "next_test": "First certify the missing K600-to-K0 normalized-face prolongation, its exact source left inverse and its composition with the accepted K0-to-K1 map. Only after the complete spatial chain passes may the route formulate a level-matched on-shell background normalization; no Hessian comparison is licensed before both gates."
     },
     {
       "id": "P-WAVES",
@@ -673,12 +706,13 @@
       "branch": "physics-gates",
       "status": "OPEN",
       "route_state": "OPEN_GATE",
-      "claim": "No physical graviton, stable anisotropic propagation law or spatial tensor-Laplacian correspondence has been derived on the finite-height branch.",
-      "scope": "Linearized nonhomogeneous physics only after a physical constraint carrier is recovered or independently derived.",
+      "claim": "The accepted three-slice Jacobi equation permits an independent blind spatial-operator diagnostic now, but no physical graviton, stable anisotropic propagation law or spatial tensor-Laplacian correspondence has been derived.",
+      "scope": "The target-free classification of the existing K600 operators M, N and V and their intertwining with an independently fixed spatial operator need not wait for K600/K0/K1 alignment. A physical graviton interpretation still requires an independently derived invariant observable or physical constraint carrier and refinement stability.",
       "hypotheses": [
-        "P-REFINEMENT-CONSTRAINT",
+        "NH-SECOND-TANGENT",
         "a finite-height three-slice Jacobi operator",
-        "an independently derived intrinsic spatial operator"
+        "an independently derived intrinsic spatial operator",
+        "for a physical rather than structural interpretation, an invariant observable or physical constraint carrier"
       ],
       "evidence": [
         "docs/gravity/gravity_600cell_finite_height_constraint_quotient_result.md",
@@ -686,7 +720,7 @@
         "docs/gravity/gravity_600cell_dust_three_slice_jacobi_result.md"
       ],
       "depends_on": [
-        "P-REFINEMENT-CONSTRAINT"
+        "NH-SECOND-TANGENT"
       ],
       "search_terms": [
         "600-cell graviton",
@@ -694,7 +728,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "Derive the finite-height three-slice recurrence, classify its kinetic form, and compare the blind stiffness sectors with an independently fixed intrinsic spatial operator."
+      "next_test": "In parallel with refinement, preregister a target-free classification of the already derived M, N and V operators and compare the blind generalized-stiffness sectors with an independently fixed intrinsic spatial operator. Any match remains STRUCTURAL until an invariant physical carrier and refinement stability are supplied."
     },
     {
       "id": "P-C",
@@ -714,8 +748,7 @@
         "docs/gravity/gravity_600cell_tick_scale_covariance_result.md"
       ],
       "depends_on": [
-        "P-WAVES",
-        "S-SCALE-NOGO"
+        "P-WAVES"
       ],
       "search_terms": [
         "effective c lattice",
@@ -726,26 +759,82 @@
       "next_test": "Only after P-WAVES, form the preregistered coefficient ratio and test schedule and refinement stability without calibrating to measured c."
     },
     {
+      "id": "P-DIMENSIONAL-SOURCE",
+      "title": "Non-fitted dimensional and quantum normalization",
+      "branch": "physics-gates",
+      "status": "OPEN",
+      "route_state": "OPEN_GATE",
+      "claim": "No mechanism in the current classical scale-covariant theory supplies the dimensionful and quantum normalization required to turn lattice ratios into absolute seconds, metres, masses or Planck units.",
+      "scope": "The missing source is explicit but its nature is unspecified. It may be external empirical input or a separately derived dynamical or quantum scale; inserting a desired measured value after inspection is fitting.",
+      "hypotheses": [
+        "S-SCALE-NOGO",
+        "no hidden unit convention is counted as a prediction",
+        "Planck units require quantum as well as classical normalization"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_600cell_tick_scale_covariance_result.md"
+      ],
+      "depends_on": [],
+      "search_terms": [
+        "dimensionful scale source",
+        "absolute unit obstruction",
+        "quantum normalization",
+        "scale breaking input"
+      ],
+      "next_test": "Identify a specific independently motivated scale-breaking and quantum-normalization mechanism, then preregister what value it fixes before comparing with measured units."
+    },
+    {
+      "id": "P-CONTINUUM-LIMIT",
+      "title": "Physical local refinement and continuum limit",
+      "branch": "physics-gates",
+      "status": "OPEN",
+      "route_state": "OPEN_GATE",
+      "claim": "The three-level homogeneous Friedmann trend is finite PATTERN evidence only; no coherent local physical continuum limit of the nested Regge dynamics has been derived.",
+      "scope": "Nested local carriers, action normalization, constraint or invariant-observable transport and stable observables across levels; not merely a decreasing homogeneous scalar error.",
+      "hypotheses": [
+        "R-FRIEDMANN",
+        "the declared P-REFINEMENT-CONSTRAINT physical-carrier route",
+        "level-matched on-shell backgrounds",
+        "target-free convergence classifiers"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md",
+        "docs/gravity/gravity_600cell_complete_nested_displacement_correction.md"
+      ],
+      "depends_on": [
+        "R-FRIEDMANN",
+        "P-REFINEMENT-CONSTRAINT"
+      ],
+      "search_terms": [
+        "physical local continuum limit",
+        "nested Regge refinement convergence",
+        "constraint restoration continuum",
+        "level matched on shell refinement"
+      ],
+      "next_test": "After the active carrier-alignment and matched-background gates, freeze local observables and a cross-level norm before testing convergence; homogeneous acceleration alone cannot pass this route."
+    },
+    {
       "id": "P-G-PLANCK",
       "title": "G and Planck units",
       "branch": "physics-gates",
       "status": "OPEN",
-      "route_state": "OPEN_GATE",
-      "claim": "The repository derives neither Newton's constant as a prediction nor Planck length, time or mass; classical scale covariance blocks an absolute value without new dimensionful input.",
+      "route_state": "BLOCKED_GATE",
+      "claim": "G and Planck units are unreachable from the current nodes: the theory has no non-fitted dimensional or quantum normalization and no physical local continuum action normalization.",
       "scope": "Absolute units and coupling normalization, not the existence of the Regge action coefficient as an input convention.",
       "hypotheses": [
-        "a physical continuum or refinement limit",
-        "independently derived scale breaking",
-        "quantum input for Planck units"
+        "P-DIMENSIONAL-SOURCE",
+        "P-CONTINUUM-LIMIT",
+        "P-C",
+        "no measured Planck or Newton target is used to calibrate the construction"
       ],
       "evidence": [
         "docs/gravity/gravity_600cell_tick_scale_covariance_result.md",
         "docs/gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md"
       ],
       "depends_on": [
-        "R-FRIEDMANN",
-        "S-SCALE-NOGO",
-        "P-WAVES"
+        "P-DIMENSIONAL-SOURCE",
+        "P-C",
+        "P-CONTINUUM-LIMIT"
       ],
       "search_terms": [
         "derive Newton constant",
@@ -753,7 +842,7 @@
         "absolute scale breaking",
         "Regge coupling normalization"
       ],
-      "next_test": "Do not numerically search Planck values; first identify and preregister a non-fitted scale-breaking mechanism."
+      "next_test": "Do not numerically search Planck values. The gate remains blocked until P-DIMENSIONAL-SOURCE, a physically interpreted P-C and P-CONTINUUM-LIMIT have all passed independently."
     },
     {
       "id": "P-MATTER-SM",
@@ -761,8 +850,8 @@
       "branch": "physics-gates",
       "status": "OPEN",
       "route_state": "OPEN_GATE",
-      "claim": "The active public Regge programme contains no derived particle spectrum, particle masses, gauge algebra or Standard-Model sector.",
-      "scope": "The current public theory; legacy fitted particle-physics material is intentionally excluded from the active tree.",
+      "claim": "The active public Regge programme contains no derived particle spectrum, particle masses, gauge algebra or Standard-Model sector, and such a construction does not follow from gravity refinement.",
+      "scope": "An independent non-fitted matter construction may be attacked in parallel; coupling it to gravity would additionally require a physically accepted local gravitational phase space. Legacy fitted material remains excluded.",
       "hypotheses": [
         "a physically accepted local gravitational/matter phase space",
         "a separate non-fitted matter construction",
@@ -772,9 +861,7 @@
         "README.md",
         "docs/README.md"
       ],
-      "depends_on": [
-        "P-REFINEMENT-CONSTRAINT"
-      ],
+      "depends_on": [],
       "search_terms": [
         "particle masses",
         "Standard Model sector",

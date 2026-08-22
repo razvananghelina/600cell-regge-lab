@@ -1,0 +1,125 @@
+%% Snapshot of docs/THEORY_MAP.md on 2026-08-22; the Markdown/JSON map is authoritative.
+%%{init: {
+  "theme": "base",
+  "flowchart": {"curve": "basis", "nodeSpacing": 28, "rankSpacing": 48},
+  "themeVariables": {
+    "fontFamily": "DejaVu Sans, Arial, sans-serif",
+    "fontSize": "15px",
+    "lineColor": "#4b5563",
+    "primaryTextColor": "#111827"
+  }
+}}%%
+flowchart TB
+    F0["F-CARRIER<br/>600-cell spatial S3 carrier"]
+    F1["F-ACTION<br/>Lorentzian Regge + conserved dust"]
+
+    subgraph H["Homogeneous finite-height dynamics"]
+        direction TB
+        H1["H-ONE-SLAB<br/>classified finite-height slabs"]
+        H2["H-NONUNIQUE<br/>two physical second branches"]
+        H3["H-LOCAL-SELECTORS<br/>standard local selectors fail"]
+        H4["H-EXTENDIBILITY<br/>branch B survives"]
+        H5["H-INVARIANT-REGION<br/>unique successor at every finite step"]
+        H6["H-INFINITE-LIMIT<br/>convergence / total duration open"]
+        H7["H-UNIVERSAL-LIMIT<br/>continuous fixed family"]
+        H8["H-GENERIC-BASIN<br/>generic incoming basin open"]
+    end
+
+    subgraph NH["Nonhomogeneous canonical response"]
+        direction TB
+        N1["NH-CARRIER<br/>rank-240 geometry-selected carrier"]
+        N2["NH-INTERNAL-RANK<br/>rank 239; one homogeneous line"]
+        N3["NH-FREE-TICK<br/>line is not a free tick"]
+        N4["NH-FIRST-TANGENT<br/>first 1440D symplectic response"]
+        N5["NH-SECOND-TANGENT<br/>accepted two-step response"]
+        N6["P-CONSTRAINT-QUOTIENT<br/>no exact coarse quotient"]
+        N6R["P-REFINEMENT-CONSTRAINT<br/>ACTIVE: complete K600/K0/K1 alignment"]
+        N7["P-WAVES<br/>independent spatial/wave diagnostic open"]
+        N8["P-C<br/>limiting speed open"]
+    end
+
+    subgraph CTRL["Repository controls: do not rediscover"]
+        direction TB
+        C1["CTRL-OLD-TWO-STEP<br/>old near-static two-step cocycle"]
+        C2["CTRL-OLD-JACOBI<br/>old acceleration-drift-stiffness form"]
+        C3["R-FRIEDMANN<br/>three-level refinement pattern"]
+        C4["CTRL-REFINED-H4-CONSTRAINT<br/>single refined constrained control"]
+        C5["CTRL-NESTED-TANGENTIAL-CARRIER<br/>canonical K0/K1 displacement map"]
+    end
+
+    subgraph SCALE["Scale and downstream physics"]
+        direction TB
+        S1["S-SCALE-NOGO<br/>no absolute classical tick"]
+        D0["P-DIMENSIONAL-SOURCE<br/>non-fitted scale / quantum input absent"]
+        CL["P-CONTINUUM-LIMIT<br/>local physical continuum open"]
+        S2["P-G-PLANCK<br/>BLOCKED: prerequisites absent"]
+        S3["P-MATTER-SM<br/>independent matter construction open"]
+    end
+
+    F0 --> F1 --> H1 --> H2
+    H2 --> H3
+    H2 --> H4 --> H5
+    H3 -. local-selector firewall .-> H4
+    H5 --> H6
+    H4 --> H7
+    H5 --> H8
+
+    H1 --> N1 --> N2 --> N3
+    H1 --> N4 --> N5
+    N3 -. internal-kernel firewall .-> N4
+    N5 --> N6 --> N6R
+    N5 --> N7 --> N8
+    N6R -. physical-carrier / refinement test .-> N7
+    H4 --> N5
+
+    F1 --> C1 --> C2
+    C1 -. method control .-> N5
+    C2 -. operator-form control .-> N7
+    F1 --> C3
+    F1 --> C4
+    F0 --> C5
+    C3 -. refinement pattern .-> N6R
+    C4 -. singular control .-> N6R
+    C5 --> N6R
+
+    F1 --> S1
+    S1 -->|exact scale lift| N5
+    S1 -. proves source is missing .-> D0
+    C3 --> CL
+    N6R --> CL
+    D0 --> S2
+    N8 --> S2
+    CL --> S2
+    CL -. coupling interpretation .-> S3
+
+    subgraph LEGEND["Status legend"]
+        direction TB
+        L0["Foundation"]
+        L1["Accepted / derived"]
+        L2["Bounded no-go"]
+        L3["Open"]
+        L4["Active gate"]
+        L5["Method control"]
+        L6["Finite pattern"]
+        L7["Blocked by missing prerequisites"]
+        L8["Solid arrow = required object"]
+        L9["Dotted arrow = control / obstruction"]
+    end
+
+    classDef foundation fill:#d9edf7,stroke:#31708f,color:#111;
+    classDef accepted fill:#dff0d8,stroke:#3c763d,color:#111;
+    classDef noGo fill:#f2dede,stroke:#a94442,color:#111;
+    classDef open fill:#fcf8e3,stroke:#8a6d3b,color:#111;
+    classDef blocked fill:#ffe0b2,stroke:#c25b00,stroke-width:3px,color:#111;
+    classDef active fill:#eadcff,stroke:#6f42c1,stroke-width:4px,color:#111;
+    classDef control fill:#eeeeee,stroke:#666,color:#111;
+    classDef pattern fill:#fff1b8,stroke:#9a7b00,color:#111;
+
+    class F0,F1,L0 foundation;
+    class H1,H4,H5,N1,N2,N4,N5,L1 accepted;
+    class H2,H3,H7,N3,N6,S1,L2 noGo;
+    class H6,H8,N7,N8,D0,CL,S3,L3 open;
+    class S2,L7 blocked;
+    class N6R,L4 active;
+    class C1,C2,C4,C5,L5,L8,L9 control;
+    class C3,L6 pattern;

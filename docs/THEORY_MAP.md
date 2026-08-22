@@ -11,6 +11,11 @@ the condition required to reopen it.
 Read this file, [`gravity/CURRENT_STATUS.md`](gravity/CURRENT_STATUS.md) and
 the binding [`../CLAUDE.md`](../CLAUDE.md) before starting a calculation.
 
+Rendered snapshot: [current theory-map PDF](diagrams/theory_map_current.pdf)
+([SVG](diagrams/theory_map_current.svg),
+[Mermaid source](diagrams/theory_map_current.mmd)).  The JSON registry and
+this Markdown file remain authoritative if a rendered snapshot becomes stale.
+
 ## How to use the map
 
 Before a new calculation:
@@ -32,8 +37,14 @@ search must be widened before a new route is authorized.
 The scientific label and route state answer different questions:
 
 - `DERIVED`, `STRUCTURAL`, `PATTERN`, `OPEN` say how strong the evidence is;
-- `ACCEPTED`, `BOUNDED_NO_GO`, `OPEN_GATE`, `ACTIVE_GATE`, `METHOD_CONTROL`
-  and `PATTERN_CONTROL` say what to do with the route next.
+- `ACCEPTED`, `BOUNDED_NO_GO`, `OPEN_GATE`, `BLOCKED_GATE`, `ACTIVE_GATE`,
+  `METHOD_CONTROL` and `PATTERN_CONTROL` say what to do with the route next.
+
+A solid arrow is a hard mathematical dependency.  For every such arrow the
+machine registry records the concrete object supplied by the source without
+which the target cannot be formulated.  A dotted arrow is only a method
+control, obstruction or interpretation gate; it must never be read as an
+enabling dependency or as chronology disguised as logic.
 
 A `BOUNDED_NO_GO` is never an unrestricted impossibility claim.  Its exact
 kill scope and reopening condition are in the JSON registry.
@@ -63,8 +74,8 @@ flowchart TB
         N4["NH-FIRST-TANGENT<br/>first 1440D symplectic response"]
         N5["NH-SECOND-TANGENT<br/>accepted two-step response"]
         N6["P-CONSTRAINT-QUOTIENT<br/>no exact coarse quotient"]
-        N6R["P-REFINEMENT-CONSTRAINT<br/>ACTIVE: gauge restoration"]
-        N7["P-WAVES<br/>local waves / spatial operator open"]
+        N6R["P-REFINEMENT-CONSTRAINT<br/>ACTIVE: complete K600/K0/K1 alignment"]
+        N7["P-WAVES<br/>independent spatial/wave diagnostic open"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -78,37 +89,53 @@ flowchart TB
 
     subgraph SCALE["Scale and downstream physics"]
         S1["S-SCALE-NOGO<br/>no absolute classical tick"]
-        S2["P-G-PLANCK<br/>G / Planck units open"]
-        S3["P-MATTER-SM<br/>particles / SM open"]
+        D0["P-DIMENSIONAL-SOURCE<br/>non-fitted scale / quantum input absent"]
+        CL["P-CONTINUUM-LIMIT<br/>local physical continuum open"]
+        S2["P-G-PLANCK<br/>BLOCKED: prerequisites absent"]
+        S3["P-MATTER-SM<br/>independent matter construction open"]
     end
 
-    F0 --> F1 --> H1 --> H2 --> H3 --> H4 --> H5
+    F0 --> F1 --> H1 --> H2
+    H2 --> H3
+    H2 --> H4 --> H5
+    H3 -. local-selector firewall .-> H4
     H5 --> H6
     H4 --> H7
     H5 --> H8
 
-    H1 --> N1 --> N2 --> N3 --> N4 --> N5 --> N6 --> N6R --> N7 --> N8
+    H1 --> N1 --> N2 --> N3
+    H1 --> N4 --> N5
+    N3 -. internal-kernel firewall .-> N4
+    N5 --> N6 --> N6R
+    N5 --> N7 --> N8
+    N6R -. physical-carrier / refinement test .-> N7
     H4 --> N5
 
     F1 --> C1 --> C2
     C1 -. method control .-> N5
+    C2 -. operator-form control .-> N7
     F1 --> C3
     F1 --> C4
+    F0 --> C5
     C3 -. refinement pattern .-> N6R
     C4 -. singular control .-> N6R
-    C5 -. matched configuration carrier .-> N6R
+    C5 --> N6R
 
     F1 --> S1
-    S1 -. physical scale lift .-> N5
-    S1 --> S2
-    C3 --> S2
-    N7 --> S2
-    N6R --> S3
+    S1 -->|exact scale lift| N5
+    S1 -. proves source is missing .-> D0
+    C3 --> CL
+    N6R --> CL
+    D0 --> S2
+    N8 --> S2
+    CL --> S2
+    CL -. coupling interpretation .-> S3
 
     classDef foundation fill:#d9edf7,stroke:#31708f,color:#111;
     classDef accepted fill:#dff0d8,stroke:#3c763d,color:#111;
     classDef noGo fill:#f2dede,stroke:#a94442,color:#111;
     classDef open fill:#fcf8e3,stroke:#8a6d3b,color:#111;
+    classDef blocked fill:#ffe0b2,stroke:#c25b00,stroke-width:3px,color:#111;
     classDef active fill:#eadcff,stroke:#6f42c1,stroke-width:4px,color:#111;
     classDef control fill:#eeeeee,stroke:#666,color:#111;
     classDef pattern fill:#fff1b8,stroke:#9a7b00,color:#111;
@@ -116,7 +143,8 @@ flowchart TB
     class F0,F1 foundation;
     class H1,H4,H5,N1,N2,N4,N5 accepted;
     class H2,H3,H7,N3,N6,S1 noGo;
-    class H6,H8,N7,N8,S2,S3 open;
+    class H6,H8,N7,N8,D0,CL,S3 open;
+    class S2 blocked;
     class N6R active;
     class C1,C2,C4,C5 control;
     class C3 pattern;
@@ -124,6 +152,7 @@ flowchart TB
 
 The red nodes are bounded negatives, not failed projects.  They tell us
 which exact argument must not be rerun under unchanged hypotheses.  The
+orange node is unreachable until its displayed prerequisites exist.  The
 purple node is the only active calculation.
 
 ## Route ledger
@@ -152,11 +181,13 @@ purple node is the only active calculation.
 | `R-FRIEDMANN` | PATTERN | PATTERN_CONTROL | Three refinement levels approach the homogeneous Friedmann acceleration; no convergence theorem | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONSTRAINT-QUOTIENT` | DERIVED | BOUNDED_NO_GO | The regular two-slab map has open pre/post images and no exact local quotient selected by coarse Legendre degeneracy | [bounded no-go](gravity/gravity_600cell_finite_height_constraint_quotient_result.md) |
-| `P-REFINEMENT-CONSTRAINT` | OPEN | ACTIVE_GATE | A canonical K0/K1 tangential carrier exists, but no matched on-shell two-resolution family yet shows pseudo-gauge directions converging to an exact constraint kernel | [nested carrier result](gravity/gravity_600cell_nested_vertex_displacement_result.md) |
-| `P-WAVES` | OPEN | OPEN_GATE | No physical graviton, wave equation or spatial tensor operator is derived | [old Jacobi firewall](gravity/gravity_600cell_dust_three_slice_jacobi_result.md) |
+| `P-REFINEMENT-CONSTRAINT` | OPEN | ACTIVE_GATE | The K0/K1 tangential carrier is canonical, but its missing K600/K0 source link must be certified before it can test the original coarse pseudo-constraints | [alignment correction](gravity/gravity_600cell_complete_nested_displacement_correction.md) |
+| `P-WAVES` | OPEN | OPEN_GATE | The accepted three-slice Jacobi operator licenses an independent blind spatial-operator diagnostic now; no physical graviton or stable wave law is derived | [Jacobi operator and firewall](gravity/gravity_600cell_dust_three_slice_jacobi_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
-| `P-G-PLANCK` | OPEN | OPEN_GATE | `G` and Planck units require both physical local dynamics and independently derived scale breaking | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
-| `P-MATTER-SM` | OPEN | OPEN_GATE | No particles, masses, gauge algebra or Standard-Model sector are derived in the active public theory | [repository scope](../README.md) |
+| `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
+| `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
+| `P-G-PLANCK` | OPEN | BLOCKED_GATE | `G` and Planck units are unreachable until a dimensional/quantum source, physical causal speed and continuum action normalization all exist | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
+| `P-MATTER-SM` | OPEN | OPEN_GATE | Matter construction is an independent open branch, not an output of gravity refinement; no particles, masses, gauge algebra or Standard-Model sector are derived | [repository scope](../README.md) |
 
 ## No-go ledger and reopening rules
 
@@ -184,18 +215,45 @@ restriction is an exact left inverse and the spatial tangential rank is 7920.
 This removes post-hoc eigenvector matching for that declared carrier, but it
 does not transport momenta or the normal/lapse component.
 
+The coarse quotient no-go, however, lives on the original 120-vertex
+`K600`, not on `K0`.  The active calculation is therefore the missing
+`K600 -> K0` normalized-face derivative and its composition with `K0 -> K1`.
+Until that source link passes, the accepted two-level map cannot be cited as
+tracking the coarse pseudo-constraint carrier under refinement.
+
 The existing `CTRL-REFINED-H4-CONSTRAINT` result remains a different
 stationary, homogeneous, single-level control.  The active route must now
-construct a matched on-shell `K1` finite-height seed with the same action,
-physical radius and conserved-matter normalization as `K0`.  Only after that
-may it preregister singular-value/coupling scaling toward an exact kernel.  If
-the matched seed does not exist or temporal schedule ambiguity survives at
-the effective boundary level, the refinement route closes; comparing
-unmatched Hessians or post-hoc mode overlaps is forbidden.
+complete the three-level spatial chain, then formulate a level-matched
+on-shell background normalization.  Existing static constraints already warn
+that exact finite-level radius, mass and stationarity cannot simply be assumed
+simultaneously.  Only after both gates may it preregister scaling toward an
+exact kernel; comparing unmatched Hessians or post-hoc mode overlaps is
+forbidden.
 
-Until this gate passes, `P-WAVES`, `P-C`, `P-G-PLANCK` and `P-MATTER-SM`
-remain blocked.  The accepted tangent is not a graviton, a value of `c`, a
-physical tick or local general relativity.
+`P-WAVES` is not logically serialized behind this refinement gate.  The
+already accepted `K600` three-slice Jacobi equation supplies a separate,
+target-free test: classify its `M,N,V` operators and compare its blind
+generalized stiffness sectors with an independently fixed spatial operator.
+That diagnostic can run in parallel.  What remains blocked until a physical
+carrier or invariant observable is derived is the interpretation of any such
+sector as a graviton.  `P-C` and the independent `P-MATTER-SM` construction
+remain open; `P-G-PLANCK` remains blocked.  The accepted tangent by itself is
+not a graviton, a value of `c`, a physical tick or local general relativity.
+
+`P-G-PLANCK` is now explicitly `BLOCKED_GATE`, not merely an ordinary open
+descendant.  `S-SCALE-NOGO` proves that the present classical theory supplies
+no absolute unit, while neither the Friedmann pattern nor a candidate wave
+sector creates one.  The map therefore exposes the missing independent
+`P-DIMENSIONAL-SOURCE`; its physical nature is **OPEN** and unspecified.
+Even such a source would not suffice by itself: a physical causal speed and a
+local continuum action normalization are separate hard prerequisites.
+
+The edge audit also removes two other chronology arrows.  Failure of the
+tested local selectors is a firewall, not the object that generates branch-B
+extendibility.  Likewise the rank-239 internal-kernel analysis is a firewall,
+not the construction of the complete 1440-dimensional forced tangent.  The
+matter/Standard-Model branch is independent and is no longer drawn as an
+automatic consequence of gravity refinement.
 
 ## Update invariant
 
@@ -205,6 +263,7 @@ The machine verifier requires:
 - valid evidence labels and route states;
 - existing evidence files and valid dependency IDs;
 - no dependency cycle;
+- one concrete supplied object for every hard dependency and no extra edge;
 - hypotheses, scope and duplicate-search terms for every route;
 - kill scopes and reopening conditions for every bounded no-go;
 - a next test for every open or active gate;

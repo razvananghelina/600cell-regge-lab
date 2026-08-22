@@ -69,17 +69,42 @@ This is **DERIVED COMPUTATIONAL / STRUCTURAL INFRASTRUCTURE**, not restored
 gauge.  It transports neither normal/lapse displacements nor momenta; the
 existing five-parameter inverse cotangent ambiguity remains.
 
-The next gate is still narrower than “run a refined Hessian.”  First derive a
-matched on-shell `K1` finite-height seed using the same action, physical radius
-and conserved-matter normalization as `K0`.  Only then can the frozen nested
-carrier test a preregistered cross-resolution scaling law toward an exact
-kernel.  If no matched seed exists, the comparison is ill posed and the route
-closes.
+The audit then exposed a missing link: the coarse no-go lives on the original
+120-vertex `K600`, while this accepted map starts at `K0=P(sd K600)`.  The
+active preregistered test is now the normalized-face prolongation
+`K600 -> K0` and its composition with `K0 -> K1`.  Only if that exact source
+left inverse passes may the route formulate a matched on-shell background.
+No refined Hessian is licensed before both gates.
 
 The repository's stationary refined `H4` constrained response is a method
 control, not that family: it uses one barycentric level, `tau0=0.0102`,
 selected rank masses and only the homogeneous invariant sector.  Do not rerun
 it or present it as convergence.
+
+The spatial/wave diagnostic is not logically serialized behind this
+refinement calculation.  The accepted `K600` three-slice Jacobi equation
+already supplies target-free operators `M,N,V`, so their kinetic/stiffness
+classification and comparison with an independently fixed intrinsic spatial
+operator can proceed as a parallel probe.  Without a physical constraint
+carrier or invariant observable, however, any spectral correspondence is
+only **STRUCTURAL** and cannot be called a graviton or physical dispersion
+law.
+
+A systematic arrow audit now distinguishes hard dependencies from work
+chronology.  Every solid edge in `docs/theory_map.json` names the concrete
+object supplied by its source; the registered map verifier requires an exact
+one-to-one match between that ledger and `depends_on`.  Dotted edges are
+controls, obstructions or interpretation gates only.  In particular the
+spatial/wave diagnostic can run from the accepted two-step response in
+parallel, while its graviton interpretation still needs an invariant physical
+carrier.
+
+`P-G-PLANCK` is explicitly **BLOCKED**, not merely open.  No existing node
+supplies the non-fitted dimensional and quantum normalization required by the
+scale no-go, and no local physical continuum action normalization has been
+derived.  The missing `P-DIMENSIONAL-SOURCE` and `P-CONTINUUM-LIMIT` are now
+separate open nodes.  Matter construction is also an independent route, not
+an automatic descendant of gravity refinement.
 
 No graviton, wave equation, limiting speed, absolute tick, `G`, Planck scale
 or particle result has been derived.  Only targeted and governance verifiers

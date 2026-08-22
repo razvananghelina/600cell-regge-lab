@@ -13,6 +13,10 @@ no-go results, repository-known controls, search aliases and the single
 active gate. The status note records the accepted checkpoint, complete
 hypotheses, exact artifact hashes and current numerical margins.
 
+For a visual overview, open the
+[rendered theory-map PDF](diagrams/theory_map_current.pdf) or its
+[scalable SVG](diagrams/theory_map_current.svg).
+
 ## Current finite-height chain
 
 Read in this order:

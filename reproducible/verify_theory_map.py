@@ -21,6 +21,7 @@ EXPECTED_STATES = {
     "ACCEPTED",
     "BOUNDED_NO_GO",
     "OPEN_GATE",
+    "BLOCKED_GATE",
     "ACTIVE_GATE",
     "METHOD_CONTROL",
     "PATTERN_CONTROL",
@@ -159,6 +160,44 @@ check(
     f"bad={bad_dependencies}, cycle={cycle}",
 )
 
+dependency_edges = data.get("dependency_edges", [])
+edge_pairs: list[tuple[str, str]] = []
+bad_edge_records: list[str] = []
+for index, edge in enumerate(dependency_edges):
+    if not isinstance(edge, dict):
+        bad_edge_records.append(f"{index}:not-object")
+        continue
+    source = edge.get("source")
+    target = edge.get("target")
+    provides = edge.get("provides")
+    if (
+        not isinstance(source, str)
+        or source not in routes_by_id
+        or not isinstance(target, str)
+        or target not in routes_by_id
+        or source == target
+        or not isinstance(provides, str)
+        or not provides.strip()
+    ):
+        bad_edge_records.append(f"{index}:{source}->{target}")
+        continue
+    edge_pairs.append((source, target))
+
+declared_pairs = {
+    (dependency, route["id"])
+    for route in routes
+    for dependency in route["depends_on"]
+}
+ledger_pairs = set(edge_pairs)
+check(
+    "every hard dependency has one concrete object ledger and no chronology-only edge",
+    not bad_edge_records
+    and len(edge_pairs) == len(ledger_pairs)
+    and ledger_pairs == declared_pairs,
+    f"records={len(edge_pairs)}, declared={len(declared_pairs)}, bad={bad_edge_records}, "
+    f"missing={sorted(declared_pairs-ledger_pairs)}, extra={sorted(ledger_pairs-declared_pairs)}",
+)
+
 bad_aliases = []
 for route in routes:
     aliases = route["search_terms"]
@@ -192,7 +231,7 @@ check(
 bad_open = [
     route["id"]
     for route in routes
-    if route["route_state"] in {"OPEN_GATE", "ACTIVE_GATE"}
+    if route["route_state"] in {"OPEN_GATE", "BLOCKED_GATE", "ACTIVE_GATE"}
     and not (
         route["status"] == "OPEN"
         and isinstance(route.get("next_test"), str)
