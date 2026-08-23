@@ -1,0 +1,213 @@
+{
+  "adversarial_artifact_commit": "18af998",
+  "adversarial_resolved_size": 52,
+  "classification": {
+    "complete_56_cell_classification": "OPEN",
+    "continuum_refinement": "OPEN / NOT COMPUTED",
+    "dispersion_or_speed": "OPEN / NOT COMPUTED",
+    "noncommuting_matrix_pencil": "OPEN / NOT COMPUTED",
+    "physical_graviton": "OPEN / NOT COMPUTED",
+    "physical_tensor_or_constraint_carrier": "OPEN / NOT COMPUTED",
+    "universal_intrinsic_H3_simultaneous_diagonalization": "BOUNDED_NO_GO"
+  },
+  "common_resolved_size": 24,
+  "common_resolved_witnesses": [
+    {
+      "adversarial_maximum_ratio": "790.799646943562857182542980581",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "primary_margin": "2.40232221862423899e+02",
+      "sector_index": 4
+    },
+    {
+      "adversarial_maximum_ratio": "3953.88399806253189192292745141",
+      "operator": "Omega",
+      "pair": "even_even",
+      "primary_margin": "1.21380197819614841e+03",
+      "sector_index": 4
+    },
+    {
+      "adversarial_maximum_ratio": "790.799646943562857182542980581",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "primary_margin": "2.40232221862423899e+02",
+      "sector_index": 5
+    },
+    {
+      "adversarial_maximum_ratio": "3953.88399806253189192292745141",
+      "operator": "Omega",
+      "pair": "even_even",
+      "primary_margin": "1.21380197819614841e+03",
+      "sector_index": 5
+    },
+    {
+      "adversarial_maximum_ratio": "140.717305067241366884127488417",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "primary_margin": "2.56332802717753339e+02",
+      "sector_index": 6
+    },
+    {
+      "adversarial_maximum_ratio": "910.380602106026558692447869422",
+      "operator": "Omega",
+      "pair": "even_even",
+      "primary_margin": "1.59255058921888667e+03",
+      "sector_index": 6
+    },
+    {
+      "adversarial_maximum_ratio": "790.799646943562857182542980581",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "primary_margin": "2.40232221862423899e+02",
+      "sector_index": 4
+    },
+    {
+      "adversarial_maximum_ratio": "3953.88399806253189192292745141",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "primary_margin": "1.21380197819614841e+03",
+      "sector_index": 4
+    },
+    {
+      "adversarial_maximum_ratio": "790.799646943562857182542980581",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "primary_margin": "2.40232221862423899e+02",
+      "sector_index": 5
+    },
+    {
+      "adversarial_maximum_ratio": "3953.88399806253189192292745141",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "primary_margin": "1.21380197819614841e+03",
+      "sector_index": 5
+    },
+    {
+      "adversarial_maximum_ratio": "140.717305067241366884127488417",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "primary_margin": "2.56332802717753339e+02",
+      "sector_index": 6
+    },
+    {
+      "adversarial_maximum_ratio": "910.380602106026558692447869422",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "primary_margin": "1.59255058921888667e+03",
+      "sector_index": 6
+    },
+    {
+      "adversarial_maximum_ratio": "790.799646943562857182542980581",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "primary_margin": "2.40232221862423899e+02",
+      "sector_index": 4
+    },
+    {
+      "adversarial_maximum_ratio": "3953.88399806253189192292745141",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "primary_margin": "1.21380197819614841e+03",
+      "sector_index": 4
+    },
+    {
+      "adversarial_maximum_ratio": "790.799646943562857182542980581",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "primary_margin": "2.40232221862423899e+02",
+      "sector_index": 5
+    },
+    {
+      "adversarial_maximum_ratio": "3953.88399806253189192292745141",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "primary_margin": "1.21380197819614841e+03",
+      "sector_index": 5
+    },
+    {
+      "adversarial_maximum_ratio": "140.717305067241366884127488417",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "primary_margin": "2.56332802717753339e+02",
+      "sector_index": 6
+    },
+    {
+      "adversarial_maximum_ratio": "910.380602106026558692447869422",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "primary_margin": "1.59255058921888667e+03",
+      "sector_index": 6
+    },
+    {
+      "adversarial_maximum_ratio": "790.799646943562857182542980581",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "primary_margin": "2.40232221862423899e+02",
+      "sector_index": 4
+    },
+    {
+      "adversarial_maximum_ratio": "3953.88399806253189192292745141",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "primary_margin": "1.21380197819614841e+03",
+      "sector_index": 4
+    },
+    {
+      "adversarial_maximum_ratio": "790.799646943562857182542980581",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "primary_margin": "2.40232221862423899e+02",
+      "sector_index": 5
+    },
+    {
+      "adversarial_maximum_ratio": "3953.88399806253189192292745141",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "primary_margin": "1.21380197819614841e+03",
+      "sector_index": 5
+    },
+    {
+      "adversarial_maximum_ratio": "140.717305067241366884127488417",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "primary_margin": "2.56332802717753339e+02",
+      "sector_index": 6
+    },
+    {
+      "adversarial_maximum_ratio": "910.380602106026558692447869422",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "primary_margin": "1.59255058921888667e+03",
+      "sector_index": 6
+    }
+  ],
+  "inherited_label_counts": {
+    "adversarial": {
+      "ENTRYWISE_MIXING_RESOLVED": 52,
+      "ENTRYWISE_OPEN": 4
+    },
+    "primary": {
+      "COMMUTES_CONSISTENT": 8,
+      "INTERTWINING_OPEN": 24,
+      "MIXING_RESOLVED": 24
+    }
+  },
+  "inherited_outcomes": {
+    "adversarial": "ADVERSARIAL_H3_JACOBI_INTERTWINING_OPEN",
+    "primary": "CURRENT_H3_JACOBI_INTERTWINING_OPEN"
+  },
+  "input_sha256": {
+    "adversarial_json": "7187d5bae031a524c6cef09977947f9a48a2b743f48085cf76c5f4293a85987d",
+    "adversarial_source": "707d010206ecedb38341b8e82d39a60c8533530ed952d6857c9ad6cb23374bee",
+    "primary_json": "1e5a01b8bb2892a5518f717b7a7667a1a4ce834a5361183da55392504d7dd388",
+    "primary_source": "5494c4b86a6be73b93b168b1fff0a928a0b01189d5806f432b6fa48aac9063b3",
+    "protocol": "864edc7f11d40007bdbc409f19cf1ac550dc52fdee53d4cdc1b48610d4623da0"
+  },
+  "outcome": "H3_JACOBI_UNIVERSAL_INTERTWINING_BOUNDED_NO_GO",
+  "passed": 10,
+  "primary_artifact_commit": "616050a",
+  "primary_resolved_size": 24,
+  "protocol_commit": "f11b542",
+  "tests": 10,
+  "universe_size": 56
+}
