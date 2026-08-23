@@ -256,6 +256,20 @@ include the restriction/subspace errors and the observed zero-consistent
 projector leakage.  Thus the companion cannot treat measured leakage as
 exactly zero for free.
 
+Explicitly, for `X=Gamma,Omega`, first use
+
+```text
+epsilon_XS = epsilon_X
+           + 2 eta_S (||X||2 + epsilon_X)
+           + 1000 eps_machine (30d) max(1,||X||2),
+```
+
+and then pass to the restricted companion the conservative envelope
+
+```text
+epsilon_Xshape = epsilon_XS + ||R_P(X)||2 + epsilon_Pinv(X).
+```
+
 Use the inverse perturbation bound
 
 ```text
