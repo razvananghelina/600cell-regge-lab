@@ -104,6 +104,22 @@ def sf(value: float) -> str:
     return f"{value:.17e}"
 
 
+def json_native(value: object) -> object:
+    if isinstance(value, dict):
+        return {key: json_native(item) for key, item in value.items()}
+    if isinstance(value, (list, tuple)):
+        return [json_native(item) for item in value]
+    if isinstance(value, np.bool_):
+        return bool(value)
+    if isinstance(value, np.integer):
+        return int(value)
+    if isinstance(value, np.floating):
+        return float(value)
+    if isinstance(value, np.complexfloating):
+        raise TypeError("complex NumPy scalar is not a licensed JSON value")
+    return value
+
+
 def operator_norm(matrix: np.ndarray) -> float:
     if matrix.size == 0:
         return 0.0
@@ -890,7 +906,7 @@ report = {
     "tests": tests,
     "passed": passed,
 }
-OUTPUT.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n")
+OUTPUT.write_text(json.dumps(json_native(report), indent=2, sort_keys=True) + "\n")
 
 print("-" * 78)
 print(f"labels={dict(label_counts)}")
