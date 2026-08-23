@@ -6,6 +6,7 @@ The decisive test constructs no null-space basis W and no companion matrix.
 """
 
 from collections import Counter
+from itertools import combinations
 import ast
 import hashlib
 import json
