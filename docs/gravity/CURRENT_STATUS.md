@@ -87,14 +87,50 @@ nontrivial local physical carrier, but it does place the temporal Jacobi
 operators and the action-derived spatial `H_3` on the same exact quotient
 `E/span{scale}`, of dimension `719`.
 
-`P-WAVES` remains the only active gate.  Its next test is now the complete
-target-free commutator/intertwiner census between induced `H_3` eigenspaces
-and the induced current `Gamma,Omega` operators on that quotient.  This test
-is **STRUCTURAL**, is attackable without waiting for refinement and must not
-select favorable eigenspaces after inspection.  Commutation would give
-simultaneous finite modes; resolved mixing would close the simple scalar
-dispersion shortcut.  Neither result by itself supplies a graviton, exact
-physical constraint carrier or continuum limit.
+The complete `H_3` simultaneous-mode shortcut has now reached a bounded
+no-go.  The corrected primary route returned
+
+```text
+CURRENT_H3_JACOBI_INTERTWINING_OPEN
+15/15 PASS
+8 commute-consistent, 24 open, 24 mixing-resolved.
+```
+
+The mechanically different `100/160`-digit entrywise route returned
+
+```text
+ADVERSARIAL_H3_JACOBI_INTERTWINING_OPEN
+12/12 PASS
+4 open, 52 mixing-resolved.
+```
+
+Both inherited `OPEN` labels remain correct because their frozen hierarchies
+required a fully resolved `56`-cell census.  A separately preregistered
+logical reconciliation, which performs no matrix computation, returned
+
+```text
+H3_JACOBI_UNIVERSAL_INTERTWINING_BOUNDED_NO_GO
+10/10 PASS
+24/24 primary resolved cells independently corroborated.
+```
+
+Its artifact SHA-256 is
+
+```text
+ccb9b9d810854ac9bd193f9e7ca47f840eeb39b057d76882c12f62c44ceddbf0
+```
+
+Thus intrinsic `H_3` eigenspaces do not simultaneously diagonalize the
+complete current recurrence.  Deleting the resolved mixing or selecting only
+favorable sectors would be fitting.
+
+`P-WAVES` remains the only active gate, but the `H_3` no-go is now a dotted
+obstruction rather than its parent.  The next target-free test is the complete
+noncommuting quadratic-pencil/companion census on the exact scale quotient,
+over all schedules and sectors.  It can establish only **STRUCTURAL** local
+temporal stability or hyperbolicity.  Without an independently selected
+spatial tensor/constraint observable carrier it cannot yield a graviton,
+dispersion relation, effective speed or continuum limit.
 
 The targeted exact/control verifier returned
 
@@ -184,22 +220,23 @@ selected rank masses and only the homogeneous invariant sector.  Do not rerun
 it or present it as convergence.
 
 The spatial/wave diagnostic is not logically serialized behind the
-refinement calculation.  Its temporal Jacobi half and intrinsic spatial
-`H_3` are now both complete on the common scale quotient, so their
-intertwining can be attacked immediately.  Without a physical constraint
-carrier or invariant observable, any resulting spectral correspondence
-remains only **STRUCTURAL** and cannot be called a graviton or physical
-dispersion law.
+refinement calculation.  The intrinsic-`H_3` intertwining shortcut is now a
+bounded no-go, while the full current noncommuting recurrence can still be
+attacked directly from the accepted two-step response.  Without a physical
+constraint carrier, spatial tensor observable or refinement-stable
+dictionary, any recurrence-root classification remains only **STRUCTURAL**
+and cannot be called a graviton or physical dispersion law.
 
 A systematic arrow audit now distinguishes hard dependencies from work
 chronology.  Every solid edge in `docs/theory_map.json` names the concrete
 object supplied by its source and the target object which becomes undefined
 without it; the registered map verifier requires an exact one-to-one match
 between that ledger and `depends_on`.  Dotted edges are
-controls, obstructions or interpretation gates only.  In particular the
-spatial/wave diagnostic can run from the accepted two-step response in
-parallel, while its graviton interpretation still needs an invariant physical
-carrier.
+controls, obstructions or interpretation gates only.  The `H_3` bounded
+no-go therefore points to `P-WAVES` with a dotted edge: it constrains but does
+not construct the next full-pencil calculation.  That calculation can run
+from the accepted two-step response in parallel with refinement, while its
+graviton interpretation still needs an invariant physical carrier.
 
 `P-G-PLANCK` is explicitly **BLOCKED**, not merely open.  No existing node
 supplies the non-fitted dimensional and quantum normalization required by the

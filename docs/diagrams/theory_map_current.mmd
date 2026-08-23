@@ -37,7 +37,8 @@ flowchart TB
         NL["P-EDGE-LINE-LAPLACIAN<br/>flat 600D complement: bounded no-go"]
         NS["P-ACTION-SHAPE-RECURRENCE<br/>literal shape split mixes: bounded no-go"]
         NC["P-INTRINSIC-CURVATURE-CARRIER<br/>only global scale removed: bounded no-go"]
-        N7["P-WAVES<br/>ACTIVE: H3/Jacobi intertwining on scale quotient"]
+        NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
+        N7["P-WAVES<br/>ACTIVE: full noncommuting recurrence"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -79,7 +80,9 @@ flowchart TB
     N5 --> NS
     F0 --> NC
     N5 --> NC
-    NC --> N7
+    N5 --> NH3
+    NC --> NH3
+    NH3 -. simultaneous-mode no-go .-> N7
     NL -. comparator no-go .-> N7
     NS -. shape-carrier no-go .-> N7
     N6R -. physical-carrier / refinement test .-> N7
@@ -130,7 +133,7 @@ flowchart TB
 
     class F0,F1,L0 foundation;
     class H1,H4,H5,N1,N2,N4,N5,L1 accepted;
-    class H2,H3,H7,N3,N6,NL,NS,NC,S1,L2 noGo;
+    class H2,H3,H7,N3,N6,NL,NS,NC,NH3,S1,L2 noGo;
     class H6,H8,N6R,N8,D0,CL,S3,L3 open;
     class S2,L7 blocked;
     class N7,L4 active;

@@ -15,7 +15,7 @@ which merely motivated, preceded, obstructed or calibrated another route is
 represented as a dotted control edge or omitted from `depends_on`.
 
 The complete machine-readable answer is the `dependency_edges` array in
-[`theory_map.json`](theory_map.json).  Every one of its `37` records now
+[`theory_map.json`](theory_map.json).  Every one of its `38` records now
 contains both:
 
 - `provides`: the object supplied by the source;
@@ -41,10 +41,21 @@ These changes remove false support as well as false serialization.  In
 particular, neither the refinement alignment route nor its coarse no-go is a
 hard prerequisite for the current `P-WAVES` calculation.
 
+The later `H_3` intertwining result caused one further route decomposition,
+not a retrospective correction to the earlier calculation.  The former hard
+edge `P-INTRINSIC-CURVATURE-CARRIER -> P-WAVES` supplied the spatial half of
+that specific intertwining test.  Once the test became a bounded no-go, it
+was split into `P-H3-JACOBI-INTERTWINING`, with solid inputs from the temporal
+Jacobi and intrinsic-curvature routes.  Its edge to the broader `P-WAVES`
+programme is dotted: a failed shortcut is an obstruction, not an object which
+constructs the remaining full noncommuting recurrence.
+
 ## Surviving dependency classes
 
-The other `35` previously declared arrows survived, and the two corrected
-direct action arrows give `37` hard dependencies in the revised graph.  Their
+The original audit retained `35` previously declared arrows and introduced
+the two correct direct-action replacements.  The later `H_3` route split
+replaced one broad hard edge with two narrower, concrete inputs, giving `38`
+hard dependencies in the current graph.  Their
 missing objects fall into the following explicit classes:
 
 | Class | Hard object which would be absent |
@@ -55,7 +66,7 @@ missing objects fall into the following explicit classes:
 | one tangent factor to two-step response | one of the two factors in the canonical composition |
 | invariant region to infinite/basin question | a certified infinite finite-step sequence or the meaning of the `ENTERED_D` terminal label |
 | current temporal response to mode tests | the `M,N,V` or induced `Gamma,Omega` operators |
-| intrinsic curvature to `P-WAVES` | the exact scale quotient and action-derived spatial `H_3` operator |
+| current temporal and intrinsic curvature to the `H_3` subroute | the complete `Gamma/Omega` blocks, exact scale quotient and intrinsic `H_3` operator |
 | physical wave sectors to `P-C` | a common temporal/spatial coefficient ratio |
 | coherent refinement to continuum | a common physical carrier and constraint/observable classifier across levels |
 | scale, speed and continuum to Planck physics | absolute quantum units, causal conversion and continuum Newton-coupling normalization |
@@ -66,16 +77,20 @@ records.
 
 ## Active-route consequence
 
-`P-WAVES` has exactly two hard inputs:
+The bounded `P-H3-JACOBI-INTERTWINING` subroute has exactly two hard inputs:
 
 1. `NH-SECOND-TANGENT` supplies the current temporal Jacobi operators;
 2. `P-INTRINSIC-CURVATURE-CARRIER` supplies the intrinsic spatial operator
    and the common global-scale quotient.
 
-Therefore the preregistered temporal/spatial commutator/intertwiner census is
-attackable now.  `P-REFINEMENT-CONSTRAINT` remains independently open and is
-needed later for a physical continuum interpretation, not for defining the
-finite intertwining test.
+That subroute is now a bounded no-go.  The broader active `P-WAVES` route has
+one current hard input, `NH-SECOND-TANGENT`, because it supplies the complete
+noncommuting temporal recurrence and its scale lift.  Neither the failed
+`H_3` shortcut nor `P-REFINEMENT-CONSTRAINT` constructs that recurrence.
+Refinement and an independently derived spatial tensor/constraint observable
+remain necessary interpretation gates before any structural root can become
+a physical wave or continuum mode; they are not chronology prerequisites for
+the next finite quadratic-pencil census.
 
 This distinction is **STRUCTURAL governance**, not evidence that propagating
 gravitons exist.

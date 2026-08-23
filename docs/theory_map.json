@@ -45,13 +45,14 @@
     {"source": "NH-SECOND-TANGENT", "target": "P-CONSTRAINT-QUOTIENT", "provides": "the two complete pre-Legendre systems and their regular local canonical maps", "target_undefined_without": "the pre/post Legendre kernels and local image codimensions defining the quotient test would be absent"},
     {"source": "F-ACTION", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the variational action whose matched K600, K0 and K1 Hessians and pseudo-constraint singular values must be compared", "target_undefined_without": "constraint restoration would have no cross-level Hessian or Legendre operator to test"},
     {"source": "CTRL-NESTED-TANGENTIAL-CARRIER", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the canonical complete K600-to-K0-to-K1 tangential configuration chain, including exact source left inverses and the full K0-to-K1 prolongation", "target_undefined_without": "cross-level constraint directions would have no canonical common configuration carrier"},
-    {"source": "NH-SECOND-TANGENT", "target": "P-WAVES", "provides": "two consecutive regular current-branch tangent maps from which the current three-slice Jacobi coefficients can be derived without fitting", "target_undefined_without": "the temporal Gamma and Omega operators in the wave intertwining test would be absent"},
+    {"source": "NH-SECOND-TANGENT", "target": "P-WAVES", "provides": "two consecutive regular current-branch tangent maps and their exact scale lift, from which the complete current three-slice Jacobi recurrence is derived without fitting", "target_undefined_without": "the full quadratic temporal recurrence and its canonical global-scale quotient would be absent"},
     {"source": "F-CARRIER", "target": "P-EDGE-LINE-LAPLACIAN", "provides": "the exact 120-vertex, 720-edge incidence graph whose ordinary edge line-Laplacian is audited", "target_undefined_without": "the comparator graph and its unsigned incidence complement would not be defined"},
     {"source": "F-CARRIER", "target": "P-ACTION-SHAPE-RECURRENCE", "provides": "the literal unsigned vertex-edge incidence whose conformal image defines the tested complement", "target_undefined_without": "the tested conformal image and shape complement would not be defined"},
     {"source": "NH-SECOND-TANGENT", "target": "P-ACTION-SHAPE-RECURRENCE", "provides": "the current action-derived M, Gamma and Omega blocks whose complement invariance is tested", "target_undefined_without": "there would be no temporal operators against which complement invariance could be evaluated"},
     {"source": "F-CARRIER", "target": "P-INTRINSIC-CURVATURE-CARRIER", "provides": "the exact spatial tetrahedron and hinge incidence from which the complete raw-deficit response and intrinsic Regge Hessian are derived", "target_undefined_without": "the complete deficit Jacobian and intrinsic Hessian would have no hinge-supported assembly"},
     {"source": "NH-SECOND-TANGENT", "target": "P-INTRINSIC-CURVATURE-CARRIER", "provides": "the current M,N,V and normalized Jacobi blocks used to test whether the curvature kernel is dynamically preserved", "target_undefined_without": "the target route's dynamic preservation test of the curvature kernel would be undefined"},
-    {"source": "P-INTRINSIC-CURVATURE-CARRIER", "target": "P-WAVES", "provides": "the exact global-scale quotient and action-derived intrinsic H3 operator on which a common temporal/spatial intertwining test is defined", "target_undefined_without": "the spatial operator and common quotient in the wave intertwining test would be absent"},
+    {"source": "NH-SECOND-TANGENT", "target": "P-H3-JACOBI-INTERTWINING", "provides": "the current Gamma and Omega blocks in all four schedules and seven minimal sectors", "target_undefined_without": "the temporal side of the complete H3/Jacobi commutator census would be absent"},
+    {"source": "P-INTRINSIC-CURVATURE-CARRIER", "target": "P-H3-JACOBI-INTERTWINING", "provides": "the exact global-scale quotient and induced intrinsic H3 operator", "target_undefined_without": "the spatial operator and quotient in the complete commutator census would be absent"},
     {"source": "P-WAVES", "target": "P-C", "provides": "temporal kinetic and spatial stiffness coefficients on common candidate propagation sectors", "target_undefined_without": "a temporal-to-spatial coefficient ratio interpretable as a candidate speed could not be formed"},
     {"source": "P-REFINEMENT-CONSTRAINT", "target": "P-CONTINUUM-LIMIT", "provides": "a common physical tangent carrier and constraint-scaling classifier across the nested levels, if the gate passes", "target_undefined_without": "local observables would have no common physical carrier or gauge classifier across refinement levels"},
     {"source": "P-DIMENSIONAL-SOURCE", "target": "P-G-PLANCK", "provides": "a non-fitted dimensionful and quantum normalization converting scale-covariant lattice units to absolute units", "target_undefined_without": "absolute length, time and mass units and the quantum normalization in Planck combinations would be absent"},
@@ -820,12 +821,12 @@
       "branch": "physics-gates",
       "status": "OPEN",
       "route_state": "ACTIVE_GATE",
-      "claim": "The current finite-height Jacobi recurrence and the intrinsic spatial Regge Hessian now descend to the same exact 719-dimensional global-scale quotient. This supplies a canonical structural temporal/spatial pair, but complete intrinsic curvature does not select scalar/vector/tensor or gauge-reduced physical modes and no dispersion law is yet derived.",
-      "scope": "Test temporal/spatial intertwining on the complete scale quotient without deleting modes or fitting a spectrum. A physical graviton interpretation still requires an exact constraint/tensor observable carrier and refinement stability.",
+      "claim": "The current finite-height Jacobi recurrence is canonically defined on the exact 719-dimensional global-scale quotient, but intrinsic H3 does not simultaneously diagonalize it. The full noncommuting quadratic recurrence remains testable without selecting favorable eigenspaces; no physical spatial-frequency or tensor/constraint carrier is yet derived.",
+      "scope": "First classify the complete temporal quadratic pencil on the full scale quotient without an H3 eigenmode split. This is only a structural local recurrence test. A physical wave or graviton interpretation still requires an independently selected spatial tensor/constraint observable carrier and refinement stability.",
       "hypotheses": [
         "NH-SECOND-TANGENT",
         "the certified regular current-branch three-slice Jacobi operator",
-        "an independently derived intrinsic spatial operator",
+        "no deletion of resolved H3-mixing terms and no post-result invariant-subspace selection",
         "for a physical rather than structural interpretation, an invariant observable or physical constraint carrier"
       ],
       "evidence": [
@@ -838,11 +839,12 @@
         "docs/gravity/gravity_600cell_finite_height_jacobi_result.md",
         "docs/gravity/gravity_600cell_edge_line_laplacian_result.md",
         "docs/gravity/gravity_600cell_finite_height_shape_recurrence_result.md",
-        "docs/gravity/gravity_600cell_current_intrinsic_curvature_carrier_result.md"
+        "docs/gravity/gravity_600cell_current_intrinsic_curvature_carrier_result.md",
+        "docs/gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md",
+        "reproducible/gravity_600cell_current_h3_jacobi_intertwining_reconciliation.json"
       ],
       "depends_on": [
-        "NH-SECOND-TANGENT",
-        "P-INTRINSIC-CURVATURE-CARRIER"
+        "NH-SECOND-TANGENT"
       ],
       "search_terms": [
         "600-cell graviton",
@@ -850,7 +852,46 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "Before reading a dispersion spectrum, preregister the complete commutator/intertwiner census between the induced intrinsic H3 eigenspaces and the induced current Gamma/Omega operators on E/span{global scale}. If resolved mixing occurs, close the simple simultaneous-mode dispersion shortcut; do not select favorable eigenspaces after inspection."
+      "next_test": "Preregister a target-free complete quadratic-pencil/companion census for the current Gamma/Omega recurrence on all four schedules, all seven minimal sectors and the exact global-scale quotient. Classify regularity and root-modulus stability with propagated errors, without using H3 eigenvectors or calling any root a graviton."
+    },
+    {
+      "id": "P-H3-JACOBI-INTERTWINING",
+      "title": "Intrinsic-H3 simultaneous-mode shortcut",
+      "branch": "physics-gates",
+      "status": "DERIVED",
+      "route_state": "BOUNDED_NO_GO",
+      "claim": "The universal claim that every induced current Gamma/Omega block commutes with intrinsic H3 on the exact scale quotient is false: all 24 primary resolved-mixing cells are independently resolved by the multiprecision entrywise audit.",
+      "scope": "The fixed current branch-B first-two-slab recurrence, exact intrinsic H3, all four staircase schedules, all seven minimal sectors and both Gamma/Omega operators on E/span{global scale}. It does not cover a different independently derived spatial operator, a physical tensor/constraint carrier, a noncommuting full pencil or refinement.",
+      "hypotheses": [
+        "NH-SECOND-TANGENT",
+        "P-INTRINSIC-CURVATURE-CARRIER",
+        "the exact 719-dimensional global-scale quotient",
+        "the complete 56-cell census with frozen primary and adversarial 10/100 classifiers",
+        "no post-result deletion of mixed sectors"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_600cell_current_h3_jacobi_intertwining_prior_art.md",
+        "docs/gravity/gravity_600cell_current_h3_jacobi_intertwining_protocol.md",
+        "docs/gravity/gravity_600cell_current_h3_jacobi_affine_control_correction_protocol.md",
+        "docs/gravity/gravity_600cell_current_h3_jacobi_intertwining_first_run_failure.md",
+        "docs/gravity/gravity_600cell_current_h3_jacobi_intertwining_adversarial_protocol.md",
+        "docs/gravity/gravity_600cell_current_h3_jacobi_intertwining_adversarial_first_run_failure.md",
+        "docs/gravity/gravity_600cell_current_h3_jacobi_intertwining_reconciliation_protocol.md",
+        "docs/gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md",
+        "reproducible/gravity_600cell_current_h3_jacobi_intertwining_reconciliation.json"
+      ],
+      "depends_on": [
+        "NH-SECOND-TANGENT",
+        "P-INTRINSIC-CURVATURE-CARRIER"
+      ],
+      "search_terms": [
+        "H3 Jacobi intertwining",
+        "intrinsic Hessian temporal commutator",
+        "simultaneous Regge modes",
+        "600-cell H3 Gamma Omega mixing"
+      ],
+      "kill_scope": "Intrinsic H3 eigenspaces cannot simultaneously diagonalize every mandatory current Gamma/Omega block on the exact scale quotient; deleting the independently resolved off-mode terms would be fitting.",
+      "reopen_condition": "An independently selected tensor/constraint observable carrier or different spatial operator, a complete noncommuting matrix-pencil analysis which assumes no common eigenbasis, or a coherent refinement limit with a newly derived exact intertwiner. Selecting only favorable cells from this census does not reopen it."
     },
     {
       "id": "P-C",
