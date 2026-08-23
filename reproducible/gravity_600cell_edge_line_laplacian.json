@@ -1,0 +1,86 @@
+{
+  "carrier": {
+    "edges": 720,
+    "line_degree": 22,
+    "modular_ranks": {
+      "1000003": 120,
+      "101": 120
+    },
+    "unsigned_incidence_complement_dimension": 600,
+    "unsigned_incidence_rank_Q": 120,
+    "vertex_degree": 12,
+    "vertices": 120
+  },
+  "checksums": {
+    "sum_A": 15840,
+    "sum_L": 0,
+    "trace_L": 15840,
+    "trace_L2": 364320
+  },
+  "classification": {
+    "flat_600_dimensional_complement": "DERIVED EXACT",
+    "line_Laplacian_as_combinatorial_control": "STRUCTURAL",
+    "line_graph_identity": "DERIVED EXACT",
+    "physical_gravitational_spatial_operator": "OPEN / NOT SELECTED",
+    "unique_selection_by_symmetry_locality_positivity": "DERIVED NEGATIVE UPSTREAM",
+    "wave_graviton_dispersion_speed": "OPEN / NOT COMPUTED"
+  },
+  "different_carrier_control": {
+    "adversarial_confirmation": "SHIFT_LAPLACIAN_HESSIAN_CORROBORATED",
+    "equal_scale_dimension": 119,
+    "static_vertex_potential_Hessian": "SHIFT_HESSIAN_IS_GRAPH_LAPLACIAN",
+    "unequal_scale_dimension": 0,
+    "unequal_scale_extension": "DYNAMIC_SHIFT_EXTENSION_OBSTRUCTED"
+  },
+  "hostile_controls": {
+    "deleted_incidence_detected": true,
+    "wrong_degree_21_detected": true
+  },
+  "hypotheses": {
+    "carrier": "720 unoriented scalar edge functions",
+    "incidence": "unsigned vertex-edge incidence",
+    "laplacian": "D_line-A_line",
+    "line_graph": "unweighted shared-endpoint graph"
+  },
+  "identities": {
+    "A_line_equals_CCT_minus_2I": true,
+    "L_line_equals_24I_minus_CCT": true,
+    "eigenvalue_24_eigenspace": "ker(C^T)",
+    "eigenvalue_24_multiplicity": 600
+  },
+  "input_sha256": {
+    "commons": "840d921355e040bd4125dc8f8688b9702d63d9119e6f955f6e40b444c2d7d7a7",
+    "dynamic_json": "32d5269b27756a4c6fec4603855db643106e571007d3f3dd1a0a6c69d33a0095",
+    "dynamic_source": "14f2c98e17ca43b32c4f90d2a59cc2b892d801b3ca63d3a8189e4c925592f9ea",
+    "phase_json": "f41d1db3d3e0453c7d8c9fa75d6ea5649f340474fba0eea780cbeaffea52ce1a",
+    "phase_source": "2c9bb28ab6ab0b0a445d2610b80f49bb40353f5e44b41f44ad59108318c52037",
+    "shift_adversarial_json": "d806e2011e288d411dadf9c14d0d5ee92253206c1fdc29df4fd9c187a52206fb",
+    "shift_adversarial_source": "be7c34e32ac01a64ad3a2b8c3add7004e807b9945cf4b5af4e5475b58dac7dbe",
+    "shift_json": "63c9fe41ea4b4de2457f1308a91689786e3871d09ffe8be9008912300e6a4260",
+    "shift_source": "cd07a8e381854e5af3d6aba92b062d65a407bb3ddc2e8643132f60959dc08452"
+  },
+  "kill_scope": "The ordinary unweighted edge line-Laplacian cannot provide a nontrivial frequency ordering on the full unsigned incidence complement and is not uniquely selected by the current symmetry/locality/positivity hypotheses.",
+  "outcome": "EDGE_LINE_LAPLACIAN_COMPARATOR_BOUNDED_NO_GO",
+  "passed": 12,
+  "prior_art_commit": "eaa4af4",
+  "protocol_commit": "2f61995",
+  "reopen_condition": "An action-derived physical carrier and operator, an oriented-cochain field dictionary, or a separately selected refined tensor operator.",
+  "target_firewall": {
+    "Jacobi_coefficient_loaded": false,
+    "Newton_constant_loaded": false,
+    "Planck_input_loaded": false,
+    "action_relative_shape_basis_loaded": false,
+    "continuum_harmonic_loaded": false,
+    "desired_dispersion_loaded": false,
+    "desired_polarization_count_loaded": false,
+    "oriented_Hodge_operator_loaded": false,
+    "particle_input_loaded": false,
+    "speed_of_light_loaded": false
+  },
+  "tests": 12,
+  "upstream_selection_obstruction": {
+    "common_tetrahedron_dimension": 3,
+    "nearest_neighbour_dimension": 4,
+    "symmetric_H4_dimension": 47
+  }
+}
