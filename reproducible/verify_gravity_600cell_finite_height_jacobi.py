@@ -5,7 +5,8 @@ Prior-art gate commit: fc52227.
 Preregistered protocol commit: c82274a.
 No spatial operator, continuum harmonic, propagation speed or physics target is
 loaded.  The script consumes only the two accepted current finite-height
-canonical tangent archives and their frozen metadata.
+canonical tangent archives, their frozen metadata and the separately
+certified binary-product roundoff enclosure.
 """
 
 from collections import Counter
@@ -31,11 +32,15 @@ SECOND_NPZ = HERE / "gravity_600cell_finite_height_second_full_boundary_tangent.
 SECOND_SOURCE = HERE / "verify_gravity_600cell_finite_height_second_full_boundary_tangent.py"
 ADVERSARIAL_JSON = HERE / "gravity_600cell_finite_height_second_full_boundary_tangent_adversarial.json"
 ADVERSARIAL_SOURCE = HERE / "verify_gravity_600cell_finite_height_second_full_boundary_tangent_adversarial.py"
+CORRECTION_JSON = HERE / "gravity_600cell_finite_height_product_roundoff_correction.json"
+CORRECTION_NPZ = HERE / "gravity_600cell_finite_height_product_roundoff_correction.npz"
 OUTPUT = HERE / "gravity_600cell_finite_height_jacobi.json"
 NUMERIC_OUTPUT = HERE / "gravity_600cell_finite_height_jacobi.npz"
 
 PRIOR_ART_COMMIT = "fc52227"
 PROTOCOL_COMMIT = "c82274a"
+CORRECTION_PROTOCOL_COMMIT = "19d5b28"
+CORRECTION_RESULT_COMMIT = "21cbc6c"
 EXPECTED_HASHES = {
     "first_json": "266638aeaa825b327b63a84eda36a499456dc4b4f9a86f964cee5f79d6d6e930",
     "first_npz": "0c34f179821f9d0b74de4906051bbcb7149b4e79881410ea662241adc0aa19bf",
@@ -45,6 +50,8 @@ EXPECTED_HASHES = {
     "second_source": "8c29c66eb4ec253229685cdbe56eb0371fb00860f0f2e15804fca0c7c64ec536",
     "adversarial_json": "1355f8cf339d18c1cf2855ecb1228e97e868d73f7a1ef739e4c11ce9521fcd4b",
     "adversarial_source": "a0793b5cbe865ed1b96c7ab1411474057cc275d4b3bcb158f01d2f92680b2d9d",
+    "correction_json": "919d124b0b76304b6d41bad90365167bca07ea918556834a3d6bd511c7fedfcb",
+    "correction_npz": "90e2dfeca1fa20fe007c1870397322282ad5fa5963312cba6a1b5e615fdc741b",
 }
 OLD_METHOD_CONTROL_HASHES = {
     "first_npz": "816c605da2a655442bbadce7a23965f0822f99e7bdc1d0a4a27af548de85446b",
@@ -351,6 +358,14 @@ def expected_second_keys():
     return direct | products
 
 
+def expected_correction_keys():
+    return {
+        f"product_{left}_{right}_sector{sector}_{level}_tangent_{field}"
+        for left in PARITIES for right in PARITIES for sector in range(7)
+        for level in LEVELS for field in ("midpoint", "radii")
+    }
+
+
 print("=" * 78)
 print("BLIND CURRENT FINITE-HEIGHT JACOBI AND CENTERED-OPERATOR CENSUS")
 print("=" * 78)
@@ -364,24 +379,31 @@ hashes = {
     "second_source": sha256(SECOND_SOURCE),
     "adversarial_json": sha256(ADVERSARIAL_JSON),
     "adversarial_source": sha256(ADVERSARIAL_SOURCE),
+    "correction_json": sha256(CORRECTION_JSON),
+    "correction_npz": sha256(CORRECTION_NPZ),
 }
 first_json = json.loads(FIRST_JSON.read_text())
 second_json = json.loads(SECOND_JSON.read_text())
 adversarial_json = json.loads(ADVERSARIAL_JSON.read_text())
+correction_json = json.loads(CORRECTION_JSON.read_text())
 first_npz = np.load(FIRST_NPZ)
 second_npz = np.load(SECOND_NPZ)
+correction_npz = np.load(CORRECTION_NPZ)
 
 provenance_ok = hashes == EXPECTED_HASHES
 outcomes_ok = (
     first_json.get("outcome") == EXPECTED_OUTCOMES["first"]
     and second_json.get("outcome") == EXPECTED_OUTCOMES["second"]
     and adversarial_json.get("outcome") == EXPECTED_OUTCOMES["adversarial"]
+    and correction_json.get("outcome") == "PRODUCT_ROUNDOFF_CORRECTION_CERTIFIED"
 )
 schemas_ok = (
     len(first_npz.files) == 168
     and set(first_npz.files) == expected_first_keys()
     and len(second_npz.files) == 672
     and set(second_npz.files) == expected_second_keys()
+    and len(correction_npz.files) == 168
+    and set(correction_npz.files) == expected_correction_keys()
 )
 carrier_ok = all(
     tuple(item["dimension"] for item in document["parities"][parity]["sectors"])
@@ -394,7 +416,7 @@ old_rejected = all(
 
 check("all current inputs have exact frozen provenance", provenance_ok, str(hashes))
 check("all three source verifiers have accepted frozen outcomes", outcomes_ok)
-check("both numeric archives have the exact 168/672 schemas", schemas_ok)
+check("the tangent and corrected-product archives have exact schemas", schemas_ok)
 check("both source maps use the frozen seven-sector carrier", carrier_ok)
 check("old-background method controls are excluded by hash", old_rejected)
 
@@ -447,8 +469,8 @@ for left in PARITIES:
                     second_npz[f"{prefix2}_midpoint"], second_npz[f"{prefix2}_radii"]
                 )
                 product_archive = reenclose_binary_matrix(
-                    second_npz[f"{prefix_product}_midpoint"],
-                    second_npz[f"{prefix_product}_radii"],
+                    correction_npz[f"{prefix_product}_midpoint"],
+                    correction_npz[f"{prefix_product}_radii"],
                 )
                 one = split_tangent(t1, size)
                 two = split_tangent(t2, size)
@@ -590,16 +612,16 @@ for left in PARITIES:
                     wrong_stats = residual_stats(wrong)
                     negative_wrong_sign_detected = wrong_stats["has_resolved_nonzero_entry"]
 
-                    corrupted_mid = np.array(second_npz[f"{prefix_product}_midpoint"], copy=True)
+                    corrupted_mid = np.array(correction_npz[f"{prefix_product}_midpoint"], copy=True)
                     corrupted_mid[0, 0] += 1e-3
                     corrupted = reenclose_binary_matrix(
-                        corrupted_mid, second_npz[f"{prefix_product}_radii"]
+                        corrupted_mid, correction_npz[f"{prefix_product}_radii"]
                     )
                     corrupted_stats = residual_stats(direct_product - corrupted)
-                    uncorrupted_mid = np.asarray(second_npz[f"{prefix_product}_midpoint"])
-                    uncorrupted_rad = np.asarray(second_npz[f"{prefix_product}_radii"])
+                    uncorrupted_mid = np.asarray(correction_npz[f"{prefix_product}_midpoint"])
+                    uncorrupted_rad = np.asarray(correction_npz[f"{prefix_product}_radii"])
                     product_error = (
-                        la.norm(uncorrupted_rad, "fro")
+                        float(np.max(uncorrupted_rad))
                         + 1000 * np.finfo(float).eps * (2 * size)
                         * max(1.0, la.norm(uncorrupted_mid, 2))
                     )
@@ -780,6 +802,8 @@ check("the frozen hierarchy assigns exactly one Jacobi outcome", outcome in allo
 artifact = {
     "prior_art_commit": PRIOR_ART_COMMIT,
     "protocol_commit": PROTOCOL_COMMIT,
+    "roundoff_correction_protocol_commit": CORRECTION_PROTOCOL_COMMIT,
+    "roundoff_correction_result_commit": CORRECTION_RESULT_COMMIT,
     "input_sha256": hashes,
     "old_method_control_hashes": OLD_METHOD_CONTROL_HASHES,
     "blind": True,
