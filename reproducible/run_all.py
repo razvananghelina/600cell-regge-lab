@@ -37,6 +37,7 @@ scripts = [
     "verify_gravity_600cell_complete_nested_displacement.py",
     "verify_gravity_600cell_current_intrinsic_curvature_carrier.py",
     "verify_gravity_600cell_current_intrinsic_curvature_carrier_adversarial.py",
+    "verify_gravity_600cell_current_h3_jacobi_intertwining.py",
     "verify_gravity_600cell_dust_action_reduced_scalar.py",
     "verify_gravity_600cell_dust_action_solver_repair.py",
     "verify_gravity_600cell_dust_action_solver_repair_continuation.py",
