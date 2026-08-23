@@ -40,6 +40,7 @@ scripts = [
     "verify_gravity_600cell_current_h3_jacobi_intertwining.py",
     "verify_gravity_600cell_current_h3_jacobi_intertwining_adversarial.py",
     "verify_gravity_600cell_current_h3_jacobi_intertwining_reconciliation.py",
+    "verify_gravity_600cell_current_full_qep_replication.py",
     "verify_gravity_600cell_dust_action_reduced_scalar.py",
     "verify_gravity_600cell_dust_action_solver_repair.py",
     "verify_gravity_600cell_dust_action_solver_repair_continuation.py",
