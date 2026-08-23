@@ -90,7 +90,8 @@ noncommuting temporal recurrence and its scale lift.  Neither the failed
 Refinement and an independently derived spatial tensor/constraint observable
 remain necessary interpretation gates before any structural root can become
 a physical wave or continuum mode; they are not chronology prerequisites for
-the next finite quadratic-pencil census.
+the next adversarial replication of the existing finite quadratic-pencil
+diagnostic.
 
 This distinction is **STRUCTURAL governance**, not evidence that propagating
 gravitons exist.

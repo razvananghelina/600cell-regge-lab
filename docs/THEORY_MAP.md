@@ -295,12 +295,17 @@ open cells cannot restore a universal conjunction after other mandatory
 cells exclude zero by both methods.
 
 `P-WAVES` remains active but no longer depends on the failed `H_3` shortcut.
-Its next target-free test is the complete noncommuting quadratic pencil of the
-current recurrence on the full scale quotient.  This can classify local
-temporal root-modulus stability without selecting favorable `H_3`
-eigenspaces.  It still cannot supply a spatial frequency, wave speed or
-graviton label.  Those require an independently derived physical
-tensor/constraint observable carrier and refinement stability.
+The blind shape-carrier run already retained a full-coordinate companion
+diagnostic (`72` expanding-resolved, `572` open and `2236` unit-consistent
+direct roots), but its enclosing route was `CONTROL_FAILED` for a separate
+invariance-envelope disagreement and those roots were never independently
+replicated.  The next test is therefore a target-disclosed, mechanically
+different direct quadratic-polynomial count on the exact scale quotient, not
+another companion census.  It can classify local temporal root-modulus
+stability without selecting favorable `H_3` eigenspaces.  It still cannot
+supply a spatial frequency, wave speed or graviton label; those require an
+independently derived physical tensor/constraint observable carrier and
+refinement stability.
 
 `P-G-PLANCK` is now explicitly `BLOCKED_GATE`, not merely an ordinary open
 descendant.  `S-SCALE-NOGO` proves that the present classical theory supplies

@@ -125,12 +125,18 @@ complete current recurrence.  Deleting the resolved mixing or selecting only
 favorable sectors would be fitting.
 
 `P-WAVES` remains the only active gate, but the `H_3` no-go is now a dotted
-obstruction rather than its parent.  The next target-free test is the complete
-noncommuting quadratic-pencil/companion census on the exact scale quotient,
-over all schedules and sectors.  It can establish only **STRUCTURAL** local
-temporal stability or hyperbolicity.  Without an independently selected
-spatial tensor/constraint observable carrier it cannot yield a graviton,
-dispersion relation, effective speed or continuum limit.
+obstruction rather than its parent.  The earlier blind shape-carrier run
+already retained a full-coordinate companion diagnostic with `72`
+expanding-resolved, `572` open and `2236` unit-consistent direct roots.  Its
+enclosing run was `CONTROL_FAILED` for a separate invariance-envelope
+disagreement, and that root diagnostic has not been independently replicated.
+The next test is therefore a target-disclosed direct quadratic-polynomial
+replication on the exact scale quotient, using a generalized-Schur count and
+contour separation rather than the primary companion/eigenvector-condition
+classifier.  It can establish only **STRUCTURAL** local temporal stability or
+hyperbolicity.  Without an independently selected spatial tensor/constraint
+observable carrier it cannot yield a graviton, dispersion relation, effective
+speed or continuum limit.
 
 The targeted exact/control verifier returned
 
