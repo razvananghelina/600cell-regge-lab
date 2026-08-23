@@ -26,6 +26,7 @@ import numpy as np
 import scipy.linalg as la
 
 
+mp.mp.dps = 100
 I = mp.mpc(0, 1)
 
 
