@@ -31,6 +31,8 @@ from commons.cell600 import build_600cell  # noqa: E402
 
 PRIOR_ART = ROOT / "docs/gravity/gravity_600cell_current_h3_jacobi_intertwining_prior_art.md"
 PROTOCOL = ROOT / "docs/gravity/gravity_600cell_current_h3_jacobi_intertwining_protocol.md"
+CORRECTION_PROTOCOL = ROOT / "docs/gravity/gravity_600cell_current_h3_jacobi_affine_control_correction_protocol.md"
+FAILURE_NOTE = ROOT / "docs/gravity/gravity_600cell_current_h3_jacobi_intertwining_first_run_failure.md"
 CURVATURE_RESULT = ROOT / "docs/gravity/gravity_600cell_current_intrinsic_curvature_carrier_result.md"
 CURVATURE_JSON = HERE / "gravity_600cell_current_intrinsic_curvature_carrier.json"
 CURVATURE_SOURCE = HERE / "verify_gravity_600cell_current_intrinsic_curvature_carrier.py"
@@ -41,13 +43,18 @@ GEOMETRY_SOURCE = HERE / "verify_gravity_global_regge_orbits.py"
 SECTOR_SOURCE = HERE / "verify_gravity_600cell_dust_full_boundary_tangent.py"
 COMMONS_SOURCE = ROOT / "commons/cell600.py"
 RUN_ALL = HERE / "run_all.py"
-OUTPUT = HERE / "gravity_600cell_current_h3_jacobi_intertwining.json"
+FAILED_OUTPUT = HERE / "gravity_600cell_current_h3_jacobi_intertwining.json"
+OUTPUT = HERE / "gravity_600cell_current_h3_jacobi_intertwining_corrected.json"
 
 PRIOR_ART_COMMIT = "19cb719"
 PROTOCOL_COMMIT = "fbe6c62"
+CORRECTION_PROTOCOL_COMMIT = "a547de8"
 EXPECTED_HASHES = {
     "prior_art": "c9057458c1cf074c4c59df2d121dde883bb850e03ef0563ae840ea6379fbf116",
     "protocol": "837beb273fa745ff4dd3b804bb5afd78291e683d9f790e350c3c9a907aec437d",
+    "correction_protocol": "2c18dbbb271e816d6c3c63fdd593bb3a44a7c27ea7082470146a5936e0c2c939",
+    "failure_note": "f449db6fef800da9e089b636f22e2036ef38251e05b2d5e730568fd38fad411c",
+    "failed_output": "c8026d3063d3dbf6b80389376aed98aaf237ec7b2131b6fa76df97dec4ca46be",
     "curvature_result": "aa9f4a28e5050983360fe614e0d296902fb5c1d42d7ca81b44742582808cd4b0",
     "curvature_json": "4b16e97efbd1cb5acfbe19ed838e6c9d1173cd2b1c8fc0995286364d2c79326b",
     "curvature_source": "cefe048d0aca8ae2538d85eb0b54f3dfa8ece1a722e467dea511d93beb5534c0",
@@ -208,6 +215,9 @@ print("=" * 78)
 hashes = {
     "prior_art": sha256(PRIOR_ART),
     "protocol": sha256(PROTOCOL),
+    "correction_protocol": sha256(CORRECTION_PROTOCOL),
+    "failure_note": sha256(FAILURE_NOTE),
+    "failed_output": sha256(FAILED_OUTPUT),
     "curvature_result": sha256(CURVATURE_RESULT),
     "curvature_json": sha256(CURVATURE_JSON),
     "curvature_source": sha256(CURVATURE_SOURCE),
@@ -220,6 +230,7 @@ hashes = {
 }
 curvature = json.loads(CURVATURE_JSON.read_text())
 jacobi = json.loads(JACOBI_JSON.read_text())
+failed_report = json.loads(FAILED_OUTPUT.read_text())
 archive = np.load(JACOBI_NPZ, allow_pickle=False)
 expected_keys = {
     f"{pair}_sector{sector}_K12_{matrix}_{field}"
@@ -418,11 +429,13 @@ for sector_index in range(7):
             shift_controls = {}
             for shift in (-3.0, 2.0, 11.0):
                 shifted_b = b_bar + shift * np.eye(quotient_size)
-                shifted_data = commutator_data(
-                    shifted_b, b_error, x_bar, source_error
+                shifted_commutator = shifted_b @ x_bar - x_bar @ shifted_b
+                shifted_residual = operator_norm(shifted_commutator)
+                shifted_label = intertwining_label(
+                    shifted_residual, float(data["error"])
                 )
                 midpoint_difference = operator_norm(
-                    np.asarray(shifted_data["commutator"]) - np.asarray(data["commutator"])
+                    shifted_commutator - np.asarray(data["commutator"])
                 )
                 midpoint_floor = float(
                     4000 * MACHINE_EPSILON * quotient_size
@@ -430,13 +443,14 @@ for sector_index in range(7):
                 )
                 shift_pass = bool(
                     midpoint_difference <= midpoint_floor
-                    and shifted_data["label"] == data["label"]
+                    and shifted_label == data["label"]
                 )
                 affine_shift_ok &= shift_pass
                 shift_controls[str(int(shift))] = {
                     "midpoint_difference": sf(midpoint_difference),
                     "midpoint_floor": sf(midpoint_floor),
-                    "label": shifted_data["label"],
+                    "classification_error": sf(float(data["error"])),
+                    "label": shifted_label,
                     "passed": shift_pass,
                 }
 
@@ -461,6 +475,31 @@ check(
     "all 56 archived source errors dominate component radii and binary floors",
     source_errors_ok and len(records) == 56,
     f"records={len(records)}",
+)
+
+def frozen_cell_signature(record: dict[str, object]) -> tuple[str, int, str, str, str, str, str]:
+    return (
+        str(record["pair"]),
+        int(record["sector_index"]),
+        str(record["operator"]),
+        str(record["residual"]),
+        str(record["error"]),
+        str(record["margin"]),
+        str(record["label"]),
+    )
+
+
+failed_signatures = sorted(frozen_cell_signature(record) for record in failed_report["records"])
+corrected_signatures = sorted(frozen_cell_signature(record) for record in records)
+unshifted_reproduced = bool(
+    failed_report.get("outcome") == "CURRENT_H3_JACOBI_INTERTWINING_CONTROL_FAILED"
+    and failed_report.get("label_counts")
+    == {"COMMUTES_CONSISTENT": 8, "INTERTWINING_OPEN": 24, "MIXING_RESOLVED": 24}
+    and failed_signatures == corrected_signatures
+)
+check(
+    "the correction reproduces all 56 failed-run scientific cells byte for byte",
+    unshifted_reproduced,
 )
 
 synthetic_b = np.diag((0.0, 1.0)).astype(np.complex128)
@@ -561,6 +600,7 @@ controls_ok = bool(
     and b_exact_ok
     and quotient_ok
     and source_errors_ok
+    and unshifted_reproduced
     and synthetic_ok
     and full_controls_ok
     and complete_census_ok
@@ -597,6 +637,7 @@ check("the preregistered hierarchy assigns exactly one outcome", hierarchy_ok, o
 report = {
     "prior_art_commit": PRIOR_ART_COMMIT,
     "protocol_commit": PROTOCOL_COMMIT,
+    "correction_protocol_commit": CORRECTION_PROTOCOL_COMMIT,
     "input_sha256": hashes,
     "target_firewall": target_firewall,
     "geometry": {
