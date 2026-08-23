@@ -348,7 +348,7 @@ if every shape carrier is admitted, the same `42+42` shape comparisons.
 3. In the first valid shape cell add the frozen hostile coupling
 
    ```text
-   delta X = 1e-3 max(1,||Gamma||2) u_0 w_0*,
+   delta X = 1e-1 max(1,||Gamma||2) u_0 w_0*,
    ```
 
    where `u_0` and `w_0` are the first columns of `U,W`.  Both invariance
