@@ -28,6 +28,7 @@ from commons.cell600 import build_600cell  # noqa: E402
 
 
 PROTOCOL = ROOT / "docs/gravity/gravity_600cell_current_h3_jacobi_intertwining_adversarial_protocol.md"
+FAILURE_NOTE = ROOT / "docs/gravity/gravity_600cell_current_h3_jacobi_intertwining_adversarial_first_run_failure.md"
 PRIMARY_JSON = HERE / "gravity_600cell_current_h3_jacobi_intertwining_corrected.json"
 PRIMARY_SOURCE = HERE / "verify_gravity_600cell_current_h3_jacobi_intertwining.py"
 CURVATURE_SOURCE = HERE / "verify_gravity_600cell_current_intrinsic_curvature_carrier.py"
@@ -36,11 +37,14 @@ GEOMETRY_SOURCE = HERE / "verify_gravity_global_regge_orbits.py"
 SECTOR_SOURCE = HERE / "verify_gravity_600cell_dust_full_boundary_tangent.py"
 COMMONS_SOURCE = ROOT / "commons/cell600.py"
 RUN_ALL = HERE / "run_all.py"
-OUTPUT = HERE / "gravity_600cell_current_h3_jacobi_intertwining_adversarial.json"
+FAILED_OUTPUT = HERE / "gravity_600cell_current_h3_jacobi_intertwining_adversarial.json"
+OUTPUT = HERE / "gravity_600cell_current_h3_jacobi_intertwining_adversarial_corrected.json"
 
 PROTOCOL_COMMIT = "27a085b"
 EXPECTED_HASHES = {
     "protocol": "8ccb5e07232f1f66dffca58497f9085344b4ab0acaa6153714b2de82eb037303",
+    "failure_note": "b2315f750c1c418c33cba5247503c646000b83fcb55a87cf078c0334604e12da",
+    "failed_output": "7a2ffc71399b22fb5e874aab5bdc1cbb0308c3be28e35096c078ef9e212e6f9f",
     "primary_json": "1e5a01b8bb2892a5518f717b7a7667a1a4ce834a5361183da55392504d7dd388",
     "primary_source": "5494c4b86a6be73b93b168b1fff0a928a0b01189d5806f432b6fa48aac9063b3",
     "curvature_source": "cefe048d0aca8ae2538d85eb0b54f3dfa8ece1a722e467dea511d93beb5534c0",
@@ -112,9 +116,19 @@ def load_named_functions(path: Path, names: set[str]) -> None:
     exec(compile(module, str(path), "exec"), globals())
 
 
+def matrix_from_flat(rows: int, columns: int, values: object) -> mp.matrix:
+    flat = list(values)
+    if len(flat) != rows * columns:
+        raise ValueError("multiprecision matrix data length mismatch")
+    result = mp.matrix(rows, columns)
+    for index, value in enumerate(flat):
+        result[index // columns, index % columns] = value
+    return result
+
+
 def mp_matrix_from_complex(array: np.ndarray) -> mp.matrix:
     rows, columns = array.shape
-    return mp.matrix(rows, columns, [
+    return matrix_from_flat(rows, columns, [
         mp.mpc(float(array[row, column].real), float(array[row, column].imag))
         for row in range(rows) for column in range(columns)
     ])
@@ -122,18 +136,20 @@ def mp_matrix_from_complex(array: np.ndarray) -> mp.matrix:
 
 def mp_matrix_from_real(array: np.ndarray) -> mp.matrix:
     rows, columns = array.shape
-    return mp.matrix(rows, columns, [
+    return matrix_from_flat(rows, columns, [
         mp.mpf(float(array[row, column]))
         for row in range(rows) for column in range(columns)
     ])
 
 
 def abs_matrix(matrix: mp.matrix) -> mp.matrix:
-    return mp.matrix(matrix.rows, matrix.cols, [abs(value) for value in matrix])
+    return matrix_from_flat(
+        matrix.rows, matrix.cols, [abs(value) for value in matrix]
+    )
 
 
 def constant_matrix(rows: int, columns: int, value: mp.mpf) -> mp.matrix:
-    return mp.matrix(rows, columns, [value] * (rows * columns))
+    return matrix_from_flat(rows, columns, [value] * (rows * columns))
 
 
 def entrywise_max(matrix: mp.matrix) -> mp.mpf:
@@ -237,7 +253,7 @@ def compress_integer_orbit_blocks(
                 24 * left_orbit:24 * (left_orbit + 1),
                 24 * right_orbit:24 * (right_orbit + 1),
             ]
-            block_mp = mp.matrix(24, 24, [
+            block_mp = matrix_from_flat(24, 24, [
                 int(block_np[row, column])
                 for row in range(24) for column in range(24)
             ])
@@ -269,6 +285,8 @@ print("=" * 78)
 
 hashes = {
     "protocol": sha256(PROTOCOL),
+    "failure_note": sha256(FAILURE_NOTE),
+    "failed_output": sha256(FAILED_OUTPUT),
     "primary_json": sha256(PRIMARY_JSON),
     "primary_source": sha256(PRIMARY_SOURCE),
     "curvature_source": sha256(CURVATURE_SOURCE),
@@ -349,7 +367,7 @@ block_agreement = mp.mpf(0)
 
 for sector_index, sector in enumerate(carrier["sectors"]):
     dimension = int(sector["dimension"])
-    group_basis = mp.matrix(24, dimension, [
+    group_basis = matrix_from_flat(24, dimension, [
         sector["basis"][row, column]
         for row in range(24) for column in range(dimension)
     ])
@@ -374,7 +392,7 @@ for sector_index, sector in enumerate(carrier["sectors"]):
         spread = max(abs(group_basis[row, 0] - mean) for row in range(24))
         if spread <= 10 * sector_residual + ARITHMETIC_FLOOR:
             trivial_candidates.append(sector_index)
-            u = mp.matrix(size, 1, [1 / mp.sqrt(size)] * size)
+            u = matrix_from_flat(size, 1, [1 / mp.sqrt(size)] * size)
             projector = mp.eye(size) - u * u.H
             quotient_dimension = size - 1
             projector_residual = max(
