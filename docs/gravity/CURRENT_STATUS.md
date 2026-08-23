@@ -1,6 +1,6 @@
 # Current gravity status
 
-Updated: 2026-08-22
+Updated: 2026-08-23
 
 This is the authoritative resume bookmark for the active gravity route.  Read
 `CLAUDE.md`, `docs/THEORY_MAP.md`, this file, `git status --short`, and the
@@ -10,9 +10,41 @@ alone.
 
 ## Active route
 
-The single active gate is `P-REFINEMENT-CONSTRAINT` in the authoritative
-theory map.  The former `P-CONSTRAINT-QUOTIENT` gate is now a bounded no-go on
-the fixed coarse two-slab map.
+The single active gate is `P-WAVES` in the authoritative theory map.  The
+refinement-constraint route remains independently open, while the former
+`P-CONSTRAINT-QUOTIENT` gate is a bounded no-go on the fixed coarse two-slab
+map.
+
+The target-free current finite-height Jacobi census now returns
+
+```text
+CURRENT_BRANCH_JACOBI_CERTIFIED
+12/12 PASS
+84/84 cells reconstructed
+126/126 schedule comparisons SCHEDULE_ROBUST.
+```
+
+All `168` twist, `84` seam and `84` centered-mass determinants exclude zero.
+The principal, product, seam, centered and normalized identities pass.  The
+centered Hermitian kinetic form is definite on all `720` irrep-weighted edge
+directions, and all normalized `Gamma` and `Omega` eigenvalues are
+real-consistent under the frozen three-level uncertainty.  This is a
+**DERIVED COMPUTATIONAL** finite recurrence and only a **STRUCTURAL** spectral
+diagnostic; it is not yet a wave or graviton.
+
+The first blind run is preserved at `ae63101`: it caught an omitted binary64
+matrix-product rounding term in the earlier product archive.  A separately
+preregistered correction returned
+`PRODUCT_ROUNDOFF_CORRECTION_CERTIFIED`, `8/8`, with the uncorrected enclosure
+failing `84/84`.  This was a numerical-certificate defect, not a failed Regge
+seam.  The complete ledger is
+`docs/gravity/gravity_600cell_finite_height_jacobi_result.md`.
+
+The active missing object is an independently selected intrinsic spatial
+operator on the same `720` edge-length carrier.  A combinatorial edge
+Laplacian is only a control unless the theory selects it; the canonicity and
+gauge hypotheses of an intrinsic three-dimensional Regge Hessian must be
+audited before any spectral comparison.
 
 The targeted exact/control verifier returned
 
@@ -100,17 +132,12 @@ control, not that family: it uses one barycentric level, `tau0=0.0102`,
 selected rank masses and only the homogeneous invariant sector.  Do not rerun
 it or present it as convergence.
 
-The spatial/wave diagnostic is not logically serialized behind this
-refinement calculation.  The accepted current-branch two-step response
-supplies the two regular tangent maps from which a three-slice Jacobi equation
-can be derived without fitting.  Its current-branch `M,N,V` have not yet been
-constructed; the explicit operators already in the repository belong to the
-older near-static method control.  Their derivation, kinetic/stiffness
-classification and comparison with an independently fixed intrinsic spatial
-operator can proceed as a parallel probe.  Without a physical constraint
-carrier or invariant observable, however, any spectral correspondence is
-only **STRUCTURAL** and cannot be called a graviton or physical dispersion
-law.
+The spatial/wave diagnostic is not logically serialized behind the
+refinement calculation.  Its temporal Jacobi half is now complete.  The
+intrinsic spatial comparator can be attacked in parallel, but without a
+physical constraint carrier or invariant observable any spectral
+correspondence remains only **STRUCTURAL** and cannot be called a graviton or
+physical dispersion law.
 
 A systematic arrow audit now distinguishes hard dependencies from work
 chronology.  Every solid edge in `docs/theory_map.json` names the concrete

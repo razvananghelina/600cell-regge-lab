@@ -84,7 +84,7 @@ check(
     "schema and authority are frozen",
     data.get("schema_version") == 1
     and data.get("authority") == "docs/THEORY_MAP.md"
-    and data.get("updated") == "2026-08-22",
+    and data.get("updated") == "2026-08-23",
 )
 
 check(

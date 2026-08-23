@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated": "2026-08-22",
+  "updated": "2026-08-23",
   "authority": "docs/THEORY_MAP.md",
-  "active_gate": "P-REFINEMENT-CONSTRAINT",
+  "active_gate": "P-WAVES",
   "status_labels": [
     "DERIVED",
     "STRUCTURAL",
@@ -670,7 +670,7 @@
       "title": "Constraint restoration under coherent refinement",
       "branch": "physics-gates",
       "status": "OPEN",
-      "route_state": "ACTIVE_GATE",
+      "route_state": "OPEN_GATE",
       "claim": "The complete canonical K600-to-K0-to-K1 tangential configuration chain now exists, but no level-matched on-shell finite-height family or conserved-matter normalization shows convergence toward an exact constraint kernel.",
       "scope": "The accepted three-level spatial tangential chain followed by matched finite-height actions and matter normalization; configuration alignment alone is not constraint restoration and transports neither normal/lapse nor momentum directions.",
       "hypotheses": [
@@ -708,19 +708,23 @@
       "title": "Local gravitational modes and discrete wave operator",
       "branch": "physics-gates",
       "status": "OPEN",
-      "route_state": "OPEN_GATE",
-      "claim": "The accepted current-branch two-step response permits an independent construction and blind spatial-operator diagnostic now, but its three-slice M, N and V operators have not yet been derived and no physical graviton, stable anisotropic propagation law or spatial tensor-Laplacian correspondence exists.",
-      "scope": "Derive the current finite-height K600 Jacobi operators M, N and V, then classify and compare them with an independently fixed spatial operator without waiting for K600/K0/K1 alignment. The existing explicit M, N and V belong only to the older near-static control. A physical graviton interpretation still requires an independently derived invariant observable or physical constraint carrier and refinement stability.",
+      "route_state": "ACTIVE_GATE",
+      "claim": "The current finite-height K600 Jacobi operators M, N and V are now action-derived and schedule-robust on the complete unreduced edge carrier. The active missing object is an independently selected intrinsic spatial operator on the same carrier; no physical graviton, stable anisotropic propagation law or spatial tensor-Laplacian correspondence yet exists.",
+      "scope": "Audit and preregister the canonical intrinsic spatial comparator, then compare it with the already certified current-branch M, N and V without waiting for K600/K0/K1 refinement. A physical graviton interpretation still requires an independently derived invariant observable or physical constraint carrier and refinement stability.",
       "hypotheses": [
         "NH-SECOND-TANGENT",
-        "regular momentum elimination to a current-branch three-slice Jacobi operator",
+        "the certified regular current-branch three-slice Jacobi operator",
         "an independently derived intrinsic spatial operator",
         "for a physical rather than structural interpretation, an invariant observable or physical constraint carrier"
       ],
       "evidence": [
         "docs/gravity/gravity_600cell_finite_height_constraint_quotient_result.md",
         "docs/gravity/gravity_600cell_finite_height_full_boundary_tangent_result.md",
-        "docs/gravity/gravity_600cell_dust_three_slice_jacobi_result.md"
+        "docs/gravity/gravity_600cell_dust_three_slice_jacobi_result.md",
+        "docs/gravity/gravity_600cell_finite_height_jacobi_prior_art.md",
+        "docs/gravity/gravity_600cell_finite_height_jacobi_protocol.md",
+        "docs/gravity/gravity_600cell_finite_height_product_roundoff_correction_protocol.md",
+        "docs/gravity/gravity_600cell_finite_height_jacobi_result.md"
       ],
       "depends_on": [
         "NH-SECOND-TANGENT"
@@ -731,7 +735,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "In parallel with refinement, first preregister and derive the current-branch three-slice M, N and V operators from NH-SECOND-TANGENT; before reading their spectra freeze the kinetic/stiffness classifier and intrinsic spatial comparator. Any match remains STRUCTURAL until an invariant physical carrier and refinement stability are supplied."
+      "next_test": "Before reading any spatial spectrum, audit whether the canonical comparator is the intrinsic three-dimensional Regge Hessian, a combinatorial edge Laplacian only as a control, or neither. Preregister the selected carrier, projection and no-match outcomes; then compare it with the committed target-free Jacobi artifact. Any match remains STRUCTURAL until an invariant physical carrier and refinement stability are supplied."
     },
     {
       "id": "P-C",

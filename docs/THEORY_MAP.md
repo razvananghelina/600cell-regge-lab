@@ -1,6 +1,6 @@
 # Authoritative theory map
 
-Updated: 2026-08-22
+Updated: 2026-08-23
 
 This is the navigation and duplication-control map for the active public
 600-cell Regge programme.  It is not a promotional summary.  Every route has
@@ -74,8 +74,8 @@ flowchart TB
         N4["NH-FIRST-TANGENT<br/>first 1440D symplectic response"]
         N5["NH-SECOND-TANGENT<br/>accepted two-step response"]
         N6["P-CONSTRAINT-QUOTIENT<br/>no exact coarse quotient"]
-        N6R["P-REFINEMENT-CONSTRAINT<br/>ACTIVE: matched on-shell refinement levels"]
-        N7["P-WAVES<br/>independent spatial/wave diagnostic open"]
+        N6R["P-REFINEMENT-CONSTRAINT<br/>matched on-shell refinement levels open"]
+        N7["P-WAVES<br/>ACTIVE: choose intrinsic spatial comparator"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -143,9 +143,9 @@ flowchart TB
     class F0,F1 foundation;
     class H1,H4,H5,N1,N2,N4,N5 accepted;
     class H2,H3,H7,N3,N6,S1 noGo;
-    class H6,H8,N7,N8,D0,CL,S3 open;
+    class H6,H8,N6R,N8,D0,CL,S3 open;
     class S2 blocked;
-    class N6R active;
+    class N7 active;
     class C1,C2,C4,C5 control;
     class C3 pattern;
 ```
@@ -181,8 +181,8 @@ purple node is the only active calculation.
 | `R-FRIEDMANN` | PATTERN | PATTERN_CONTROL | Three refinement levels approach the homogeneous Friedmann acceleration; no convergence theorem | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONSTRAINT-QUOTIENT` | DERIVED | BOUNDED_NO_GO | The regular two-slab map has open pre/post images and no exact local quotient selected by coarse Legendre degeneracy | [bounded no-go](gravity/gravity_600cell_finite_height_constraint_quotient_result.md) |
-| `P-REFINEMENT-CONSTRAINT` | OPEN | ACTIVE_GATE | The three-level tangential carrier is canonical; the active missing object is a level-matched on-shell action and matter normalization before any constraint-scaling test | [complete chain](gravity/gravity_600cell_complete_nested_displacement_result.md) |
-| `P-WAVES` | OPEN | OPEN_GATE | The accepted current-branch two-step response licenses an independent Jacobi/spatial-operator diagnostic now; current-branch `M,N,V` are not yet derived and no physical graviton or stable wave law exists | [two-step response](gravity/gravity_600cell_second_full_boundary_tangent_result.md); [old Jacobi control](gravity/gravity_600cell_dust_three_slice_jacobi_result.md) |
+| `P-REFINEMENT-CONSTRAINT` | OPEN | OPEN_GATE | The three-level tangential carrier is canonical; a level-matched on-shell action and matter normalization remain open before any constraint-scaling test | [complete chain](gravity/gravity_600cell_complete_nested_displacement_result.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | Current-branch `M,N,V` are action-derived and schedule-robust; the active missing object is an independently selected intrinsic spatial comparator on the same carrier | [current Jacobi result](gravity/gravity_600cell_finite_height_jacobi_result.md); [two-step response](gravity/gravity_600cell_second_full_boundary_tangent_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -202,7 +202,7 @@ purple node is the only active calculation.
 
 ## Current decision path
 
-The only active route is `P-REFINEMENT-CONSTRAINT`.  The former active gate,
+The only active route is `P-WAVES`.  The earlier coarse gate,
 `P-CONSTRAINT-QUOTIENT`, is now a bounded no-go: all accepted first/second
 pre-Legendre systems are regular by strict margins, and two independent
 finite-dimensional proofs give zero local pre/post-constraint codimension.
@@ -225,18 +225,25 @@ cannot simply be assumed simultaneously.  Only after this gate may the route
 preregister scaling toward an exact kernel; comparing unmatched Hessians or
 post-hoc mode overlaps is forbidden.
 
-`P-WAVES` is not logically serialized behind this refinement gate.  The
-accepted current-branch two-step response supplies the two regular tangent
-maps needed to derive a separate three-slice test.  Its current-branch
-`M,N,V` operators have **not** yet been constructed; the explicit operators
-already in the repository belong to the older near-static method control.
-Deriving the current operators and comparing their blind generalized
-stiffness sectors with an independently fixed spatial operator can run in
-parallel.  What remains blocked until a physical carrier or invariant
-observable is derived is the interpretation of any such sector as a
-graviton.  `P-C` and the independent `P-MATTER-SM` construction remain open;
-`P-G-PLANCK` remains blocked.  The accepted tangent by itself is not a
-graviton, a value of `c`, a physical tick or local general relativity.
+`P-WAVES` is not logically serialized behind the refinement gate.  Its first
+half has now passed: the current finite-height `M,N,V` operators are derived
+from all `84` Jacobi cells, all `126` schedule comparisons are robust, the
+centered kinetic form is definite on the unreduced carrier and the normalized
+coefficient spectra are real-consistent.  A blind first run also exposed an
+omitted binary-product roundoff term; the failure is preserved and the
+separately preregistered correction passes all `84` products.
+
+The active missing object is now the independently fixed intrinsic spatial
+operator.  Choosing an edge line-graph Laplacian merely because it is easy
+would supply a combinatorial control, not automatically gravitational
+stiffness.  The canonicity audit must decide whether the three-dimensional
+Regge Hessian supplies the theory-selected comparator and state all gauge and
+background hypotheses before a spectrum is read.  What remains blocked until
+a physical carrier or invariant observable is derived is the interpretation
+of any matching sector as a graviton.  `P-C` and the independent
+`P-MATTER-SM` construction remain open; `P-G-PLANCK` remains blocked.  The
+Jacobi recurrence by itself is not a wave, a value of `c`, a physical tick or
+local general relativity.
 
 `P-G-PLANCK` is now explicitly `BLOCKED_GATE`, not merely an ordinary open
 descendant.  `S-SCALE-NOGO` proves that the present classical theory supplies

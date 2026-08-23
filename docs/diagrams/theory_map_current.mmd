@@ -1,4 +1,4 @@
-%% Snapshot of docs/THEORY_MAP.md on 2026-08-22; the Markdown/JSON map is authoritative.
+%% Snapshot of docs/THEORY_MAP.md on 2026-08-23; the Markdown/JSON map is authoritative.
 %%{init: {
   "theme": "base",
   "flowchart": {"curve": "basis", "nodeSpacing": 28, "rankSpacing": 48},
@@ -33,8 +33,8 @@ flowchart TB
         N4["NH-FIRST-TANGENT<br/>first 1440D symplectic response"]
         N5["NH-SECOND-TANGENT<br/>accepted two-step response"]
         N6["P-CONSTRAINT-QUOTIENT<br/>no exact coarse quotient"]
-        N6R["P-REFINEMENT-CONSTRAINT<br/>ACTIVE: matched on-shell refinement levels"]
-        N7["P-WAVES<br/>independent spatial/wave diagnostic open"]
+        N6R["P-REFINEMENT-CONSTRAINT<br/>matched on-shell refinement levels open"]
+        N7["P-WAVES<br/>ACTIVE: choose intrinsic spatial comparator"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -118,8 +118,8 @@ flowchart TB
     class F0,F1,L0 foundation;
     class H1,H4,H5,N1,N2,N4,N5,L1 accepted;
     class H2,H3,H7,N3,N6,S1,L2 noGo;
-    class H6,H8,N7,N8,D0,CL,S3,L3 open;
+    class H6,H8,N6R,N8,D0,CL,S3,L3 open;
     class S2,L7 blocked;
-    class N6R,L4 active;
+    class N7,L4 active;
     class C1,C2,C4,C5,L5,L8,L9 control;
     class C3,L6 pattern;
