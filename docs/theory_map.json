@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "updated": "2026-08-23",
   "authority": "docs/THEORY_MAP.md",
   "active_gate": "P-WAVES",
@@ -20,41 +20,43 @@
     "PATTERN_CONTROL"
   ],
   "dependency_edges": [
-    {"source": "F-CARRIER", "target": "F-ACTION", "provides": "the 600-cell incidence complex and labelled spatial simplices on which the slab action is evaluated"},
-    {"source": "F-ACTION", "target": "H-ONE-SLAB", "provides": "the homogeneous Euler-Lagrange and boundary Legendre equations whose positive-height roots are classified"},
-    {"source": "H-ONE-SLAB", "target": "H-NONUNIQUE", "provides": "the accepted first outgoing canonical state used as the input to the second-slab root problem"},
-    {"source": "H-NONUNIQUE", "target": "H-LOCAL-SELECTORS", "provides": "the two explicit admissible second-slab roots on which every local selector is evaluated"},
-    {"source": "H-NONUNIQUE", "target": "H-EXTENDIBILITY", "provides": "the two explicit branch states whose third-slab continuation sets are compared"},
-    {"source": "H-EXTENDIBILITY", "target": "H-INVARIANT-REGION", "provides": "the selected branch-B entry state and its exact normalized successor map"},
-    {"source": "H-INVARIANT-REGION", "target": "H-INFINITE-LIMIT", "provides": "the infinite sequence of well-defined finite iterates and height terms whose convergence and sum are the open objects"},
-    {"source": "H-EXTENDIBILITY", "target": "H-UNIVERSAL-LIMIT", "provides": "the exact scale-free normalized map whose compactified fixed set is classified"},
-    {"source": "H-INVARIANT-REGION", "target": "H-GENERIC-BASIN", "provides": "the certified terminal region used to classify which incoming branches have guaranteed later successors"},
-    {"source": "H-ONE-SLAB", "target": "NH-CARRIER", "provides": "the on-shell first finite-height background at which the nonhomogeneous carrier is linearized"},
-    {"source": "NH-CARRIER", "target": "NH-INTERNAL-RANK", "provides": "the exact rank-240 domain and its geometry-selected basis for the internal equation map"},
-    {"source": "NH-INTERNAL-RANK", "target": "NH-FREE-TICK", "provides": "the unique one-dimensional internal kernel whose canonical meaning is tested"},
-    {"source": "H-ONE-SLAB", "target": "NH-FIRST-TANGENT", "provides": "the on-shell first slab and boundary edge identification at which the complete Legendre derivative is formed"},
-    {"source": "NH-FIRST-TANGENT", "target": "NH-SECOND-TANGENT", "provides": "the first canonical tangent factor required in every two-step composition"},
-    {"source": "H-EXTENDIBILITY", "target": "NH-SECOND-TANGENT", "provides": "the selected physical branch-B second slab at which the second tangent factor is evaluated"},
-    {"source": "S-SCALE-NOGO", "target": "NH-SECOND-TANGENT", "provides": "the exact degree-two scale-conjugation law used to compare normalized and physical tangent maps"},
-    {"source": "F-ACTION", "target": "CTRL-OLD-TWO-STEP", "provides": "the same Regge-plus-dust variational and boundary-momentum conventions used by the older control"},
-    {"source": "CTRL-OLD-TWO-STEP", "target": "CTRL-OLD-JACOBI", "provides": "two consecutive regular Legendre maps from which the old three-position recurrence is eliminated"},
-    {"source": "F-ACTION", "target": "CTRL-REFINED-H4-CONSTRAINT", "provides": "the Regge-plus-dust action form restricted to the stationary barycentric control carrier"},
-    {"source": "F-CARRIER", "target": "CTRL-NESTED-TANGENTIAL-CARRIER", "provides": "the exact source 600-cell face poset from which K0 and K1 are constructed"},
-    {"source": "F-ACTION", "target": "R-FRIEDMANN", "provides": "the homogeneous Regge equations evaluated on the three declared refinement levels"},
-    {"source": "F-ACTION", "target": "S-SCALE-NOGO", "provides": "the complete classical action whose global scaling covariance is proved"},
-    {"source": "NH-SECOND-TANGENT", "target": "P-CONSTRAINT-QUOTIENT", "provides": "the two complete pre-Legendre systems and their regular local canonical maps"},
-    {"source": "P-CONSTRAINT-QUOTIENT", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the original K600 coarse no-go and the weak pseudo-constraint directions that a refinement family must track"},
-    {"source": "CTRL-NESTED-TANGENTIAL-CARRIER", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the canonical complete K600-to-K0-to-K1 tangential configuration chain, including exact source left inverses and the full K0-to-K1 prolongation"},
-    {"source": "NH-SECOND-TANGENT", "target": "P-WAVES", "provides": "two consecutive regular current-branch tangent maps from which the current three-slice Jacobi coefficients can be derived without fitting"},
-    {"source": "F-CARRIER", "target": "P-EDGE-LINE-LAPLACIAN", "provides": "the exact 120-vertex, 720-edge incidence graph whose ordinary edge line-Laplacian is audited"},
-    {"source": "F-CARRIER", "target": "P-ACTION-SHAPE-RECURRENCE", "provides": "the literal unsigned vertex-edge incidence whose conformal image defines the tested complement"},
-    {"source": "NH-SECOND-TANGENT", "target": "P-ACTION-SHAPE-RECURRENCE", "provides": "the current action-derived M, Gamma and Omega blocks whose complement invariance is tested"},
-    {"source": "P-WAVES", "target": "P-C", "provides": "temporal kinetic and spatial stiffness coefficients on common candidate propagation sectors"},
-    {"source": "R-FRIEDMANN", "target": "P-CONTINUUM-LIMIT", "provides": "an explicit three-level spatial refinement family and its target-free homogeneous convergence data"},
-    {"source": "P-REFINEMENT-CONSTRAINT", "target": "P-CONTINUUM-LIMIT", "provides": "a common physical tangent carrier and constraint-scaling classifier across the nested levels, if the active gate passes"},
-    {"source": "P-DIMENSIONAL-SOURCE", "target": "P-G-PLANCK", "provides": "a non-fitted dimensionful and quantum normalization converting scale-covariant lattice units to absolute units"},
-    {"source": "P-C", "target": "P-G-PLANCK", "provides": "a physically interpreted causal speed entering the conversion among Planck length, time and mass"},
-    {"source": "P-CONTINUUM-LIMIT", "target": "P-G-PLANCK", "provides": "the continuum action normalization needed to compare a Regge coupling with Newton's constant"}
+    {"source": "F-CARRIER", "target": "F-ACTION", "provides": "the 600-cell incidence complex and labelled spatial simplices on which the slab action is evaluated", "target_undefined_without": "the simplex sums and hinge incidences in the fixed slab action would have no declared domain"},
+    {"source": "F-ACTION", "target": "H-ONE-SLAB", "provides": "the homogeneous Euler-Lagrange and boundary Legendre equations whose positive-height roots are classified", "target_undefined_without": "the root equations defining a one-slab solution would be absent"},
+    {"source": "H-ONE-SLAB", "target": "H-NONUNIQUE", "provides": "the accepted first outgoing canonical state used as the input to the second-slab root problem", "target_undefined_without": "the second-slab branch equation would lack its incoming canonical state"},
+    {"source": "H-NONUNIQUE", "target": "H-LOCAL-SELECTORS", "provides": "the two explicit admissible second-slab roots on which every local selector is evaluated", "target_undefined_without": "there would be no frozen pair of branches for a selector to distinguish"},
+    {"source": "H-NONUNIQUE", "target": "H-EXTENDIBILITY", "provides": "the two explicit branch states whose third-slab continuation sets are compared", "target_undefined_without": "the two continuation domains whose extendibility differs would not be specified"},
+    {"source": "H-EXTENDIBILITY", "target": "H-INVARIANT-REGION", "provides": "the selected branch-B entry state and its exact normalized successor map", "target_undefined_without": "the representative branch entry to which the invariant-region theorem is applied would be absent"},
+    {"source": "H-INVARIANT-REGION", "target": "H-INFINITE-LIMIT", "provides": "the infinite sequence of well-defined finite iterates and height terms whose convergence and sum are the open objects", "target_undefined_without": "the candidate infinite history whose convergence and total duration are tested would not be certified to exist at every finite step"},
+    {"source": "F-ACTION", "target": "H-UNIVERSAL-LIMIT", "provides": "the homogeneous canonical relation from which the exact scale-free normalized map is compactified", "target_undefined_without": "the normalized map and therefore its compactified fixed set would have no defining equations"},
+    {"source": "H-INVARIANT-REGION", "target": "H-GENERIC-BASIN", "provides": "the certified terminal region used to classify which incoming branches have guaranteed later successors", "target_undefined_without": "the ENTERED_D terminal label would not imply guaranteed continuation"},
+    {"source": "H-ONE-SLAB", "target": "NH-CARRIER", "provides": "the on-shell first finite-height background at which the nonhomogeneous carrier is linearized", "target_undefined_without": "the tangent carrier would have no frozen on-shell base point"},
+    {"source": "NH-CARRIER", "target": "NH-INTERNAL-RANK", "provides": "the exact rank-240 domain and its geometry-selected basis for the internal equation map", "target_undefined_without": "the restricted internal Jacobian and its rank would have no declared domain"},
+    {"source": "NH-INTERNAL-RANK", "target": "NH-FREE-TICK", "provides": "the unique one-dimensional internal kernel whose canonical meaning is tested", "target_undefined_without": "the candidate line being tested as a free tick would not exist"},
+    {"source": "H-ONE-SLAB", "target": "NH-FIRST-TANGENT", "provides": "the on-shell first slab and boundary edge identification at which the complete Legendre derivative is formed", "target_undefined_without": "the first boundary tangent map would lack its evaluation point and boundary identification"},
+    {"source": "NH-FIRST-TANGENT", "target": "NH-SECOND-TANGENT", "provides": "the first canonical tangent factor required in every two-step composition", "target_undefined_without": "the two-step composition would contain only its second factor"},
+    {"source": "H-EXTENDIBILITY", "target": "NH-SECOND-TANGENT", "provides": "the selected physical branch-B second slab at which the second tangent factor is evaluated", "target_undefined_without": "the second tangent factor would have no selected on-shell branch-B base point"},
+    {"source": "S-SCALE-NOGO", "target": "NH-SECOND-TANGENT", "provides": "the exact degree-two scale-conjugation law used to compare normalized and physical tangent maps", "target_undefined_without": "the exact physical-scale lift asserted by the target route would be undefined"},
+    {"source": "F-ACTION", "target": "CTRL-OLD-TWO-STEP", "provides": "the same Regge-plus-dust variational and boundary-momentum conventions used by the older control", "target_undefined_without": "the historical two-step control would not be comparable under a fixed action and momentum convention"},
+    {"source": "CTRL-OLD-TWO-STEP", "target": "CTRL-OLD-JACOBI", "provides": "two consecutive regular Legendre maps from which the old three-position recurrence is eliminated", "target_undefined_without": "the old three-slice Jacobi coefficients could not be eliminated from two consecutive maps"},
+    {"source": "F-ACTION", "target": "CTRL-REFINED-H4-CONSTRAINT", "provides": "the Regge-plus-dust action form restricted to the stationary barycentric control carrier", "target_undefined_without": "the refined H4 Hessian and its constraint covectors would have no variational definition"},
+    {"source": "F-CARRIER", "target": "CTRL-NESTED-TANGENTIAL-CARRIER", "provides": "the exact source 600-cell face poset from which K0 and K1 are constructed", "target_undefined_without": "the source, retained vertices and refinement incidences of the nested chain would be absent"},
+    {"source": "F-ACTION", "target": "R-FRIEDMANN", "provides": "the homogeneous Regge equations evaluated on the three declared refinement levels", "target_undefined_without": "the three finite-level accelerations being compared would not be defined"},
+    {"source": "F-ACTION", "target": "S-SCALE-NOGO", "provides": "the complete classical action whose global scaling covariance is proved", "target_undefined_without": "there would be no fixed action under which absolute-tick scale covariance could be tested"},
+    {"source": "NH-SECOND-TANGENT", "target": "P-CONSTRAINT-QUOTIENT", "provides": "the two complete pre-Legendre systems and their regular local canonical maps", "target_undefined_without": "the pre/post Legendre kernels and local image codimensions defining the quotient test would be absent"},
+    {"source": "F-ACTION", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the variational action whose matched K600, K0 and K1 Hessians and pseudo-constraint singular values must be compared", "target_undefined_without": "constraint restoration would have no cross-level Hessian or Legendre operator to test"},
+    {"source": "CTRL-NESTED-TANGENTIAL-CARRIER", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the canonical complete K600-to-K0-to-K1 tangential configuration chain, including exact source left inverses and the full K0-to-K1 prolongation", "target_undefined_without": "cross-level constraint directions would have no canonical common configuration carrier"},
+    {"source": "NH-SECOND-TANGENT", "target": "P-WAVES", "provides": "two consecutive regular current-branch tangent maps from which the current three-slice Jacobi coefficients can be derived without fitting", "target_undefined_without": "the temporal Gamma and Omega operators in the wave intertwining test would be absent"},
+    {"source": "F-CARRIER", "target": "P-EDGE-LINE-LAPLACIAN", "provides": "the exact 120-vertex, 720-edge incidence graph whose ordinary edge line-Laplacian is audited", "target_undefined_without": "the comparator graph and its unsigned incidence complement would not be defined"},
+    {"source": "F-CARRIER", "target": "P-ACTION-SHAPE-RECURRENCE", "provides": "the literal unsigned vertex-edge incidence whose conformal image defines the tested complement", "target_undefined_without": "the tested conformal image and shape complement would not be defined"},
+    {"source": "NH-SECOND-TANGENT", "target": "P-ACTION-SHAPE-RECURRENCE", "provides": "the current action-derived M, Gamma and Omega blocks whose complement invariance is tested", "target_undefined_without": "there would be no temporal operators against which complement invariance could be evaluated"},
+    {"source": "F-CARRIER", "target": "P-INTRINSIC-CURVATURE-CARRIER", "provides": "the exact spatial tetrahedron and hinge incidence from which the complete raw-deficit response and intrinsic Regge Hessian are derived", "target_undefined_without": "the complete deficit Jacobian and intrinsic Hessian would have no hinge-supported assembly"},
+    {"source": "NH-SECOND-TANGENT", "target": "P-INTRINSIC-CURVATURE-CARRIER", "provides": "the current M,N,V and normalized Jacobi blocks used to test whether the curvature kernel is dynamically preserved", "target_undefined_without": "the target route's dynamic preservation test of the curvature kernel would be undefined"},
+    {"source": "P-INTRINSIC-CURVATURE-CARRIER", "target": "P-WAVES", "provides": "the exact global-scale quotient and action-derived intrinsic H3 operator on which a common temporal/spatial intertwining test is defined", "target_undefined_without": "the spatial operator and common quotient in the wave intertwining test would be absent"},
+    {"source": "P-WAVES", "target": "P-C", "provides": "temporal kinetic and spatial stiffness coefficients on common candidate propagation sectors", "target_undefined_without": "a temporal-to-spatial coefficient ratio interpretable as a candidate speed could not be formed"},
+    {"source": "P-REFINEMENT-CONSTRAINT", "target": "P-CONTINUUM-LIMIT", "provides": "a common physical tangent carrier and constraint-scaling classifier across the nested levels, if the gate passes", "target_undefined_without": "local observables would have no common physical carrier or gauge classifier across refinement levels"},
+    {"source": "P-DIMENSIONAL-SOURCE", "target": "P-G-PLANCK", "provides": "a non-fitted dimensionful and quantum normalization converting scale-covariant lattice units to absolute units", "target_undefined_without": "absolute length, time and mass units and the quantum normalization in Planck combinations would be absent"},
+    {"source": "P-C", "target": "P-G-PLANCK", "provides": "a physically interpreted causal speed entering the conversion among Planck length, time and mass", "target_undefined_without": "the conversion among Planck length, time and mass would lack its causal-speed factor"},
+    {"source": "P-CONTINUUM-LIMIT", "target": "P-G-PLANCK", "provides": "the continuum action normalization needed to compare a Regge coupling with Newton's constant", "target_undefined_without": "a lattice action coefficient could not be identified with continuum Newton coupling"}
   ],
   "routes": [
     {
@@ -285,7 +287,7 @@
         "docs/gravity/gravity_600cell_finite_height_asymptotic_map_result.md"
       ],
       "depends_on": [
-        "H-EXTENDIBILITY"
+        "F-ACTION"
       ],
       "search_terms": [
         "continuous fixed family",
@@ -677,8 +679,9 @@
       "claim": "The complete canonical K600-to-K0-to-K1 tangential configuration chain now exists, but no level-matched on-shell finite-height family or conserved-matter normalization shows convergence toward an exact constraint kernel.",
       "scope": "The accepted three-level spatial tangential chain followed by matched finite-height actions and matter normalization; configuration alignment alone is not constraint restoration and transports neither normal/lapse nor momentum directions.",
       "hypotheses": [
-        "P-CONSTRAINT-QUOTIENT",
+        "F-ACTION",
         "CTRL-NESTED-TANGENTIAL-CARRIER",
+        "the coarse P-CONSTRAINT-QUOTIENT no-go is a comparator, not an enabling dependency",
         "matched background and conserved-matter normalization across levels",
         "a geometry-selected vertex-displacement carrier frozen before singular values",
         "a preregistered target-free scaling classifier"
@@ -694,7 +697,7 @@
         "docs/gravity/gravity_600cell_complete_nested_displacement_result.md"
       ],
       "depends_on": [
-        "P-CONSTRAINT-QUOTIENT",
+        "F-ACTION",
         "CTRL-NESTED-TANGENTIAL-CARRIER"
       ],
       "search_terms": [
@@ -776,13 +779,49 @@
       "reopen_condition": "A different carrier selected before spectrum inspection by an action-derived curvature observable, an exact physical constraint/observable construction, an oriented-cochain field dictionary or a controlled refined limit."
     },
     {
+      "id": "P-INTRINSIC-CURVATURE-CARRIER",
+      "title": "Complete intrinsic-curvature carrier",
+      "branch": "physics-gates",
+      "status": "DERIVED",
+      "route_state": "BOUNDED_NO_GO",
+      "claim": "The complete raw edge-deficit response has exact rank 719 with only the global-scale kernel, while the intrinsic spatial Regge Hessian is full rank 720; the scale kernel is preserved by the current recurrence, but neither operator selects a nontrivial local physical carrier.",
+      "scope": "The two preregistered complete hinge-supported operators on the regular 600-cell and the current first-two-slab Jacobi recurrence. Vertex/dual-volume localizations, exact constraint quotients, independent dust perturbations and refinement are excluded.",
+      "hypotheses": [
+        "F-CARRIER",
+        "NH-SECOND-TANGENT",
+        "logarithmic squared spatial-edge coordinates",
+        "complete raw intrinsic deficits and the intrinsic three-dimensional Regge action Hessian",
+        "no post-result vertex localization, dual-cell normalization or eigenspace selection"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_600cell_current_intrinsic_curvature_carrier_prior_art.md",
+        "docs/gravity/gravity_600cell_current_intrinsic_curvature_carrier_protocol.md",
+        "docs/gravity/gravity_600cell_current_intrinsic_curvature_carrier_adversarial_protocol.md",
+        "docs/gravity/gravity_600cell_current_intrinsic_curvature_carrier_result.md",
+        "reproducible/gravity_600cell_current_intrinsic_curvature_carrier.json",
+        "reproducible/gravity_600cell_current_intrinsic_curvature_carrier_adversarial.json"
+      ],
+      "depends_on": [
+        "F-CARRIER",
+        "NH-SECOND-TANGENT"
+      ],
+      "search_terms": [
+        "600-cell deficit Jacobian",
+        "intrinsic Regge Hessian",
+        "curvature carrier scale kernel",
+        "linearized hinge deficit response"
+      ],
+      "kill_scope": "The kernel or image of either complete hinge-supported intrinsic-curvature operator cannot select local physical modes beyond quotienting the single global scale direction.",
+      "reopen_condition": "An independently selected exact constraint/observable carrier, oriented tensor/cochain dictionary, declared dual geometry with separate motivation, or controlled refined limit."
+    },
+    {
       "id": "P-WAVES",
       "title": "Local gravitational modes and discrete wave operator",
       "branch": "physics-gates",
       "status": "OPEN",
       "route_state": "ACTIVE_GATE",
-      "claim": "The current finite-height K600 Jacobi operators M, N and V are action-derived and schedule-robust, but both tested shortcuts to local modes have failed: the ordinary edge line-Laplacian is flat on the unsigned complement and the literal H_M-orthogonal shape complement is not dynamically invariant. The complete recurrence remains, while no physical invariant carrier or dispersion law is selected.",
-      "scope": "Retain the complete local current recurrence without projecting away resolved mixing. Seek a carrier fixed before spectrum inspection by an action-derived curvature observable, exact physical constraint/observable construction, oriented-cochain dictionary or controlled refinement. A graviton interpretation additionally requires refinement stability.",
+      "claim": "The current finite-height Jacobi recurrence and the intrinsic spatial Regge Hessian now descend to the same exact 719-dimensional global-scale quotient. This supplies a canonical structural temporal/spatial pair, but complete intrinsic curvature does not select scalar/vector/tensor or gauge-reduced physical modes and no dispersion law is yet derived.",
+      "scope": "Test temporal/spatial intertwining on the complete scale quotient without deleting modes or fitting a spectrum. A physical graviton interpretation still requires an exact constraint/tensor observable carrier and refinement stability.",
       "hypotheses": [
         "NH-SECOND-TANGENT",
         "the certified regular current-branch three-slice Jacobi operator",
@@ -798,10 +837,12 @@
         "docs/gravity/gravity_600cell_finite_height_product_roundoff_correction_protocol.md",
         "docs/gravity/gravity_600cell_finite_height_jacobi_result.md",
         "docs/gravity/gravity_600cell_edge_line_laplacian_result.md",
-        "docs/gravity/gravity_600cell_finite_height_shape_recurrence_result.md"
+        "docs/gravity/gravity_600cell_finite_height_shape_recurrence_result.md",
+        "docs/gravity/gravity_600cell_current_intrinsic_curvature_carrier_result.md"
       ],
       "depends_on": [
-        "NH-SECOND-TANGENT"
+        "NH-SECOND-TANGENT",
+        "P-INTRINSIC-CURVATURE-CARRIER"
       ],
       "search_terms": [
         "600-cell graviton",
@@ -809,7 +850,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "Before reading another spectrum, audit and preregister a current action-derived curvature-response observable and its exact dictionary from edge perturbations. Test whether its kernel/image supplies a recurrence-compatible carrier. If no literal current curvature map can be reconstructed, record that dependency gap; do not substitute fitted weights or attractive eigenspaces of Gamma/Omega."
+      "next_test": "Before reading a dispersion spectrum, preregister the complete commutator/intertwiner census between the induced intrinsic H3 eigenspaces and the induced current Gamma/Omega operators on E/span{global scale}. If resolved mixing occurs, close the simple simultaneous-mode dispersion shortcut; do not select favorable eigenspaces after inspection."
     },
     {
       "id": "P-C",
@@ -873,8 +914,8 @@
       "claim": "The three-level homogeneous Friedmann trend is finite PATTERN evidence only; no coherent local physical continuum limit of the nested Regge dynamics has been derived.",
       "scope": "Nested local carriers, action normalization, constraint or invariant-observable transport and stable observables across levels; not merely a decreasing homogeneous scalar error.",
       "hypotheses": [
-        "R-FRIEDMANN",
         "the declared P-REFINEMENT-CONSTRAINT physical-carrier route",
+        "the R-FRIEDMANN three-level result is a finite pattern control, not an enabling dependency",
         "level-matched on-shell backgrounds",
         "target-free convergence classifiers"
       ],
@@ -883,7 +924,6 @@
         "docs/gravity/gravity_600cell_complete_nested_displacement_correction.md"
       ],
       "depends_on": [
-        "R-FRIEDMANN",
         "P-REFINEMENT-CONSTRAINT"
       ],
       "search_terms": [

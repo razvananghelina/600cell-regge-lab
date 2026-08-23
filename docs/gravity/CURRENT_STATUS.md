@@ -65,13 +65,36 @@ residual margins between `114` and `699` error units.  Therefore
 companion would be fitting.  The complete unreduced Jacobi recurrence is not
 refuted.
 
-`P-WAVES` remains the only active gate, but it is narrower: before another
-spectrum is read, a physical/invariant carrier must be selected by an exact
-current action-derived curvature observable, a physical constraint/observable
-construction, an oriented-cochain dictionary or controlled refinement.  The
-ordinary line-Laplacian and the literal action-relative shape complement are
-both bounded no-gos.  No fitted edge weights or attractive eigenspaces of
-`Gamma,Omega` may replace them.
+The complete current intrinsic-curvature carrier audit has now also closed:
+
+```text
+raw deficit response F:       exact rank 719, kernel = global scale,
+intrinsic Regge Hessian H_3:  rank 720, kernel = 0.
+```
+
+The primary registered route returned `15/15`; a mechanically different
+Cayley--Menger/finite-difference route returned `12/12`.  Their artifact
+SHA-256 values are
+
+```text
+4b16e97efbd1cb5acfbe19ed838e6c9d1173cd2b1c8fc0995286364d2c79326b
+77896a1e8549072fcb92402cca065490ac88d7788b34052a7b0be326afbe695a
+```
+
+All eight dynamic checks agree that the scale line is invariant under the
+current recurrence.  Thus complete hinge curvature does not select a
+nontrivial local physical carrier, but it does place the temporal Jacobi
+operators and the action-derived spatial `H_3` on the same exact quotient
+`E/span{scale}`, of dimension `719`.
+
+`P-WAVES` remains the only active gate.  Its next test is now the complete
+target-free commutator/intertwiner census between induced `H_3` eigenspaces
+and the induced current `Gamma,Omega` operators on that quotient.  This test
+is **STRUCTURAL**, is attackable without waiting for refinement and must not
+select favorable eigenspaces after inspection.  Commutation would give
+simultaneous finite modes; resolved mixing would close the simple scalar
+dispersion shortcut.  Neither result by itself supplies a graviton, exact
+physical constraint carrier or continuum limit.
 
 The targeted exact/control verifier returned
 
@@ -147,8 +170,9 @@ and composition with the accepted midpoint map supplies `K600 -> K1`.
 Singleton restrictions prove exact rank `360` at both levels; all `17040`
 K0 and `134880` K1 edge derivatives pass, together with both `O(4)` classes.
 
-This closes the spatial configuration-alignment gap only.  The active gate is
-now a level-matched on-shell background and conserved-matter normalization.
+This closes the spatial configuration-alignment gap only.  The next test on
+this independently open refinement route is a level-matched on-shell
+background and conserved-matter normalization.
 The static equations already select slightly different masses at fixed
 physical volume across finite levels, so equal radius, equal mass and exact
 stationarity cannot be assumed together.  No refined Hessian is licensed
@@ -160,16 +184,18 @@ selected rank masses and only the homogeneous invariant sector.  Do not rerun
 it or present it as convergence.
 
 The spatial/wave diagnostic is not logically serialized behind the
-refinement calculation.  Its temporal Jacobi half is now complete.  The
-intrinsic spatial comparator can be attacked in parallel, but without a
-physical constraint carrier or invariant observable any spectral
-correspondence remains only **STRUCTURAL** and cannot be called a graviton or
-physical dispersion law.
+refinement calculation.  Its temporal Jacobi half and intrinsic spatial
+`H_3` are now both complete on the common scale quotient, so their
+intertwining can be attacked immediately.  Without a physical constraint
+carrier or invariant observable, any resulting spectral correspondence
+remains only **STRUCTURAL** and cannot be called a graviton or physical
+dispersion law.
 
 A systematic arrow audit now distinguishes hard dependencies from work
 chronology.  Every solid edge in `docs/theory_map.json` names the concrete
-object supplied by its source; the registered map verifier requires an exact
-one-to-one match between that ledger and `depends_on`.  Dotted edges are
+object supplied by its source and the target object which becomes undefined
+without it; the registered map verifier requires an exact one-to-one match
+between that ledger and `depends_on`.  Dotted edges are
 controls, obstructions or interpretation gates only.  In particular the
 spatial/wave diagnostic can run from the accepted two-step response in
 parallel, while its graviton interpretation still needs an invariant physical

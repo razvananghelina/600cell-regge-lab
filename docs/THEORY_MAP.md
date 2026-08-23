@@ -10,6 +10,8 @@ the condition required to reopen it.
 
 Read this file, [`gravity/CURRENT_STATUS.md`](gravity/CURRENT_STATUS.md) and
 the binding [`../CLAUDE.md`](../CLAUDE.md) before starting a calculation.
+The systematic missing-object test for every solid arrow is recorded in
+[`THEORY_MAP_DEPENDENCY_AUDIT.md`](THEORY_MAP_DEPENDENCY_AUDIT.md).
 
 Rendered snapshot: [current theory-map PDF](diagrams/theory_map_current.pdf)
 ([SVG](diagrams/theory_map_current.svg),
@@ -77,7 +79,8 @@ flowchart TB
         N6R["P-REFINEMENT-CONSTRAINT<br/>matched on-shell refinement levels open"]
         NL["P-EDGE-LINE-LAPLACIAN<br/>flat 600D complement: bounded no-go"]
         NS["P-ACTION-SHAPE-RECURRENCE<br/>literal shape split mixes: bounded no-go"]
-        N7["P-WAVES<br/>ACTIVE: physical invariant carrier absent"]
+        NC["P-INTRINSIC-CURVATURE-CARRIER<br/>only global scale removed: bounded no-go"]
+        N7["P-WAVES<br/>ACTIVE: H3/Jacobi intertwining on scale quotient"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -102,17 +105,22 @@ flowchart TB
     H2 --> H4 --> H5
     H3 -. local-selector firewall .-> H4
     H5 --> H6
-    H4 --> H7
+    F1 --> H7
     H5 --> H8
 
     H1 --> N1 --> N2 --> N3
     H1 --> N4 --> N5
     N3 -. internal-kernel firewall .-> N4
-    N5 --> N6 --> N6R
+    N5 --> N6
+    F1 --> N6R
+    N6 -. coarse no-go comparator .-> N6R
     N5 --> N7 --> N8
     F0 --> NL
     F0 --> NS
     N5 --> NS
+    F0 --> NC
+    N5 --> NC
+    NC --> N7
     NL -. comparator no-go .-> N7
     NS -. shape-carrier no-go .-> N7
     N6R -. physical-carrier / refinement test .-> N7
@@ -131,7 +139,7 @@ flowchart TB
     F1 --> S1
     S1 -->|exact scale lift| N5
     S1 -. proves source is missing .-> D0
-    C3 --> CL
+    C3 -. finite homogeneous pattern .-> CL
     N6R --> CL
     D0 --> S2
     N8 --> S2
@@ -149,7 +157,7 @@ flowchart TB
 
     class F0,F1 foundation;
     class H1,H4,H5,N1,N2,N4,N5 accepted;
-    class H2,H3,H7,N3,N6,NL,NS,S1 noGo;
+    class H2,H3,H7,N3,N6,NL,NS,NC,S1 noGo;
     class H6,H8,N6R,N8,D0,CL,S3 open;
     class S2 blocked;
     class N7 active;
@@ -191,7 +199,8 @@ purple node is the only active calculation.
 | `P-REFINEMENT-CONSTRAINT` | OPEN | OPEN_GATE | The three-level tangential carrier is canonical; a level-matched on-shell action and matter normalization remain open before any constraint-scaling test | [complete chain](gravity/gravity_600cell_complete_nested_displacement_result.md) |
 | `P-EDGE-LINE-LAPLACIAN` | DERIVED | BOUNDED_NO_GO | The ordinary edge line-Laplacian is exactly flat on the 600-dimensional unsigned incidence complement and is not uniquely selected as physical stiffness | [exact comparator no-go](gravity/gravity_600cell_edge_line_laplacian_result.md) |
 | `P-ACTION-SHAPE-RECURRENCE` | DERIVED | BOUNDED_NO_GO | The literal `H_M`-orthogonal conformal/shape split is not dynamically invariant; an oblique replication resolves mixing in 32/56 complete cells | [shape-recurrence no-go](gravity/gravity_600cell_finite_height_shape_recurrence_result.md) |
-| `P-WAVES` | OPEN | ACTIVE_GATE | Current `M,N,V` exist, but both the naive line-Laplacian and literal action-relative shape carrier have failed; no physical invariant carrier or dispersion law is selected | [current Jacobi](gravity/gravity_600cell_finite_height_jacobi_result.md); [shape no-go](gravity/gravity_600cell_finite_height_shape_recurrence_result.md) |
+| `P-INTRINSIC-CURVATURE-CARRIER` | DERIVED | BOUNDED_NO_GO | The complete raw deficit response has exact rank 719 with only the global-scale kernel; the intrinsic Regge Hessian has rank 720, so neither selects a nontrivial local carrier | [intrinsic-curvature result](gravity/gravity_600cell_current_intrinsic_curvature_carrier_result.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | Current temporal Jacobi operators and intrinsic spatial `H_3` descend to the same exact 719-dimensional scale quotient; intertwining and any physical mode interpretation remain open | [current Jacobi](gravity/gravity_600cell_finite_height_jacobi_result.md); [intrinsic-curvature result](gravity/gravity_600cell_current_intrinsic_curvature_carrier_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -210,6 +219,7 @@ purple node is the only active calculation.
 | `P-CONSTRAINT-QUOTIENT` | The fixed coarse branch-B first/second slabs select a nontrivial exact local pre/post-constraint quotient through Legendre degeneracy | A later singular move with a propagated constraint, an exact continuous symmetry of an enlarged action, a coherent refinement limit to an exact kernel, or a different/perfect action |
 | `P-EDGE-LINE-LAPLACIAN` | The ordinary unweighted edge line-Laplacian orders the full 600-dimensional unsigned incidence complement by spatial frequency and is uniquely selected as physical stiffness by current symmetry/locality/positivity hypotheses | An action-derived physical carrier/operator, an oriented-cochain field dictionary, or a separately selected refined tensor operator fixed before spectrum comparison |
 | `P-ACTION-SHAPE-RECURRENCE` | The literal unsigned vertex-conformal image and its `H_M`-orthogonal complement form an autonomous current recurrence after compression | A different carrier selected before spectrum inspection by an action-derived curvature observable, exact physical constraint/observable construction, oriented-cochain dictionary or controlled refined limit |
+| `P-INTRINSIC-CURVATURE-CARRIER` | The kernel or image of the complete raw-deficit response or intrinsic Regge Hessian selects a nontrivial local physical carrier beyond global scale | An independently selected exact constraint/observable carrier, oriented tensor/cochain dictionary, separately motivated dual geometry or controlled refined limit |
 
 ## Current decision path
 
@@ -259,17 +269,23 @@ cells as resolved mixing, with margins from `114` to `699` error units.  Thus
 the literal `H_M`-orthogonal complement is not invariant and cannot be made
 autonomous by deleting its off-block couplings.
 
-The complete unreduced recurrence survives this no-go and its primary
-one-step root/singular schedule comparisons are structurally robust, but it
-does not select physical local modes.  The active gate is therefore an
-independently canonical carrier: first audit a current action-derived
-curvature-response observable and its exact edge dictionary.  Choosing
-attractive eigenspaces of `Gamma,Omega`, fitting edge weights, or projecting
-onto the failed complement is forbidden.  A physical dispersion relation
-still needs a spatial operator on the same accepted carrier.  `P-C` and the independent
-`P-MATTER-SM` construction remain open; `P-G-PLANCK` remains blocked.  The
-Jacobi recurrence by itself is not a wave, a value of `c`, a physical tick or
-local general relativity.
+The complete intrinsic-curvature audit is now also closed.  The exact raw
+deficit response has rank `719` and kernel equal to the single global-scale
+line; the intrinsic spatial Regge Hessian has rank `720`.  Both the primary
+`15/15` route and a mechanically different `12/12` route agree, and all eight
+dynamic tests preserve that scale line.  Hence complete hinge curvature does
+not select a nontrivial local physical carrier, but the current temporal
+Jacobi operators and action-derived spatial `H_3` do descend to one common
+`719`-dimensional quotient.
+
+The active `P-WAVES` gate is therefore the complete, target-free
+commutator/intertwiner census on that quotient.  It is attackable now: it does
+not require the refinement gate.  Commutation would establish simultaneous
+finite structural modes; resolved mixing would close the simple scalar
+dispersion shortcut.  Neither outcome alone is a graviton, because no exact
+constraint/tensor observable carrier or refinement-stable physical
+interpretation has been derived.  Choosing attractive eigenspaces of
+`H_3`, `Gamma` or `Omega` after inspection remains forbidden.
 
 `P-G-PLANCK` is now explicitly `BLOCKED_GATE`, not merely an ordinary open
 descendant.  `S-SCALE-NOGO` proves that the present classical theory supplies
@@ -279,7 +295,17 @@ sector creates one.  The map therefore exposes the missing independent
 Even such a source would not suffice by itself: a physical causal speed and a
 local continuum action normalization are separate hard prerequisites.
 
-The edge audit also removes two other chronology arrows.  Failure of the
+The systematic dependency audit is recorded in
+[`THEORY_MAP_DEPENDENCY_AUDIT.md`](THEORY_MAP_DEPENDENCY_AUDIT.md).  It
+requires every hard edge to name both the supplied object and what becomes
+undefined without it.  It corrected three false dependencies: the universal
+limit now depends directly on the action rather than branch-B extendibility;
+refined constraint restoration depends on the action and nested carrier,
+while the coarse no-go is only a comparator; and the finite homogeneous
+Friedmann trend is a dotted pattern control rather than a constructor of a
+local continuum limit.
+
+The earlier edge audit also removed two chronology arrows.  Failure of the
 tested local selectors is a firewall, not the object that generates branch-B
 extendibility.  Likewise the rank-239 internal-kernel analysis is a firewall,
 not the construction of the complete 1440-dimensional forced tangent.  The
@@ -294,7 +320,8 @@ The machine verifier requires:
 - valid evidence labels and route states;
 - existing evidence files and valid dependency IDs;
 - no dependency cycle;
-- one concrete supplied object for every hard dependency and no extra edge;
+- one concrete supplied object and one explicitly undefined target object for
+  every hard dependency, with no extra edge;
 - hypotheses, scope and duplicate-search terms for every route;
 - kill scopes and reopening conditions for every bounded no-go;
 - a next test for every open or active gate;

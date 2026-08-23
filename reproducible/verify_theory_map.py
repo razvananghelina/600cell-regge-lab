@@ -14,6 +14,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 JSON_PATH = ROOT / "docs" / "theory_map.json"
 MARKDOWN_PATH = ROOT / "docs" / "THEORY_MAP.md"
+DEPENDENCY_AUDIT_PATH = ROOT / "docs" / "THEORY_MAP_DEPENDENCY_AUDIT.md"
+MERMAID_PATH = ROOT / "docs" / "diagrams" / "theory_map_current.mmd"
 RUN_ALL_PATH = HERE / "run_all.py"
 EXPECTED_LABELS = {"DERIVED", "STRUCTURAL", "PATTERN", "OPEN"}
 EXPECTED_STATES = {
@@ -75,6 +77,40 @@ def has_dependency_cycle(routes_by_id: dict[str, dict]) -> bool:
     return any(visit(route_id) for route_id in routes_by_id)
 
 
+def mermaid_hard_pairs(source: str, fenced: bool) -> set[tuple[str, str]]:
+    if fenced:
+        match = re.search(r"```mermaid\s*\n(.*?)```", source, re.DOTALL)
+        if match is None:
+            return set()
+        source = match.group(1)
+    aliases = {
+        alias: route_id
+        for alias, route_id in re.findall(
+            r'^\s*([A-Za-z][A-Za-z0-9]*)\["([A-Z][A-Z0-9-]+)<br/?>',
+            source,
+            re.MULTILINE,
+        )
+        if ID_PATTERN.fullmatch(route_id)
+    }
+    pairs: set[tuple[str, str]] = set()
+    for line in source.splitlines():
+        if "-->" not in line or "-." in line:
+            continue
+        parts = [
+            re.sub(r"^\|.*?\|", "", part.strip()).strip()
+            for part in re.split(r"\s*-->\s*", line.strip())
+        ]
+        for left, right in zip(parts, parts[1:]):
+            left_alias = re.match(r"[A-Za-z][A-Za-z0-9]*", left)
+            right_alias = re.match(r"(?:\|.*?\|\s*)?([A-Za-z][A-Za-z0-9]*)", right)
+            if left_alias and right_alias:
+                source_id = aliases.get(left_alias.group(0))
+                target_id = aliases.get(right_alias.group(1))
+                if source_id and target_id:
+                    pairs.add((source_id, target_id))
+    return pairs
+
+
 data = json.loads(JSON_PATH.read_text())
 routes = data.get("routes", [])
 route_ids = [route.get("id") for route in routes]
@@ -82,7 +118,7 @@ routes_by_id = {route["id"]: route for route in routes if isinstance(route.get("
 
 check(
     "schema and authority are frozen",
-    data.get("schema_version") == 1
+    data.get("schema_version") == 2
     and data.get("authority") == "docs/THEORY_MAP.md"
     and data.get("updated") == "2026-08-23",
 )
@@ -170,6 +206,7 @@ for index, edge in enumerate(dependency_edges):
     source = edge.get("source")
     target = edge.get("target")
     provides = edge.get("provides")
+    target_undefined_without = edge.get("target_undefined_without")
     if (
         not isinstance(source, str)
         or source not in routes_by_id
@@ -178,6 +215,9 @@ for index, edge in enumerate(dependency_edges):
         or source == target
         or not isinstance(provides, str)
         or not provides.strip()
+        or not isinstance(target_undefined_without, str)
+        or len(target_undefined_without.strip()) < 24
+        or target_undefined_without.strip() == provides.strip()
     ):
         bad_edge_records.append(f"{index}:{source}->{target}")
         continue
@@ -190,7 +230,7 @@ declared_pairs = {
 }
 ledger_pairs = set(edge_pairs)
 check(
-    "every hard dependency has one concrete object ledger and no chronology-only edge",
+    "every hard dependency names both its supplied object and what the target cannot define without it",
     not bad_edge_records
     and len(edge_pairs) == len(ledger_pairs)
     and ledger_pairs == declared_pairs,
@@ -245,11 +285,32 @@ check(
 )
 
 markdown = MARKDOWN_PATH.read_text()
+dependency_audit = DEPENDENCY_AUDIT_PATH.read_text()
 check(
     "the human map contains a Mermaid graph and the bounded no-go ledger",
     "```mermaid" in markdown
     and "## No-go ledger and reopening rules" in markdown
     and "## Current decision path" in markdown,
+)
+
+check(
+    "the human dependency audit records the missing-object rule and all corrected chronology/control edges",
+    "What concrete object in the target becomes impossible to define" in dependency_audit
+    and "`37` records" in dependency_audit
+    and "H-EXTENDIBILITY -> H-UNIVERSAL-LIMIT" in dependency_audit
+    and "P-CONSTRAINT-QUOTIENT -> P-REFINEMENT-CONSTRAINT" in dependency_audit
+    and "R-FRIEDMANN -> P-CONTINUUM-LIMIT" in dependency_audit,
+)
+
+markdown_hard_pairs = mermaid_hard_pairs(markdown, fenced=True)
+source_hard_pairs = mermaid_hard_pairs(MERMAID_PATH.read_text(), fenced=False)
+check(
+    "both Mermaid diagrams contain exactly the machine-ledger hard arrows",
+    markdown_hard_pairs == ledger_pairs and source_hard_pairs == ledger_pairs,
+    f"markdown_missing={sorted(ledger_pairs-markdown_hard_pairs)}, "
+    f"markdown_extra={sorted(markdown_hard_pairs-ledger_pairs)}, "
+    f"source_missing={sorted(ledger_pairs-source_hard_pairs)}, "
+    f"source_extra={sorted(source_hard_pairs-ledger_pairs)}",
 )
 
 missing_markdown_ids = [route_id for route_id in route_ids if f"`{route_id}`" not in markdown]
