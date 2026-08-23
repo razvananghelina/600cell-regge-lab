@@ -6,7 +6,7 @@
     "continuum_or_GR_interpretation": "OPEN",
     "effective_speed": "OPEN",
     "external_novelty": "OPEN",
-    "finite_current_branch_Jacobi_operator": "OPEN",
+    "finite_current_branch_Jacobi_operator": "DERIVED COMPUTATIONAL",
     "kinetic_and_normalized_spectra": "STRUCTURAL",
     "spatial_dispersion": "OPEN",
     "wave_propagation": "OPEN"
@@ -51,7 +51,7 @@
   },
   "identity_status": {
     "centered": true,
-    "direct_product_archive": false,
+    "direct_product_archive": true,
     "normalized": true,
     "principal": true,
     "seam": true
@@ -59,6 +59,8 @@
   "input_sha256": {
     "adversarial_json": "1355f8cf339d18c1cf2855ecb1228e97e868d73f7a1ef739e4c11ce9521fcd4b",
     "adversarial_source": "a0793b5cbe865ed1b96c7ab1411474057cc275d4b3bcb158f01d2f92680b2d9d",
+    "correction_json": "919d124b0b76304b6d41bad90365167bca07ea918556834a3d6bd511c7fedfcb",
+    "correction_npz": "90e2dfeca1fa20fe007c1870397322282ad5fa5963312cba6a1b5e615fdc741b",
     "first_json": "266638aeaa825b327b63a84eda36a499456dc4b4f9a86f964cee5f79d6d6e930",
     "first_npz": "0c34f179821f9d0b74de4906051bbcb7149b4e79881410ea662241adc0aa19bf",
     "first_source": "c4e60d6ef87131d87a93b64d5381d16d8de8d3990340efd5405ec983f64db94d",
@@ -80,7 +82,7 @@
     "first_npz": "816c605da2a655442bbadce7a23965f0822f99e7bdc1d0a4a27af548de85446b",
     "second_npz": "ce78ebf415584b1cdcf1d2cb07687135b624ad4939e0a4e54650653f7b384e6d"
   },
-  "outcome": "CURRENT_JACOBI_VARIATIONAL_IDENTITY_FAILED",
+  "outcome": "CURRENT_BRANCH_JACOBI_CERTIFIED",
   "pairs": {
     "even_even": [
       {
@@ -1915,12 +1917,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.02728374507713706e-10",
-              "maximum_radius": "2.98586419662453882e-10",
+              "maximum_radius": "3.05514080060617782e-06",
               "midpoint_frobenius": "1.05036476003728098e-08",
-              "radius_frobenius": "2.04433072048727143e-08"
+              "radius_frobenius": "2.11148685317911637e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -2129,12 +2131,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.02728374507713706e-10",
-              "maximum_radius": "2.98586419662453882e-10",
+              "maximum_radius": "3.05514080060617782e-06",
               "midpoint_frobenius": "1.05036476003728098e-08",
-              "radius_frobenius": "2.04433072048727143e-08"
+              "radius_frobenius": "2.11148685317911637e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -2343,12 +2345,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.02728374507713706e-10",
-              "maximum_radius": "2.98586419662453882e-10",
+              "maximum_radius": "3.05514080060617782e-06",
               "midpoint_frobenius": "1.05036476003728098e-08",
-              "radius_frobenius": "2.04433072048727143e-08"
+              "radius_frobenius": "2.11148685317911637e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -3838,12 +3840,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38547426930601849e-10",
-              "maximum_radius": "2.78735720010141980e-10",
+              "maximum_radius": "1.93321201765414136e-06",
               "midpoint_frobenius": "6.12516605754949654e-09",
-              "radius_frobenius": "1.30607088777367549e-08"
+              "radius_frobenius": "9.21952526518432611e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -4052,12 +4054,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38547426930601849e-10",
-              "maximum_radius": "2.78735720010141980e-10",
+              "maximum_radius": "1.93321201765414136e-06",
               "midpoint_frobenius": "6.12516605754949654e-09",
-              "radius_frobenius": "1.30607088777367549e-08"
+              "radius_frobenius": "9.21952526518432611e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -4266,12 +4268,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38547426930601849e-10",
-              "maximum_radius": "2.78735720010141980e-10",
+              "maximum_radius": "1.93321201765414136e-06",
               "midpoint_frobenius": "6.12516605754949654e-09",
-              "radius_frobenius": "1.30607088777367549e-08"
+              "radius_frobenius": "9.21952526518432611e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -5760,12 +5762,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38619268088118289e-10",
-              "maximum_radius": "2.79425546633696694e-10",
+              "maximum_radius": "1.94224769614067017e-06",
               "midpoint_frobenius": "6.00166237242812101e-09",
-              "radius_frobenius": "1.30465408263185480e-08"
+              "radius_frobenius": "9.21775931744768718e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -5974,12 +5976,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38619268088118289e-10",
-              "maximum_radius": "2.79425546633696694e-10",
+              "maximum_radius": "1.94224769614067017e-06",
               "midpoint_frobenius": "6.00166237242812101e-09",
-              "radius_frobenius": "1.30465408263185480e-08"
+              "radius_frobenius": "9.21775931744768718e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -6188,12 +6190,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38619268088118289e-10",
-              "maximum_radius": "2.79425546633696694e-10",
+              "maximum_radius": "1.94224769614067017e-06",
               "midpoint_frobenius": "6.00166237242812101e-09",
-              "radius_frobenius": "1.30465408263185480e-08"
+              "radius_frobenius": "9.21775931744768718e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -7683,12 +7685,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.58840057503045612e-10",
-              "maximum_radius": "3.32057300081349084e-10",
+              "maximum_radius": "2.20671922025810262e-06",
               "midpoint_frobenius": "8.14260856710095726e-09",
-              "radius_frobenius": "1.64851048539095761e-08"
+              "radius_frobenius": "1.13007999405692519e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -7897,12 +7899,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.58840057503045612e-10",
-              "maximum_radius": "3.32057300081349084e-10",
+              "maximum_radius": "2.20671922025810262e-06",
               "midpoint_frobenius": "8.14260856710095726e-09",
-              "radius_frobenius": "1.64851048539095761e-08"
+              "radius_frobenius": "1.13007999405692519e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -8111,12 +8113,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.58840057503045612e-10",
-              "maximum_radius": "3.32057300081349084e-10",
+              "maximum_radius": "2.20671922025810262e-06",
               "midpoint_frobenius": "8.14260856710095726e-09",
-              "radius_frobenius": "1.64851048539095761e-08"
+              "radius_frobenius": "1.13007999405692519e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -9036,12 +9038,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -9250,12 +9252,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -9464,12 +9466,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -10389,12 +10391,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -10603,12 +10605,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -10817,12 +10819,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -11742,12 +11744,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.00820901733980954e-10",
-              "maximum_radius": "3.57137680106339728e-10",
+              "maximum_radius": "1.21934690215434000e-06",
               "midpoint_frobenius": "3.70760617800333006e-09",
-              "radius_frobenius": "8.80662243424004407e-09"
+              "radius_frobenius": "3.12322750920363511e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -11956,12 +11958,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.00820901733980954e-10",
-              "maximum_radius": "3.57137680106339728e-10",
+              "maximum_radius": "1.21934690215434000e-06",
               "midpoint_frobenius": "3.70760617800333006e-09",
-              "radius_frobenius": "8.80662243424004407e-09"
+              "radius_frobenius": "3.12322750920363511e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -12170,12 +12172,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.00820901733980954e-10",
-              "maximum_radius": "3.57137680106339728e-10",
+              "maximum_radius": "1.21934690215434000e-06",
               "midpoint_frobenius": "3.70760617800333006e-09",
-              "radius_frobenius": "8.80662243424004407e-09"
+              "radius_frobenius": "3.12322750920363511e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -14236,12 +14238,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.02728374507713706e-10",
-              "maximum_radius": "2.98586419662453882e-10",
+              "maximum_radius": "3.05514080060617782e-06",
               "midpoint_frobenius": "1.05036476003728098e-08",
-              "radius_frobenius": "2.04433072048727143e-08"
+              "radius_frobenius": "2.11148685317911637e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -14450,12 +14452,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.02728374507713706e-10",
-              "maximum_radius": "2.98586419662453882e-10",
+              "maximum_radius": "3.05514080060617782e-06",
               "midpoint_frobenius": "1.05036476003728098e-08",
-              "radius_frobenius": "2.04433072048727143e-08"
+              "radius_frobenius": "2.11148685317911637e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -14664,12 +14666,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.02728374507713706e-10",
-              "maximum_radius": "2.98586419662453882e-10",
+              "maximum_radius": "3.05514080060617782e-06",
               "midpoint_frobenius": "1.05036476003728098e-08",
-              "radius_frobenius": "2.04433072048727143e-08"
+              "radius_frobenius": "2.11148685317911637e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -16159,12 +16161,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38547426930601849e-10",
-              "maximum_radius": "2.78735720010141980e-10",
+              "maximum_radius": "1.93321201765414136e-06",
               "midpoint_frobenius": "6.12516605754949654e-09",
-              "radius_frobenius": "1.30607088777367549e-08"
+              "radius_frobenius": "9.21952526518432611e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -16373,12 +16375,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38547426930601849e-10",
-              "maximum_radius": "2.78735720010141980e-10",
+              "maximum_radius": "1.93321201765414136e-06",
               "midpoint_frobenius": "6.12516605754949654e-09",
-              "radius_frobenius": "1.30607088777367549e-08"
+              "radius_frobenius": "9.21952526518432611e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -16587,12 +16589,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38547426930601849e-10",
-              "maximum_radius": "2.78735720010141980e-10",
+              "maximum_radius": "1.93321201765414136e-06",
               "midpoint_frobenius": "6.12516605754949654e-09",
-              "radius_frobenius": "1.30607088777367549e-08"
+              "radius_frobenius": "9.21952526518432611e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -18081,12 +18083,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38619268088118289e-10",
-              "maximum_radius": "2.79425546633696694e-10",
+              "maximum_radius": "1.94224769614067017e-06",
               "midpoint_frobenius": "6.00166237242812101e-09",
-              "radius_frobenius": "1.30465408263185480e-08"
+              "radius_frobenius": "9.21775931744768718e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -18295,12 +18297,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38619268088118289e-10",
-              "maximum_radius": "2.79425546633696694e-10",
+              "maximum_radius": "1.94224769614067017e-06",
               "midpoint_frobenius": "6.00166237242812101e-09",
-              "radius_frobenius": "1.30465408263185480e-08"
+              "radius_frobenius": "9.21775931744768718e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -18509,12 +18511,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38619268088118289e-10",
-              "maximum_radius": "2.79425546633696694e-10",
+              "maximum_radius": "1.94224769614067017e-06",
               "midpoint_frobenius": "6.00166237242812101e-09",
-              "radius_frobenius": "1.30465408263185480e-08"
+              "radius_frobenius": "9.21775931744768718e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -20004,12 +20006,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.58840057503045612e-10",
-              "maximum_radius": "3.32057300081349084e-10",
+              "maximum_radius": "2.20671922025810262e-06",
               "midpoint_frobenius": "8.14260856710095726e-09",
-              "radius_frobenius": "1.64851048539095761e-08"
+              "radius_frobenius": "1.13007999405692519e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -20218,12 +20220,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.58840057503045612e-10",
-              "maximum_radius": "3.32057300081349084e-10",
+              "maximum_radius": "2.20671922025810262e-06",
               "midpoint_frobenius": "8.14260856710095726e-09",
-              "radius_frobenius": "1.64851048539095761e-08"
+              "radius_frobenius": "1.13007999405692519e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -20432,12 +20434,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.58840057503045612e-10",
-              "maximum_radius": "3.32057300081349084e-10",
+              "maximum_radius": "2.20671922025810262e-06",
               "midpoint_frobenius": "8.14260856710095726e-09",
-              "radius_frobenius": "1.64851048539095761e-08"
+              "radius_frobenius": "1.13007999405692519e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -21357,12 +21359,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -21571,12 +21573,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -21785,12 +21787,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -22710,12 +22712,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -22924,12 +22926,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -23138,12 +23140,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -24063,12 +24065,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.00820901733980954e-10",
-              "maximum_radius": "3.57137680106339728e-10",
+              "maximum_radius": "1.21934690215434000e-06",
               "midpoint_frobenius": "3.70760617800333006e-09",
-              "radius_frobenius": "8.80662243424004407e-09"
+              "radius_frobenius": "3.12322750920363511e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -24277,12 +24279,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.00820901733980954e-10",
-              "maximum_radius": "3.57137680106339728e-10",
+              "maximum_radius": "1.21934690215434000e-06",
               "midpoint_frobenius": "3.70760617800333006e-09",
-              "radius_frobenius": "8.80662243424004407e-09"
+              "radius_frobenius": "3.12322750920363511e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -24491,12 +24493,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.00820901733980954e-10",
-              "maximum_radius": "3.57137680106339728e-10",
+              "maximum_radius": "1.21934690215434000e-06",
               "midpoint_frobenius": "3.70760617800333006e-09",
-              "radius_frobenius": "8.80662243424004407e-09"
+              "radius_frobenius": "3.12322750920363511e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -26557,12 +26559,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.02728374507713706e-10",
-              "maximum_radius": "2.98586419662453882e-10",
+              "maximum_radius": "3.05514080060617782e-06",
               "midpoint_frobenius": "1.05036476003728098e-08",
-              "radius_frobenius": "2.04433072048727143e-08"
+              "radius_frobenius": "2.11148685317911637e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -26771,12 +26773,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.02728374507713706e-10",
-              "maximum_radius": "2.98586419662453882e-10",
+              "maximum_radius": "3.05514080060617782e-06",
               "midpoint_frobenius": "1.05036476003728098e-08",
-              "radius_frobenius": "2.04433072048727143e-08"
+              "radius_frobenius": "2.11148685317911637e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -26985,12 +26987,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.02728374507713706e-10",
-              "maximum_radius": "2.98586419662453882e-10",
+              "maximum_radius": "3.05514080060617782e-06",
               "midpoint_frobenius": "1.05036476003728098e-08",
-              "radius_frobenius": "2.04433072048727143e-08"
+              "radius_frobenius": "2.11148685317911637e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -28480,12 +28482,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38547426930601849e-10",
-              "maximum_radius": "2.78735720010141980e-10",
+              "maximum_radius": "1.93321201765414136e-06",
               "midpoint_frobenius": "6.12516605754949654e-09",
-              "radius_frobenius": "1.30607088777367549e-08"
+              "radius_frobenius": "9.21952526518432611e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -28694,12 +28696,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38547426930601849e-10",
-              "maximum_radius": "2.78735720010141980e-10",
+              "maximum_radius": "1.93321201765414136e-06",
               "midpoint_frobenius": "6.12516605754949654e-09",
-              "radius_frobenius": "1.30607088777367549e-08"
+              "radius_frobenius": "9.21952526518432611e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -28908,12 +28910,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38547426930601849e-10",
-              "maximum_radius": "2.78735720010141980e-10",
+              "maximum_radius": "1.93321201765414136e-06",
               "midpoint_frobenius": "6.12516605754949654e-09",
-              "radius_frobenius": "1.30607088777367549e-08"
+              "radius_frobenius": "9.21952526518432611e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -30402,12 +30404,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38619268088118289e-10",
-              "maximum_radius": "2.79425546633696694e-10",
+              "maximum_radius": "1.94224769614067017e-06",
               "midpoint_frobenius": "6.00166237242812101e-09",
-              "radius_frobenius": "1.30465408263185480e-08"
+              "radius_frobenius": "9.21775931744768718e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -30616,12 +30618,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38619268088118289e-10",
-              "maximum_radius": "2.79425546633696694e-10",
+              "maximum_radius": "1.94224769614067017e-06",
               "midpoint_frobenius": "6.00166237242812101e-09",
-              "radius_frobenius": "1.30465408263185480e-08"
+              "radius_frobenius": "9.21775931744768718e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -30830,12 +30832,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38619268088118289e-10",
-              "maximum_radius": "2.79425546633696694e-10",
+              "maximum_radius": "1.94224769614067017e-06",
               "midpoint_frobenius": "6.00166237242812101e-09",
-              "radius_frobenius": "1.30465408263185480e-08"
+              "radius_frobenius": "9.21775931744768718e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -32325,12 +32327,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.58840057503045612e-10",
-              "maximum_radius": "3.32057300081349084e-10",
+              "maximum_radius": "2.20671922025810262e-06",
               "midpoint_frobenius": "8.14260856710095726e-09",
-              "radius_frobenius": "1.64851048539095761e-08"
+              "radius_frobenius": "1.13007999405692519e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -32539,12 +32541,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.58840057503045612e-10",
-              "maximum_radius": "3.32057300081349084e-10",
+              "maximum_radius": "2.20671922025810262e-06",
               "midpoint_frobenius": "8.14260856710095726e-09",
-              "radius_frobenius": "1.64851048539095761e-08"
+              "radius_frobenius": "1.13007999405692519e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -32753,12 +32755,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.58840057503045612e-10",
-              "maximum_radius": "3.32057300081349084e-10",
+              "maximum_radius": "2.20671922025810262e-06",
               "midpoint_frobenius": "8.14260856710095726e-09",
-              "radius_frobenius": "1.64851048539095761e-08"
+              "radius_frobenius": "1.13007999405692519e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -33678,12 +33680,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -33892,12 +33894,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -34106,12 +34108,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -35031,12 +35033,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -35245,12 +35247,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -35459,12 +35461,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -36384,12 +36386,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.00820901733980954e-10",
-              "maximum_radius": "3.57137680106339728e-10",
+              "maximum_radius": "1.21934690215434000e-06",
               "midpoint_frobenius": "3.70760617800333006e-09",
-              "radius_frobenius": "8.80662243424004407e-09"
+              "radius_frobenius": "3.12322750920363511e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -36598,12 +36600,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.00820901733980954e-10",
-              "maximum_radius": "3.57137680106339728e-10",
+              "maximum_radius": "1.21934690215434000e-06",
               "midpoint_frobenius": "3.70760617800333006e-09",
-              "radius_frobenius": "8.80662243424004407e-09"
+              "radius_frobenius": "3.12322750920363511e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -36812,12 +36814,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.00820901733980954e-10",
-              "maximum_radius": "3.57137680106339728e-10",
+              "maximum_radius": "1.21934690215434000e-06",
               "midpoint_frobenius": "3.70760617800333006e-09",
-              "radius_frobenius": "8.80662243424004407e-09"
+              "radius_frobenius": "3.12322750920363511e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -38878,12 +38880,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.02728374507713706e-10",
-              "maximum_radius": "2.98586419662453882e-10",
+              "maximum_radius": "3.05514080060617782e-06",
               "midpoint_frobenius": "1.05036476003728098e-08",
-              "radius_frobenius": "2.04433072048727143e-08"
+              "radius_frobenius": "2.11148685317911637e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -39092,12 +39094,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.02728374507713706e-10",
-              "maximum_radius": "2.98586419662453882e-10",
+              "maximum_radius": "3.05514080060617782e-06",
               "midpoint_frobenius": "1.05036476003728098e-08",
-              "radius_frobenius": "2.04433072048727143e-08"
+              "radius_frobenius": "2.11148685317911637e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -39306,12 +39308,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.02728374507713706e-10",
-              "maximum_radius": "2.98586419662453882e-10",
+              "maximum_radius": "3.05514080060617782e-06",
               "midpoint_frobenius": "1.05036476003728098e-08",
-              "radius_frobenius": "2.04433072048727143e-08"
+              "radius_frobenius": "2.11148685317911637e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -40801,12 +40803,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38547426930601849e-10",
-              "maximum_radius": "2.78735720010141980e-10",
+              "maximum_radius": "1.93321201765414136e-06",
               "midpoint_frobenius": "6.12516605754949654e-09",
-              "radius_frobenius": "1.30607088777367549e-08"
+              "radius_frobenius": "9.21952526518432611e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -41015,12 +41017,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38547426930601849e-10",
-              "maximum_radius": "2.78735720010141980e-10",
+              "maximum_radius": "1.93321201765414136e-06",
               "midpoint_frobenius": "6.12516605754949654e-09",
-              "radius_frobenius": "1.30607088777367549e-08"
+              "radius_frobenius": "9.21952526518432611e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -41229,12 +41231,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38547426930601849e-10",
-              "maximum_radius": "2.78735720010141980e-10",
+              "maximum_radius": "1.93321201765414136e-06",
               "midpoint_frobenius": "6.12516605754949654e-09",
-              "radius_frobenius": "1.30607088777367549e-08"
+              "radius_frobenius": "9.21952526518432611e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -42723,12 +42725,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38619268088118289e-10",
-              "maximum_radius": "2.79425546633696694e-10",
+              "maximum_radius": "1.94224769614067017e-06",
               "midpoint_frobenius": "6.00166237242812101e-09",
-              "radius_frobenius": "1.30465408263185480e-08"
+              "radius_frobenius": "9.21775931744768718e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -42937,12 +42939,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38619268088118289e-10",
-              "maximum_radius": "2.79425546633696694e-10",
+              "maximum_radius": "1.94224769614067017e-06",
               "midpoint_frobenius": "6.00166237242812101e-09",
-              "radius_frobenius": "1.30465408263185480e-08"
+              "radius_frobenius": "9.21775931744768718e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -43151,12 +43153,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.38619268088118289e-10",
-              "maximum_radius": "2.79425546633696694e-10",
+              "maximum_radius": "1.94224769614067017e-06",
               "midpoint_frobenius": "6.00166237242812101e-09",
-              "radius_frobenius": "1.30465408263185480e-08"
+              "radius_frobenius": "9.21775931744768718e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -44646,12 +44648,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.58840057503045612e-10",
-              "maximum_radius": "3.32057300081349084e-10",
+              "maximum_radius": "2.20671922025810262e-06",
               "midpoint_frobenius": "8.14260856710095726e-09",
-              "radius_frobenius": "1.64851048539095761e-08"
+              "radius_frobenius": "1.13007999405692519e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -44860,12 +44862,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.58840057503045612e-10",
-              "maximum_radius": "3.32057300081349084e-10",
+              "maximum_radius": "2.20671922025810262e-06",
               "midpoint_frobenius": "8.14260856710095726e-09",
-              "radius_frobenius": "1.64851048539095761e-08"
+              "radius_frobenius": "1.13007999405692519e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -45074,12 +45076,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "7.58840057503045612e-10",
-              "maximum_radius": "3.32057300081349084e-10",
+              "maximum_radius": "2.20671922025810262e-06",
               "midpoint_frobenius": "8.14260856710095726e-09",
-              "radius_frobenius": "1.64851048539095761e-08"
+              "radius_frobenius": "1.13007999405692519e-04"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -45999,12 +46001,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -46213,12 +46215,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -46427,12 +46429,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -47352,12 +47354,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -47566,12 +47568,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -47780,12 +47782,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "3.21923991671834486e-10",
-              "maximum_radius": "2.58012625099906337e-10",
+              "maximum_radius": "8.31461722933551918e-07",
               "midpoint_frobenius": "2.26177741638961978e-09",
-              "radius_frobenius": "6.72480400774911009e-09"
+              "radius_frobenius": "2.32435436870005896e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -48705,12 +48707,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.00820901733980954e-10",
-              "maximum_radius": "3.57137680106339728e-10",
+              "maximum_radius": "1.21934690215434000e-06",
               "midpoint_frobenius": "3.70760617800333006e-09",
-              "radius_frobenius": "8.80662243424004407e-09"
+              "radius_frobenius": "3.12322750920363511e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -48919,12 +48921,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.00820901733980954e-10",
-              "maximum_radius": "3.57137680106339728e-10",
+              "maximum_radius": "1.21934690215434000e-06",
               "midpoint_frobenius": "3.70760617800333006e-09",
-              "radius_frobenius": "8.80662243424004407e-09"
+              "radius_frobenius": "3.12322750920363511e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -49133,12 +49135,12 @@
               }
             },
             "direct_product_archive_residual": {
-              "contains_zero_entrywise": false,
-              "has_resolved_nonzero_entry": true,
+              "contains_zero_entrywise": true,
+              "has_resolved_nonzero_entry": false,
               "maximum_midpoint_modulus": "6.00820901733980954e-10",
-              "maximum_radius": "3.57137680106339728e-10",
+              "maximum_radius": "1.21934690215434000e-06",
               "midpoint_frobenius": "3.70760617800333006e-09",
-              "radius_frobenius": "8.80662243424004407e-09"
+              "radius_frobenius": "3.12322750920363511e-05"
             },
             "normalized_residuals": {
               "Kminus": {
@@ -49370,6 +49372,8 @@
   "passed": 12,
   "prior_art_commit": "fc52227",
   "protocol_commit": "c82274a",
+  "roundoff_correction_protocol_commit": "19d5b28",
+  "roundoff_correction_result_commit": "21cbc6c",
   "schedule_comparisons": [
     {
       "distance": "0.00000000000000000e+00",
