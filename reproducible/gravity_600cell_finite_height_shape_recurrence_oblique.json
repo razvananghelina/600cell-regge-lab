@@ -1,0 +1,1646 @@
+{
+  "classification": {
+    "complete_current_Jacobi_recurrence": "NOT_REFUTED",
+    "effective_speed": "OPEN",
+    "external_novelty": "OPEN",
+    "physical_graviton": "OPEN",
+    "spatial_dispersion": "OPEN",
+    "universal_action_relative_shape_closure": "DERIVED_COMPUTATIONAL_BOUNDED_NO_GO"
+  },
+  "classification_counts": {
+    "INVARIANCE_OPEN": 20,
+    "INVARIANT_CONSISTENT": 4,
+    "MIXING_RESOLVED": 32
+  },
+  "controls": {
+    "all_projector_identities_zero_consistent": true,
+    "all_projectors_regular": true,
+    "companion_constructed": false,
+    "exact_two_dimensional": {
+      "bad_label": "MIXING_RESOLVED",
+      "good_label": "INVARIANT_CONSISTENT",
+      "passed": true
+    },
+    "null_basis_W_constructed": false
+  },
+  "hypotheses": {
+    "action": "zero-Lambda Lorentzian Regge action with boundary term",
+    "background": "first two accepted positive-height branch-B slabs at v=3/2",
+    "carrier": "fixed regular 600-cell, 720 edge coordinates",
+    "constraint_quotient": "none",
+    "matter": "conserved homogeneous total dust",
+    "refinement": "not used",
+    "shape": "kernel(U* H_M), tested without a W basis",
+    "spatial_operator": "not used"
+  },
+  "input_sha256": {
+    "commons_source": "840d921355e040bd4125dc8f8688b9702d63d9119e6f955f6e40b444c2d7d7a7",
+    "geometry_source": "ad93cdd08fabeeee56b009f23936696837c4362f88ae23f92a36d0395e61ffaf",
+    "jacobi_json": "3e77999dc310af798941c9afef4723c9f482758c558f05015d48d2b9f62d6036",
+    "jacobi_npz": "64274ee5b504dfb8aabf83e75b59d5bd8a9e4629179c99804f5bc3fc7c92c29a",
+    "primary_json": "4fe7467fef4674e7ce78e05fa2fc82287a1dcbbbcf89b1aaade821bd2f410ae5",
+    "primary_source": "b993895109eab3161dced9a76422c5cd944ebb1b2b520ce0d1d0b4751a80f396",
+    "sector_source": "c8662bb0835865aac6696fc3f474ed668fed3fe393b9c32a59e709a984c35571"
+  },
+  "outcome": "CURRENT_SHAPE_OBLIQUE_MIXING_REPRODUCED",
+  "passed": 8,
+  "primary_disclosure": {
+    "label_pair_counts": {
+      "INVARIANCE_OPEN|INVARIANCE_OPEN": 12,
+      "INVARIANCE_OPEN|MIXING_RESOLVED": 4,
+      "INVARIANT_CONSISTENT|INVARIANCE_OPEN": 4,
+      "MIXING_RESOLVED|MIXING_RESOLVED": 36
+    },
+    "outcome": "CURRENT_SHAPE_RECURRENCE_CONTROL_FAILED"
+  },
+  "primary_oblique_cross_tab": {
+    "INVARIANCE_OPEN|INVARIANCE_OPEN -> INVARIANCE_OPEN": 12,
+    "INVARIANCE_OPEN|MIXING_RESOLVED -> INVARIANCE_OPEN": 4,
+    "INVARIANT_CONSISTENT|INVARIANCE_OPEN -> INVARIANT_CONSISTENT": 4,
+    "MIXING_RESOLVED|MIXING_RESOLVED -> INVARIANCE_OPEN": 4,
+    "MIXING_RESOLVED|MIXING_RESOLVED -> MIXING_RESOLVED": 32
+  },
+  "protocol_commit": "efdd2b4",
+  "records": [
+    {
+      "classification": "INVARIANT_CONSISTENT",
+      "conformal_metric_error": "1.35643710089508758e-08",
+      "conformal_metric_minimum_singular": "7.52348770255509974e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "8.98204994113675426e+00",
+      "inverse_perturbation_denominator": "9.99998197063443839e-01",
+      "irrep_dimension": 3,
+      "oblique_error": "7.27201474432154714e-04",
+      "oblique_residual": "6.53175996061789582e-03",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "primary_labels": {
+        "kernel": "INVARIANT_CONSISTENT",
+        "projector": "INVARIANCE_OPEN"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "7.91169697986699783e-05",
+        "idempotence_residual": "2.68089702565760153e-15",
+        "kernel_error": "1.14079357817968210e-06",
+        "kernel_residual": "4.55344755706767936e-17",
+        "range_error": "1.90936640428473731e-05",
+        "range_residual": "2.14883799012790314e-15"
+      },
+      "sector_index": 0
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "1.35643710089508758e-08",
+      "conformal_metric_minimum_singular": "7.52348770255509974e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "8.87444932730231528e+01",
+      "inverse_perturbation_denominator": "9.99998197063443839e-01",
+      "irrep_dimension": 3,
+      "oblique_error": "1.07798678036442712e-03",
+      "oblique_residual": "9.56653905784587838e-02",
+      "operator": "Omega",
+      "pair": "even_even",
+      "primary_labels": {
+        "kernel": "INVARIANCE_OPEN",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "7.91169697986699783e-05",
+        "idempotence_residual": "2.68089702565760153e-15",
+        "kernel_error": "1.14079357817968210e-06",
+        "kernel_residual": "4.55344755706767936e-17",
+        "range_error": "1.90936640428473731e-05",
+        "range_residual": "2.14883799012790314e-15"
+      },
+      "sector_index": 0
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "4.63984919857250176e-09",
+      "conformal_metric_minimum_singular": "7.46151804911104367e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "6.83488225784630004e+01",
+      "inverse_perturbation_denominator": "9.99999378162839236e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.35784868778582020e-04",
+      "oblique_residual": "9.28073590498718244e-03",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "primary_labels": {
+        "kernel": "INVARIANCE_OPEN",
+        "projector": "INVARIANCE_OPEN"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "2.78620444896994224e-05",
+        "idempotence_residual": "1.43721835013144968e-15",
+        "kernel_error": "2.79073757061108868e-07",
+        "kernel_residual": "2.56072202140915278e-17",
+        "range_error": "6.60868194588234657e-06",
+        "range_residual": "1.02395510199719867e-15"
+      },
+      "sector_index": 1
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "4.63984919857250176e-09",
+      "conformal_metric_minimum_singular": "7.46151804911104367e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "6.98530872132113473e+02",
+      "inverse_perturbation_denominator": "9.99999378162839236e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.96489265589420758e-04",
+      "oblique_residual": "1.37253818056776555e-01",
+      "operator": "Omega",
+      "pair": "even_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "2.78620444896994224e-05",
+        "idempotence_residual": "1.43721835013144968e-15",
+        "kernel_error": "2.79073757061108868e-07",
+        "kernel_residual": "2.56072202140915278e-17",
+        "range_error": "6.60868194588234657e-06",
+        "range_residual": "1.02395510199719867e-15"
+      },
+      "sector_index": 1
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "4.51480038079012768e-09",
+      "conformal_metric_minimum_singular": "7.54841978681178912e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "5.66475137332029277e+01",
+      "inverse_perturbation_denominator": "9.99999401888009953e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.26094125172316484e-04",
+      "oblique_residual": "7.14291868737500744e-03",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "primary_labels": {
+        "kernel": "INVARIANCE_OPEN",
+        "projector": "INVARIANCE_OPEN"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "2.60417016829569135e-05",
+        "idempotence_residual": "2.03011661618674909e-15",
+        "kernel_error": "3.19241648269643345e-07",
+        "kernel_residual": "3.59592713473693156e-17",
+        "range_error": "6.29019656708726586e-06",
+        "range_residual": "1.59597777639346062e-15"
+      },
+      "sector_index": 2
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "4.51480038079012768e-09",
+      "conformal_metric_minimum_singular": "7.54841978681178912e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "6.18016805444100669e+02",
+      "inverse_perturbation_denominator": "9.99999401888009953e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.82289022538886314e-04",
+      "oblique_residual": "1.12657679377010184e-01",
+      "operator": "Omega",
+      "pair": "even_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "2.60417016829569135e-05",
+        "idempotence_residual": "2.03011661618674909e-15",
+        "kernel_error": "3.19241648269643345e-07",
+        "kernel_residual": "3.59592713473693156e-17",
+        "range_error": "6.29019656708726586e-06",
+        "range_residual": "1.59597777639346062e-15"
+      },
+      "sector_index": 2
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "5.54056602449066437e-09",
+      "conformal_metric_minimum_singular": "7.34572794001352777e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "4.49150131286745733e+01",
+      "inverse_perturbation_denominator": "9.99999245743094511e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.70442968871761363e-04",
+      "oblique_residual": "7.65544818456543284e-03",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "primary_labels": {
+        "kernel": "INVARIANCE_OPEN",
+        "projector": "INVARIANCE_OPEN"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "3.39974620798353663e-05",
+        "idempotence_residual": "1.73676145094417852e-15",
+        "kernel_error": "4.30920521609207676e-07",
+        "kernel_residual": "3.27883489037078282e-17",
+        "range_error": "8.13075404340423926e-06",
+        "range_residual": "1.44757911242580774e-15"
+      },
+      "sector_index": 3
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "5.54056602449066437e-09",
+      "conformal_metric_minimum_singular": "7.34572794001352777e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "4.44571346500142397e+02",
+      "inverse_perturbation_denominator": "9.99999245743094511e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "2.43951755867304710e-04",
+      "oblique_residual": "1.08453960587001672e-01",
+      "operator": "Omega",
+      "pair": "even_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "3.39974620798353663e-05",
+        "idempotence_residual": "1.73676145094417852e-15",
+        "kernel_error": "4.30920521609207676e-07",
+        "kernel_residual": "3.27883489037078282e-17",
+        "range_error": "8.13075404340423926e-06",
+        "range_residual": "1.44757911242580774e-15"
+      },
+      "sector_index": 3
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "1.00040182671610379e-09",
+      "conformal_metric_minimum_singular": "7.68205716680037034e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "5.55619910804020492e+02",
+      "inverse_perturbation_denominator": "9.99999869774227834e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "4.09253046484199200e-06",
+      "oblique_residual": "2.27389141183824417e-03",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "4.07262848823823372e-06",
+        "idempotence_residual": "1.02682339835489327e-15",
+        "kernel_error": "1.15077812026470352e-08",
+        "kernel_residual": "1.08406618471730737e-17",
+        "range_error": "1.34278178929613605e-06",
+        "range_residual": "8.68383181645955164e-16"
+      },
+      "sector_index": 4
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "1.00040182671610379e-09",
+      "conformal_metric_minimum_singular": "7.68205716680037034e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "1.14032756627299023e+02",
+      "inverse_perturbation_denominator": "9.99999869774227834e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "5.89839219922484353e-06",
+      "oblique_residual": "6.72609922146565607e-04",
+      "operator": "Omega",
+      "pair": "even_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "4.07262848823823372e-06",
+        "idempotence_residual": "1.02682339835489327e-15",
+        "kernel_error": "1.15077812026470352e-08",
+        "kernel_residual": "1.08406618471730737e-17",
+        "range_error": "1.34278178929613605e-06",
+        "range_residual": "8.68383181645955164e-16"
+      },
+      "sector_index": 4
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "1.00040182672317308e-09",
+      "conformal_metric_minimum_singular": "7.68205716680037034e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "5.55619910803856897e+02",
+      "inverse_perturbation_denominator": "9.99999869774227834e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "4.09253046484319733e-06",
+      "oblique_residual": "2.27389141183824417e-03",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "4.07262848826702691e-06",
+        "idempotence_residual": "1.02682339835489327e-15",
+        "kernel_error": "1.15077812027283536e-08",
+        "kernel_residual": "1.08406618471730737e-17",
+        "range_error": "1.34278178930562896e-06",
+        "range_residual": "8.68383181645955164e-16"
+      },
+      "sector_index": 5
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "1.00040182672317308e-09",
+      "conformal_metric_minimum_singular": "7.68205716680037034e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "1.14032756627246670e+02",
+      "inverse_perturbation_denominator": "9.99999869774227834e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "5.89839219922755149e-06",
+      "oblique_residual": "6.72609922146565607e-04",
+      "operator": "Omega",
+      "pair": "even_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "4.07262848826702691e-06",
+        "idempotence_residual": "1.02682339835489327e-15",
+        "kernel_error": "1.15077812027283536e-08",
+        "kernel_residual": "1.08406618471730737e-17",
+        "range_error": "1.34278178930562896e-06",
+        "range_residual": "8.68383181645955164e-16"
+      },
+      "sector_index": 5
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "6.00126136744541513e-10",
+      "conformal_metric_minimum_singular": "4.12294069533359047e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "3.99124262559927104e+02",
+      "inverse_perturbation_denominator": "9.99999854442209846e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "2.22483528685312328e-06",
+      "oblique_residual": "8.87985743182556717e-04",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "8.03379480042459797e-06",
+        "idempotence_residual": "9.29307109674313486e-16",
+        "kernel_error": "2.74577990638668919e-08",
+        "kernel_residual": "1.06002731989009695e-17",
+        "range_error": "2.67095254328106399e-06",
+        "range_residual": "9.39182884737660048e-16"
+      },
+      "sector_index": 6
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "6.00126136744541513e-10",
+      "conformal_metric_minimum_singular": "4.12294069533359047e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "8.12474239757931116e+01",
+      "inverse_perturbation_denominator": "9.99999854442209846e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "3.16674851008207548e-06",
+      "oblique_residual": "2.57290158823349517e-04",
+      "operator": "Omega",
+      "pair": "even_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "8.03379480042459797e-06",
+        "idempotence_residual": "9.29307109674313486e-16",
+        "kernel_error": "2.74577990638668919e-08",
+        "kernel_residual": "1.06002731989009695e-17",
+        "range_error": "2.67095254328106399e-06",
+        "range_residual": "9.39182884737660048e-16"
+      },
+      "sector_index": 6
+    },
+    {
+      "classification": "INVARIANT_CONSISTENT",
+      "conformal_metric_error": "1.35643710090158310e-08",
+      "conformal_metric_minimum_singular": "7.52348770255509974e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "8.98204994113888766e+00",
+      "inverse_perturbation_denominator": "9.99998197063443839e-01",
+      "irrep_dimension": 3,
+      "oblique_error": "7.27201474431982001e-04",
+      "oblique_residual": "6.53175996061789582e-03",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "primary_labels": {
+        "kernel": "INVARIANT_CONSISTENT",
+        "projector": "INVARIANCE_OPEN"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "7.91169697990488934e-05",
+        "idempotence_residual": "2.68089702565760153e-15",
+        "kernel_error": "1.14079357818514546e-06",
+        "kernel_residual": "4.55344755706767936e-17",
+        "range_error": "1.90936640429388154e-05",
+        "range_residual": "2.14883799012790314e-15"
+      },
+      "sector_index": 0
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "1.35643710090158310e-08",
+      "conformal_metric_minimum_singular": "7.52348770255509974e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "8.87444932724939690e+01",
+      "inverse_perturbation_denominator": "9.99998197063443839e-01",
+      "irrep_dimension": 3,
+      "oblique_error": "1.07798678037085514e-03",
+      "oblique_residual": "9.56653905784587838e-02",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "primary_labels": {
+        "kernel": "INVARIANCE_OPEN",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "7.91169697990488934e-05",
+        "idempotence_residual": "2.68089702565760153e-15",
+        "kernel_error": "1.14079357818514546e-06",
+        "kernel_residual": "4.55344755706767936e-17",
+        "range_error": "1.90936640429388154e-05",
+        "range_residual": "2.14883799012790314e-15"
+      },
+      "sector_index": 0
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "4.63984919858143448e-09",
+      "conformal_metric_minimum_singular": "7.46151804911104367e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "6.83488225784290080e+01",
+      "inverse_perturbation_denominator": "9.99999378162839236e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.35784868778649539e-04",
+      "oblique_residual": "9.28073590498718244e-03",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "primary_labels": {
+        "kernel": "INVARIANCE_OPEN",
+        "projector": "INVARIANCE_OPEN"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "2.78620444897530734e-05",
+        "idempotence_residual": "1.43721835013144968e-15",
+        "kernel_error": "2.79073757061646310e-07",
+        "kernel_residual": "2.56072202140915278e-17",
+        "range_error": "6.60868194589507240e-06",
+        "range_residual": "1.02395510199719867e-15"
+      },
+      "sector_index": 1
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "4.63984919858143448e-09",
+      "conformal_metric_minimum_singular": "7.46151804911104367e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "6.98530872138323957e+02",
+      "inverse_perturbation_denominator": "9.99999378162839236e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.96489265587673810e-04",
+      "oblique_residual": "1.37253818056776555e-01",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "2.78620444897530734e-05",
+        "idempotence_residual": "1.43721835013144968e-15",
+        "kernel_error": "2.79073757061646310e-07",
+        "kernel_residual": "2.56072202140915278e-17",
+        "range_error": "6.60868194589507240e-06",
+        "range_residual": "1.02395510199719867e-15"
+      },
+      "sector_index": 1
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "4.51480038069091232e-09",
+      "conformal_metric_minimum_singular": "7.54841978681178912e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "5.66475137333762291e+01",
+      "inverse_perturbation_denominator": "9.99999401888009953e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.26094125171930725e-04",
+      "oblique_residual": "7.14291868737500744e-03",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "primary_labels": {
+        "kernel": "INVARIANCE_OPEN",
+        "projector": "INVARIANCE_OPEN"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "2.60417016823845055e-05",
+        "idempotence_residual": "2.03011661618674909e-15",
+        "kernel_error": "3.19241648262626577e-07",
+        "kernel_residual": "3.59592713473693156e-17",
+        "range_error": "6.29019656694900891e-06",
+        "range_residual": "1.59597777639346062e-15"
+      },
+      "sector_index": 2
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "4.51480038069091232e-09",
+      "conformal_metric_minimum_singular": "7.54841978681178912e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "6.18016805444034730e+02",
+      "inverse_perturbation_denominator": "9.99999401888009953e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.82289022538905749e-04",
+      "oblique_residual": "1.12657679377010184e-01",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "2.60417016823845055e-05",
+        "idempotence_residual": "2.03011661618674909e-15",
+        "kernel_error": "3.19241648262626577e-07",
+        "kernel_residual": "3.59592713473693156e-17",
+        "range_error": "6.29019656694900891e-06",
+        "range_residual": "1.59597777639346062e-15"
+      },
+      "sector_index": 2
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "5.54056602460511059e-09",
+      "conformal_metric_minimum_singular": "7.34572794001352777e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "4.49150131287459615e+01",
+      "inverse_perturbation_denominator": "9.99999245743094511e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.70442968871490448e-04",
+      "oblique_residual": "7.65544818456543284e-03",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "primary_labels": {
+        "kernel": "INVARIANCE_OPEN",
+        "projector": "INVARIANCE_OPEN"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "3.39974620805377396e-05",
+        "idempotence_residual": "1.73676145094417852e-15",
+        "kernel_error": "4.30920521618110204e-07",
+        "kernel_residual": "3.27883489037078282e-17",
+        "range_error": "8.13075404357221436e-06",
+        "range_residual": "1.44757911242580774e-15"
+      },
+      "sector_index": 3
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "5.54056602460511059e-09",
+      "conformal_metric_minimum_singular": "7.34572794001352777e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "4.44571346497540674e+02",
+      "inverse_perturbation_denominator": "9.99999245743094511e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "2.43951755868732388e-04",
+      "oblique_residual": "1.08453960587001672e-01",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "3.39974620805377396e-05",
+        "idempotence_residual": "1.73676145094417852e-15",
+        "kernel_error": "4.30920521618110204e-07",
+        "kernel_residual": "3.27883489037078282e-17",
+        "range_error": "8.13075404357221436e-06",
+        "range_residual": "1.44757911242580774e-15"
+      },
+      "sector_index": 3
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "1.00040182673251174e-09",
+      "conformal_metric_minimum_singular": "7.68205716680037034e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "5.55619910803640892e+02",
+      "inverse_perturbation_denominator": "9.99999869774227834e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "4.09253046484478806e-06",
+      "oblique_residual": "2.27389141183824417e-03",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "4.07262848830506377e-06",
+        "idempotence_residual": "1.02682339835489327e-15",
+        "kernel_error": "1.15077812028357796e-08",
+        "kernel_residual": "1.08406618471730737e-17",
+        "range_error": "1.34278178931816970e-06",
+        "range_residual": "8.68383181645955164e-16"
+      },
+      "sector_index": 4
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "1.00040182673251174e-09",
+      "conformal_metric_minimum_singular": "7.68205716680037034e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "1.14032756627177562e+02",
+      "inverse_perturbation_denominator": "9.99999869774227834e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "5.89839219923112597e-06",
+      "oblique_residual": "6.72609922146565607e-04",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "4.07262848830506377e-06",
+        "idempotence_residual": "1.02682339835489327e-15",
+        "kernel_error": "1.15077812028357796e-08",
+        "kernel_residual": "1.08406618471730737e-17",
+        "range_error": "1.34278178931816970e-06",
+        "range_residual": "8.68383181645955164e-16"
+      },
+      "sector_index": 4
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "1.00040182673831689e-09",
+      "conformal_metric_minimum_singular": "7.68205716680037034e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "5.55619910803506741e+02",
+      "inverse_perturbation_denominator": "9.99999869774227834e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "4.09253046484577655e-06",
+      "oblique_residual": "2.27389141183824417e-03",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "4.07262848832870869e-06",
+        "idempotence_residual": "1.02682339835489327e-15",
+        "kernel_error": "1.15077812029025579e-08",
+        "kernel_residual": "1.08406618471730737e-17",
+        "range_error": "1.34278178932596516e-06",
+        "range_residual": "8.68383181645955164e-16"
+      },
+      "sector_index": 5
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "1.00040182673831689e-09",
+      "conformal_metric_minimum_singular": "7.68205716680037034e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "1.14032756627134575e+02",
+      "inverse_perturbation_denominator": "9.99999869774227834e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "5.89839219923334943e-06",
+      "oblique_residual": "6.72609922146565607e-04",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "4.07262848832870869e-06",
+        "idempotence_residual": "1.02682339835489327e-15",
+        "kernel_error": "1.15077812029025579e-08",
+        "kernel_residual": "1.08406618471730737e-17",
+        "range_error": "1.34278178932596516e-06",
+        "range_residual": "8.68383181645955164e-16"
+      },
+      "sector_index": 5
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "6.00126136745817646e-10",
+      "conformal_metric_minimum_singular": "4.12294069533359047e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "3.99124262559799035e+02",
+      "inverse_perturbation_denominator": "9.99999854442209846e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "2.22483528685383733e-06",
+      "oblique_residual": "8.87985743182556717e-04",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "8.03379480044168940e-06",
+        "idempotence_residual": "9.29307109674313486e-16",
+        "kernel_error": "2.74577990639252942e-08",
+        "kernel_residual": "1.06002731989009695e-17",
+        "range_error": "2.67095254328674589e-06",
+        "range_residual": "9.39182884737660048e-16"
+      },
+      "sector_index": 6
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "6.00126136745817646e-10",
+      "conformal_metric_minimum_singular": "4.12294069533359047e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "8.12474239757521985e+01",
+      "inverse_perturbation_denominator": "9.99999854442209846e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "3.16674851008367002e-06",
+      "oblique_residual": "2.57290158823349517e-04",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "8.03379480044168940e-06",
+        "idempotence_residual": "9.29307109674313486e-16",
+        "kernel_error": "2.74577990639252942e-08",
+        "kernel_residual": "1.06002731989009695e-17",
+        "range_error": "2.67095254328674589e-06",
+        "range_residual": "9.39182884737660048e-16"
+      },
+      "sector_index": 6
+    },
+    {
+      "classification": "INVARIANT_CONSISTENT",
+      "conformal_metric_error": "1.35643710089294419e-08",
+      "conformal_metric_minimum_singular": "7.52348770255509974e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "8.98204994113247857e+00",
+      "inverse_perturbation_denominator": "9.99998197063443839e-01",
+      "irrep_dimension": 3,
+      "oblique_error": "7.27201474432500792e-04",
+      "oblique_residual": "6.53175996061789582e-03",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "primary_labels": {
+        "kernel": "INVARIANT_CONSISTENT",
+        "projector": "INVARIANCE_OPEN"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "7.91169697985449427e-05",
+        "idempotence_residual": "2.68089702565760153e-15",
+        "kernel_error": "1.14079357817787919e-06",
+        "kernel_residual": "4.55344755706767936e-17",
+        "range_error": "1.90936640428171984e-05",
+        "range_residual": "2.14883799012790314e-15"
+      },
+      "sector_index": 0
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "1.35643710089294419e-08",
+      "conformal_metric_minimum_singular": "7.52348770255509974e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "8.87444932728770226e+01",
+      "inverse_perturbation_denominator": "9.99998197063443839e-01",
+      "irrep_dimension": 3,
+      "oblique_error": "1.07798678036620217e-03",
+      "oblique_residual": "9.56653905784587838e-02",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "primary_labels": {
+        "kernel": "INVARIANCE_OPEN",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "7.91169697985449427e-05",
+        "idempotence_residual": "2.68089702565760153e-15",
+        "kernel_error": "1.14079357817787919e-06",
+        "kernel_residual": "4.55344755706767936e-17",
+        "range_error": "1.90936640428171984e-05",
+        "range_residual": "2.14883799012790314e-15"
+      },
+      "sector_index": 0
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "4.63984919859490760e-09",
+      "conformal_metric_minimum_singular": "7.46151804911104367e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "6.83488225785205827e+01",
+      "inverse_perturbation_denominator": "9.99999378162839236e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.35784868778467637e-04",
+      "oblique_residual": "9.28073590498718244e-03",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "primary_labels": {
+        "kernel": "INVARIANCE_OPEN",
+        "projector": "INVARIANCE_OPEN"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "2.78620444898339956e-05",
+        "idempotence_residual": "1.43721835013144968e-15",
+        "kernel_error": "2.79073757062456762e-07",
+        "kernel_residual": "2.56072202140915278e-17",
+        "range_error": "6.60868194591426532e-06",
+        "range_residual": "1.02395510199719867e-15"
+      },
+      "sector_index": 1
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "4.63984919859490760e-09",
+      "conformal_metric_minimum_singular": "7.46151804911104367e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "6.98530872132087666e+02",
+      "inverse_perturbation_denominator": "9.99999378162839236e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.96489265589428022e-04",
+      "oblique_residual": "1.37253818056776555e-01",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "2.78620444898339956e-05",
+        "idempotence_residual": "1.43721835013144968e-15",
+        "kernel_error": "2.79073757062456762e-07",
+        "kernel_residual": "2.56072202140915278e-17",
+        "range_error": "6.60868194591426532e-06",
+        "range_residual": "1.02395510199719867e-15"
+      },
+      "sector_index": 1
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "4.51480038078987290e-09",
+      "conformal_metric_minimum_singular": "7.54841978681178912e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "5.66475137331722465e+01",
+      "inverse_perturbation_denominator": "9.99999401888009953e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.26094125172384789e-04",
+      "oblique_residual": "7.14291868737500744e-03",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "primary_labels": {
+        "kernel": "INVARIANCE_OPEN",
+        "projector": "INVARIANCE_OPEN"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "2.60417016829554396e-05",
+        "idempotence_residual": "2.03011661618674909e-15",
+        "kernel_error": "3.19241648269625398e-07",
+        "kernel_residual": "3.59592713473693156e-17",
+        "range_error": "6.29019656708691095e-06",
+        "range_residual": "1.59597777639346062e-15"
+      },
+      "sector_index": 2
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "4.51480038078987290e-09",
+      "conformal_metric_minimum_singular": "7.54841978681178912e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "6.18016805445483101e+02",
+      "inverse_perturbation_denominator": "9.99999401888009953e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.82289022538478546e-04",
+      "oblique_residual": "1.12657679377010184e-01",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "2.60417016829554396e-05",
+        "idempotence_residual": "2.03011661618674909e-15",
+        "kernel_error": "3.19241648269625398e-07",
+        "kernel_residual": "3.59592713473693156e-17",
+        "range_error": "6.29019656708691095e-06",
+        "range_residual": "1.59597777639346062e-15"
+      },
+      "sector_index": 2
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "5.54056602449145184e-09",
+      "conformal_metric_minimum_singular": "7.34572794001352777e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "4.49150131287001031e+01",
+      "inverse_perturbation_denominator": "9.99999245743094511e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.70442968871664462e-04",
+      "oblique_residual": "7.65544818456543284e-03",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "primary_labels": {
+        "kernel": "INVARIANCE_OPEN",
+        "projector": "INVARIANCE_OPEN"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "3.39974620798401978e-05",
+        "idempotence_residual": "1.73676145094417852e-15",
+        "kernel_error": "4.30920521609268927e-07",
+        "kernel_residual": "3.27883489037078282e-17",
+        "range_error": "8.13075404340539461e-06",
+        "range_residual": "1.44757911242580774e-15"
+      },
+      "sector_index": 3
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "5.54056602449145184e-09",
+      "conformal_metric_minimum_singular": "7.34572794001352777e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "4.44571346497730019e+02",
+      "inverse_perturbation_denominator": "9.99999245743094511e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "2.43951755868628467e-04",
+      "oblique_residual": "1.08453960587001672e-01",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "3.39974620798401978e-05",
+        "idempotence_residual": "1.73676145094417852e-15",
+        "kernel_error": "4.30920521609268927e-07",
+        "kernel_residual": "3.27883489037078282e-17",
+        "range_error": "8.13075404340539461e-06",
+        "range_residual": "1.44757911242580774e-15"
+      },
+      "sector_index": 3
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "1.00040182671997541e-09",
+      "conformal_metric_minimum_singular": "7.68205716680037034e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "5.55619910803930907e+02",
+      "inverse_perturbation_denominator": "9.99999869774227834e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "4.09253046484265184e-06",
+      "oblique_residual": "2.27389141183824417e-03",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "4.07262848825400293e-06",
+        "idempotence_residual": "1.02682339835489327e-15",
+        "kernel_error": "1.15077812026915706e-08",
+        "kernel_residual": "1.08406618471730737e-17",
+        "range_error": "1.34278178930133492e-06",
+        "range_residual": "8.68383181645955164e-16"
+      },
+      "sector_index": 4
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "1.00040182671997541e-09",
+      "conformal_metric_minimum_singular": "7.68205716680037034e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "1.14032756627270345e+02",
+      "inverse_perturbation_denominator": "9.99999869774227834e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "5.89839219922632668e-06",
+      "oblique_residual": "6.72609922146565607e-04",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "4.07262848825400293e-06",
+        "idempotence_residual": "1.02682339835489327e-15",
+        "kernel_error": "1.15077812026915706e-08",
+        "kernel_residual": "1.08406618471730737e-17",
+        "range_error": "1.34278178930133492e-06",
+        "range_residual": "8.68383181645955164e-16"
+      },
+      "sector_index": 4
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "1.00040182672317308e-09",
+      "conformal_metric_minimum_singular": "7.68205716680037034e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "5.55619910803856897e+02",
+      "inverse_perturbation_denominator": "9.99999869774227834e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "4.09253046484319733e-06",
+      "oblique_residual": "2.27389141183824417e-03",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "4.07262848826702691e-06",
+        "idempotence_residual": "1.02682339835489327e-15",
+        "kernel_error": "1.15077812027283536e-08",
+        "kernel_residual": "1.08406618471730737e-17",
+        "range_error": "1.34278178930562896e-06",
+        "range_residual": "8.68383181645955164e-16"
+      },
+      "sector_index": 5
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "1.00040182672317308e-09",
+      "conformal_metric_minimum_singular": "7.68205716680037034e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "1.14032756627246670e+02",
+      "inverse_perturbation_denominator": "9.99999869774227834e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "5.89839219922755149e-06",
+      "oblique_residual": "6.72609922146565607e-04",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "4.07262848826702691e-06",
+        "idempotence_residual": "1.02682339835489327e-15",
+        "kernel_error": "1.15077812027283536e-08",
+        "kernel_residual": "1.08406618471730737e-17",
+        "range_error": "1.34278178930562896e-06",
+        "range_residual": "8.68383181645955164e-16"
+      },
+      "sector_index": 5
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "6.00126136705938959e-10",
+      "conformal_metric_minimum_singular": "4.12294069533359047e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "3.99124262563802404e+02",
+      "inverse_perturbation_denominator": "9.99999854442209846e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "2.22483528683152140e-06",
+      "oblique_residual": "8.87985743182556717e-04",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "8.03379479990758769e-06",
+        "idempotence_residual": "9.29307109674313486e-16",
+        "kernel_error": "2.74577990621001797e-08",
+        "kernel_residual": "1.06002731989009695e-17",
+        "range_error": "2.67095254310918068e-06",
+        "range_residual": "9.39182884737660048e-16"
+      },
+      "sector_index": 6
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "6.00126136705938959e-10",
+      "conformal_metric_minimum_singular": "4.12294069533359047e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "8.12474239770305218e+01",
+      "inverse_perturbation_denominator": "9.99999854442209846e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "3.16674851003384500e-06",
+      "oblique_residual": "2.57290158823349517e-04",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "8.03379479990758769e-06",
+        "idempotence_residual": "9.29307109674313486e-16",
+        "kernel_error": "2.74577990621001797e-08",
+        "kernel_residual": "1.06002731989009695e-17",
+        "range_error": "2.67095254310918068e-06",
+        "range_residual": "9.39182884737660048e-16"
+      },
+      "sector_index": 6
+    },
+    {
+      "classification": "INVARIANT_CONSISTENT",
+      "conformal_metric_error": "1.35643710089943987e-08",
+      "conformal_metric_minimum_singular": "7.52348770255509974e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "8.98204994113688038e+00",
+      "inverse_perturbation_denominator": "9.99998197063443839e-01",
+      "irrep_dimension": 3,
+      "oblique_error": "7.27201474432144414e-04",
+      "oblique_residual": "6.53175996061789582e-03",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "primary_labels": {
+        "kernel": "INVARIANT_CONSISTENT",
+        "projector": "INVARIANCE_OPEN"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "7.91169697989238578e-05",
+        "idempotence_residual": "2.68089702565760153e-15",
+        "kernel_error": "1.14079357818334255e-06",
+        "kernel_residual": "4.55344755706767936e-17",
+        "range_error": "1.90936640429086407e-05",
+        "range_residual": "2.14883799012790314e-15"
+      },
+      "sector_index": 0
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "1.35643710089943987e-08",
+      "conformal_metric_minimum_singular": "7.52348770255509974e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "8.87444932732074960e+01",
+      "inverse_perturbation_denominator": "9.99998197063443839e-01",
+      "irrep_dimension": 3,
+      "oblique_error": "1.07798678036218781e-03",
+      "oblique_residual": "9.56653905784587838e-02",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "primary_labels": {
+        "kernel": "INVARIANCE_OPEN",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "7.91169697989238578e-05",
+        "idempotence_residual": "2.68089702565760153e-15",
+        "kernel_error": "1.14079357818334255e-06",
+        "kernel_residual": "4.55344755706767936e-17",
+        "range_error": "1.90936640429086407e-05",
+        "range_residual": "2.14883799012790314e-15"
+      },
+      "sector_index": 0
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "4.63984919859647097e-09",
+      "conformal_metric_minimum_singular": "7.46151804911104367e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "6.83488225784977175e+01",
+      "inverse_perturbation_denominator": "9.99999378162839236e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.35784868778513038e-04",
+      "oblique_residual": "9.28073590498718244e-03",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "primary_labels": {
+        "kernel": "INVARIANCE_OPEN",
+        "projector": "INVARIANCE_OPEN"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "2.78620444898433807e-05",
+        "idempotence_residual": "1.43721835013144968e-15",
+        "kernel_error": "2.79073757062550783e-07",
+        "kernel_residual": "2.56072202140915278e-17",
+        "range_error": "6.60868194591649217e-06",
+        "range_residual": "1.02395510199719867e-15"
+      },
+      "sector_index": 1
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "4.63984919859647097e-09",
+      "conformal_metric_minimum_singular": "7.46151804911104367e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "6.98530872133357320e+02",
+      "inverse_perturbation_denominator": "9.99999378162839236e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.96489265589070886e-04",
+      "oblique_residual": "1.37253818056776555e-01",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "2.78620444898433807e-05",
+        "idempotence_residual": "1.43721835013144968e-15",
+        "kernel_error": "2.79073757062550783e-07",
+        "kernel_residual": "2.56072202140915278e-17",
+        "range_error": "6.60868194591649217e-06",
+        "range_residual": "1.02395510199719867e-15"
+      },
+      "sector_index": 1
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "4.51480038074146960e-09",
+      "conformal_metric_minimum_singular": "7.54841978681178912e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "5.66475137331061944e+01",
+      "inverse_perturbation_denominator": "9.99999401888009953e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.26094125172531807e-04",
+      "oblique_residual": "7.14291868737500744e-03",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "primary_labels": {
+        "kernel": "INVARIANCE_OPEN",
+        "projector": "INVARIANCE_OPEN"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "2.60417016826761898e-05",
+        "idempotence_residual": "2.03011661618674909e-15",
+        "kernel_error": "3.19241648266202167e-07",
+        "kernel_residual": "3.59592713473693156e-17",
+        "range_error": "6.29019656701946087e-06",
+        "range_residual": "1.59597777639346062e-15"
+      },
+      "sector_index": 2
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "4.51480038074146960e-09",
+      "conformal_metric_minimum_singular": "7.54841978681178912e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "6.18016805445521300e+02",
+      "inverse_perturbation_denominator": "9.99999401888009953e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.82289022538467297e-04",
+      "oblique_residual": "1.12657679377010184e-01",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "2.60417016826761898e-05",
+        "idempotence_residual": "2.03011661618674909e-15",
+        "kernel_error": "3.19241648266202167e-07",
+        "kernel_residual": "3.59592713473693156e-17",
+        "range_error": "6.29019656701946087e-06",
+        "range_residual": "1.59597777639346062e-15"
+      },
+      "sector_index": 2
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "5.54056602460589724e-09",
+      "conformal_metric_minimum_singular": "7.34572794001352777e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "4.49150131287299175e+01",
+      "inverse_perturbation_denominator": "9.99999245743094511e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "1.70442968871551326e-04",
+      "oblique_residual": "7.65544818456543284e-03",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "primary_labels": {
+        "kernel": "INVARIANCE_OPEN",
+        "projector": "INVARIANCE_OPEN"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "3.39974620805425643e-05",
+        "idempotence_residual": "1.73676145094417852e-15",
+        "kernel_error": "4.30920521618171349e-07",
+        "kernel_residual": "3.27883489037078282e-17",
+        "range_error": "8.13075404357336802e-06",
+        "range_residual": "1.44757911242580774e-15"
+      },
+      "sector_index": 3
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "5.54056602460589724e-09",
+      "conformal_metric_minimum_singular": "7.34572794001352777e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "4.44571346498668163e+02",
+      "inverse_perturbation_denominator": "9.99999245743094511e-01",
+      "irrep_dimension": 2,
+      "oblique_error": "2.43951755868113688e-04",
+      "oblique_residual": "1.08453960587001672e-01",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "3.39974620805425643e-05",
+        "idempotence_residual": "1.73676145094417852e-15",
+        "kernel_error": "4.30920521618171349e-07",
+        "kernel_residual": "3.27883489037078282e-17",
+        "range_error": "8.13075404357336802e-06",
+        "range_residual": "1.44757911242580774e-15"
+      },
+      "sector_index": 3
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "1.00040182673638357e-09",
+      "conformal_metric_minimum_singular": "7.68205716680037034e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "5.55619910803551420e+02",
+      "inverse_perturbation_denominator": "9.99999869774227834e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "4.09253046484544705e-06",
+      "oblique_residual": "2.27389141183824417e-03",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "4.07262848832083383e-06",
+        "idempotence_residual": "1.02682339835489327e-15",
+        "kernel_error": "1.15077812028803183e-08",
+        "kernel_residual": "1.08406618471730737e-17",
+        "range_error": "1.34278178932336900e-06",
+        "range_residual": "8.68383181645955164e-16"
+      },
+      "sector_index": 4
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "1.00040182673638357e-09",
+      "conformal_metric_minimum_singular": "7.68205716680037034e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "1.14032756627148885e+02",
+      "inverse_perturbation_denominator": "9.99999869774227834e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "5.89839219923260913e-06",
+      "oblique_residual": "6.72609922146565607e-04",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "4.07262848832083383e-06",
+        "idempotence_residual": "1.02682339835489327e-15",
+        "kernel_error": "1.15077812028803183e-08",
+        "kernel_residual": "1.08406618471730737e-17",
+        "range_error": "1.34278178932336900e-06",
+        "range_residual": "8.68383181645955164e-16"
+      },
+      "sector_index": 4
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "1.00040182673831689e-09",
+      "conformal_metric_minimum_singular": "7.68205716680037034e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "5.55619910803506741e+02",
+      "inverse_perturbation_denominator": "9.99999869774227834e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "4.09253046484577655e-06",
+      "oblique_residual": "2.27389141183824417e-03",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "4.07262848832870869e-06",
+        "idempotence_residual": "1.02682339835489327e-15",
+        "kernel_error": "1.15077812029025579e-08",
+        "kernel_residual": "1.08406618471730737e-17",
+        "range_error": "1.34278178932596516e-06",
+        "range_residual": "8.68383181645955164e-16"
+      },
+      "sector_index": 5
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "1.00040182673831689e-09",
+      "conformal_metric_minimum_singular": "7.68205716680037034e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "1.14032756627134575e+02",
+      "inverse_perturbation_denominator": "9.99999869774227834e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "5.89839219923334943e-06",
+      "oblique_residual": "6.72609922146565607e-04",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "4.07262848832870869e-06",
+        "idempotence_residual": "1.02682339835489327e-15",
+        "kernel_error": "1.15077812029025579e-08",
+        "kernel_residual": "1.08406618471730737e-17",
+        "range_error": "1.34278178932596516e-06",
+        "range_residual": "8.68383181645955164e-16"
+      },
+      "sector_index": 5
+    },
+    {
+      "classification": "MIXING_RESOLVED",
+      "conformal_metric_error": "6.00126136703705674e-10",
+      "conformal_metric_minimum_singular": "4.12294069533359047e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "3.99124262564026708e+02",
+      "inverse_perturbation_denominator": "9.99999854442209846e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "2.22483528683027076e-06",
+      "oblique_residual": "8.87985743182556717e-04",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "8.03379479987767557e-06",
+        "idempotence_residual": "9.29307109674313486e-16",
+        "kernel_error": "2.74577990619979634e-08",
+        "kernel_residual": "1.06002731989009695e-17",
+        "range_error": "2.67095254309923609e-06",
+        "range_residual": "9.39182884737660048e-16"
+      },
+      "sector_index": 6
+    },
+    {
+      "classification": "INVARIANCE_OPEN",
+      "conformal_metric_error": "6.00126136703705674e-10",
+      "conformal_metric_minimum_singular": "4.12294069533359047e-03",
+      "conformal_metric_regular_resolved": true,
+      "error_units": "8.12474239771021445e+01",
+      "inverse_perturbation_denominator": "9.99999854442209846e-01",
+      "irrep_dimension": 1,
+      "oblique_error": "3.16674851003105360e-06",
+      "oblique_residual": "2.57290158823349517e-04",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "primary_labels": {
+        "kernel": "MIXING_RESOLVED",
+        "projector": "MIXING_RESOLVED"
+      },
+      "projector_constructed": true,
+      "projector_identities": {
+        "all_zero_consistent": true,
+        "idempotence_error": "8.03379479987767557e-06",
+        "idempotence_residual": "9.29307109674313486e-16",
+        "kernel_error": "2.74577990619979634e-08",
+        "kernel_residual": "1.06002731989009695e-17",
+        "range_error": "2.67095254309923609e-06",
+        "range_residual": "9.39182884737660048e-16"
+      },
+      "sector_index": 6
+    }
+  ],
+  "target_disclosed": true,
+  "target_firewall": {
+    "continuum_harmonic_loaded": false,
+    "desired_count_loaded": false,
+    "newton_constant_loaded": false,
+    "particle_input_loaded": false,
+    "planck_input_loaded": false,
+    "polarization_target_loaded": false,
+    "spatial_spectrum_loaded": false,
+    "speed_of_light_loaded": false
+  },
+  "tests": 8
+}
