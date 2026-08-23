@@ -46,6 +46,7 @@
     {"source": "P-CONSTRAINT-QUOTIENT", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the original K600 coarse no-go and the weak pseudo-constraint directions that a refinement family must track"},
     {"source": "CTRL-NESTED-TANGENTIAL-CARRIER", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the canonical complete K600-to-K0-to-K1 tangential configuration chain, including exact source left inverses and the full K0-to-K1 prolongation"},
     {"source": "NH-SECOND-TANGENT", "target": "P-WAVES", "provides": "two consecutive regular current-branch tangent maps from which the current three-slice Jacobi coefficients can be derived without fitting"},
+    {"source": "F-CARRIER", "target": "P-EDGE-LINE-LAPLACIAN", "provides": "the exact 120-vertex, 720-edge incidence graph whose ordinary edge line-Laplacian is audited"},
     {"source": "P-WAVES", "target": "P-C", "provides": "temporal kinetic and spatial stiffness coefficients on common candidate propagation sectors"},
     {"source": "R-FRIEDMANN", "target": "P-CONTINUUM-LIMIT", "provides": "an explicit three-level spatial refinement family and its target-free homogeneous convergence data"},
     {"source": "P-REFINEMENT-CONSTRAINT", "target": "P-CONTINUUM-LIMIT", "provides": "a common physical tangent carrier and constraint-scaling classifier across the nested levels, if the active gate passes"},
@@ -704,13 +705,46 @@
       "next_test": "Derive and preregister a level-matched on-shell background and conserved-matter normalization across K600, K0 and K1. The existing finite-level static mass mismatch must be resolved without fitting before any Hessian or constraint-scaling comparison."
     },
     {
+      "id": "P-EDGE-LINE-LAPLACIAN",
+      "title": "Ordinary edge line-Laplacian comparator",
+      "branch": "physics-gates",
+      "status": "DERIVED",
+      "route_state": "BOUNDED_NO_GO",
+      "claim": "The ordinary unweighted edge line-Laplacian equals 24I-C C^T and is exactly flat with eigenvalue 24 on the 600-dimensional unsigned incidence complement; it cannot supply a nontrivial spatial-frequency ordering there and is not uniquely selected by symmetry, locality and positivity.",
+      "scope": "Only the 720 unoriented scalar edge carrier, unsigned endpoint incidence and ordinary unweighted shared-endpoint line graph. Oriented Hodge operators, action-derived physical carriers and refined tensor operators are outside the no-go.",
+      "hypotheses": [
+        "F-CARRIER",
+        "unsigned edge-vertex incidence",
+        "ordinary unweighted edge line graph",
+        "no action-relative or oriented-cochain field dictionary"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_600cell_edge_line_laplacian_prior_art.md",
+        "docs/gravity/gravity_600cell_edge_line_laplacian_protocol.md",
+        "docs/gravity/gravity_600cell_edge_line_laplacian_result.md",
+        "docs/gravity/gravity_metric_phase_space_canonicity_result.md",
+        "docs/gravity/gravity_600cell_prism_shift_dynamic_extension_result.md"
+      ],
+      "depends_on": [
+        "F-CARRIER"
+      ],
+      "search_terms": [
+        "600-cell edge line Laplacian",
+        "unsigned incidence complement",
+        "edge spatial comparator",
+        "line graph eigenvalue 24"
+      ],
+      "kill_scope": "The ordinary unweighted line-graph Laplacian cannot order the full 600-dimensional unsigned incidence complement by spatial frequency and is not uniquely selected as physical edge stiffness by current symmetry/locality/positivity hypotheses.",
+      "reopen_condition": "An action-derived physical carrier and operator, an oriented-cochain field dictionary, or a separately selected refined tensor operator fixed before spectrum comparison."
+    },
+    {
       "id": "P-WAVES",
       "title": "Local gravitational modes and discrete wave operator",
       "branch": "physics-gates",
       "status": "OPEN",
       "route_state": "ACTIVE_GATE",
-      "claim": "The current finite-height K600 Jacobi operators M, N and V are now action-derived and schedule-robust on the complete unreduced edge carrier. The active missing object is an independently selected intrinsic spatial operator on the same carrier; no physical graviton, stable anisotropic propagation law or spatial tensor-Laplacian correspondence yet exists.",
-      "scope": "Audit and preregister the canonical intrinsic spatial comparator, then compare it with the already certified current-branch M, N and V without waiting for K600/K0/K1 refinement. A physical graviton interpretation still requires an independently derived invariant observable or physical constraint carrier and refinement stability.",
+      "claim": "The current finite-height K600 Jacobi operators M, N and V are action-derived and schedule-robust. The naive ordinary edge line-Laplacian comparator is now a bounded no-go; local temporal/shape stability remains independently testable, while physical dispersion still lacks a selected nontrivial spatial carrier.",
+      "scope": "Classify the local action-relative recurrence without waiting for refinement or a spatial comparator. In parallel, seek an action-derived or dictionary-derived nontrivial spatial operator. A graviton interpretation still requires an invariant observable or physical constraint carrier and refinement stability.",
       "hypotheses": [
         "NH-SECOND-TANGENT",
         "the certified regular current-branch three-slice Jacobi operator",
@@ -724,7 +758,8 @@
         "docs/gravity/gravity_600cell_finite_height_jacobi_prior_art.md",
         "docs/gravity/gravity_600cell_finite_height_jacobi_protocol.md",
         "docs/gravity/gravity_600cell_finite_height_product_roundoff_correction_protocol.md",
-        "docs/gravity/gravity_600cell_finite_height_jacobi_result.md"
+        "docs/gravity/gravity_600cell_finite_height_jacobi_result.md",
+        "docs/gravity/gravity_600cell_edge_line_laplacian_result.md"
       ],
       "depends_on": [
         "NH-SECOND-TANGENT"
@@ -735,7 +770,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "Before reading any spatial spectrum, audit whether the canonical comparator is the intrinsic three-dimensional Regge Hessian, a combinatorial edge Laplacian only as a control, or neither. Preregister the selected carrier, projection and no-match outcomes; then compare it with the committed target-free Jacobi artifact. Any match remains STRUCTURAL until an invariant physical carrier and refinement stability are supplied."
+      "next_test": "Preregister the current-branch action-relative conformal/shape split and doubled recurrence-root census using only the committed Jacobi artifact. In parallel, do not replace the failed line-Laplacian by fitted weights: any new spatial comparator needs an action-derived carrier or an explicit oriented-cochain dictionary fixed before spectra."
     },
     {
       "id": "P-C",

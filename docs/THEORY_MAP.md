@@ -75,7 +75,8 @@ flowchart TB
         N5["NH-SECOND-TANGENT<br/>accepted two-step response"]
         N6["P-CONSTRAINT-QUOTIENT<br/>no exact coarse quotient"]
         N6R["P-REFINEMENT-CONSTRAINT<br/>matched on-shell refinement levels open"]
-        N7["P-WAVES<br/>ACTIVE: choose intrinsic spatial comparator"]
+        NL["P-EDGE-LINE-LAPLACIAN<br/>flat 600D complement: bounded no-go"]
+        N7["P-WAVES<br/>ACTIVE: local shape recurrence stability"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -108,6 +109,8 @@ flowchart TB
     N3 -. internal-kernel firewall .-> N4
     N5 --> N6 --> N6R
     N5 --> N7 --> N8
+    F0 --> NL
+    NL -. comparator no-go .-> N7
     N6R -. physical-carrier / refinement test .-> N7
     H4 --> N5
 
@@ -142,7 +145,7 @@ flowchart TB
 
     class F0,F1 foundation;
     class H1,H4,H5,N1,N2,N4,N5 accepted;
-    class H2,H3,H7,N3,N6,S1 noGo;
+    class H2,H3,H7,N3,N6,NL,S1 noGo;
     class H6,H8,N6R,N8,D0,CL,S3 open;
     class S2 blocked;
     class N7 active;
@@ -182,7 +185,8 @@ purple node is the only active calculation.
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONSTRAINT-QUOTIENT` | DERIVED | BOUNDED_NO_GO | The regular two-slab map has open pre/post images and no exact local quotient selected by coarse Legendre degeneracy | [bounded no-go](gravity/gravity_600cell_finite_height_constraint_quotient_result.md) |
 | `P-REFINEMENT-CONSTRAINT` | OPEN | OPEN_GATE | The three-level tangential carrier is canonical; a level-matched on-shell action and matter normalization remain open before any constraint-scaling test | [complete chain](gravity/gravity_600cell_complete_nested_displacement_result.md) |
-| `P-WAVES` | OPEN | ACTIVE_GATE | Current-branch `M,N,V` are action-derived and schedule-robust; the active missing object is an independently selected intrinsic spatial comparator on the same carrier | [current Jacobi result](gravity/gravity_600cell_finite_height_jacobi_result.md); [two-step response](gravity/gravity_600cell_second_full_boundary_tangent_result.md) |
+| `P-EDGE-LINE-LAPLACIAN` | DERIVED | BOUNDED_NO_GO | The ordinary edge line-Laplacian is exactly flat on the 600-dimensional unsigned incidence complement and is not uniquely selected as physical stiffness | [exact comparator no-go](gravity/gravity_600cell_edge_line_laplacian_result.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | Current-branch `M,N,V` are action-derived and schedule-robust; local shape-recurrence stability is attackable now, while physical dispersion lacks a selected nontrivial spatial carrier | [current Jacobi result](gravity/gravity_600cell_finite_height_jacobi_result.md); [line-Laplacian no-go](gravity/gravity_600cell_edge_line_laplacian_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -199,6 +203,7 @@ purple node is the only active calculation.
 | `NH-FREE-TICK` | The rank-239 internal kernel line is a free mode or a tick | A different, derived physical carrier or boundary-data problem; not a relabelling of this line |
 | `S-SCALE-NOGO` | The current scale-free classical action derives seconds, a Planck length or an absolute tick | An independently derived dimensionful scale-breaking input; inserting a measured target after inspection is fitting |
 | `P-CONSTRAINT-QUOTIENT` | The fixed coarse branch-B first/second slabs select a nontrivial exact local pre/post-constraint quotient through Legendre degeneracy | A later singular move with a propagated constraint, an exact continuous symmetry of an enlarged action, a coherent refinement limit to an exact kernel, or a different/perfect action |
+| `P-EDGE-LINE-LAPLACIAN` | The ordinary unweighted edge line-Laplacian orders the full 600-dimensional unsigned incidence complement by spatial frequency and is uniquely selected as physical stiffness by current symmetry/locality/positivity hypotheses | An action-derived physical carrier/operator, an oriented-cochain field dictionary, or a separately selected refined tensor operator fixed before spectrum comparison |
 
 ## Current decision path
 
@@ -233,14 +238,21 @@ coefficient spectra are real-consistent.  A blind first run also exposed an
 omitted binary-product roundoff term; the failure is preserved and the
 separately preregistered correction passes all `84` products.
 
-The active missing object is now the independently fixed intrinsic spatial
-operator.  Choosing an edge line-graph Laplacian merely because it is easy
-would supply a combinatorial control, not automatically gravitational
-stiffness.  The canonicity audit must decide whether the three-dimensional
-Regge Hessian supplies the theory-selected comparator and state all gauge and
-background hypotheses before a spectrum is read.  What remains blocked until
-a physical carrier or invariant observable is derived is the interpretation
-of any matching sector as a graviton.  `P-C` and the independent
+The first obvious comparator has now failed exactly.  For unsigned incidence
+`C`, the ordinary edge line-Laplacian is `24I-C C^T`; rank `C=120` makes it
+the constant eigenvalue `24` on the full 600-dimensional complement.  It
+cannot provide a nontrivial spatial-frequency ordering there, and the earlier
+47/4/3 commutant counts show it is not uniquely selected by symmetry,
+locality and positivity.
+
+This no-go does not serialize local recurrence stability behind a replacement
+spatial operator.  The current action-relative conformal/shape split and
+doubled recurrence roots can be classified directly from the committed
+Jacobi artifact.  A physical dispersion relation separately needs an
+action-derived carrier/operator or an explicit oriented-cochain dictionary;
+weights chosen after inspection are forbidden.  What remains blocked until a
+physical carrier or invariant observable is derived is the interpretation of
+any sector as a graviton.  `P-C` and the independent
 `P-MATTER-SM` construction remain open; `P-G-PLANCK` remains blocked.  The
 Jacobi recurrence by itself is not a wave, a value of `c`, a physical tick or
 local general relativity.

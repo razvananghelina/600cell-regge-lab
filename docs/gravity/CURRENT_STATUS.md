@@ -40,11 +40,20 @@ failing `84/84`.  This was a numerical-certificate defect, not a failed Regge
 seam.  The complete ledger is
 `docs/gravity/gravity_600cell_finite_height_jacobi_result.md`.
 
-The active missing object is an independently selected intrinsic spatial
-operator on the same `720` edge-length carrier.  A combinatorial edge
-Laplacian is only a control unless the theory selects it; the canonicity and
-gauge hypotheses of an intrinsic three-dimensional Regge Hessian must be
-audited before any spectral comparison.
+The first independent spatial comparator has now been closed under exact
+hypotheses.  The ordinary unweighted edge line-Laplacian satisfies
+`L_line=24I-C C^T`; exact `rank(C)=120` makes it the constant eigenvalue `24`
+on the entire 600-dimensional unsigned incidence complement.  The targeted
+verifier returned
+`EDGE_LINE_LAPLACIAN_COMPARATOR_BOUNDED_NO_GO`, `12/12`.  This closes the
+naive line-graph dispersion shortcut, not oriented Hodge/tensor operators.
+
+The active next object is the current action-relative conformal/shape split
+and doubled local recurrence-root census.  This temporal stability diagnostic
+does not require a spatial comparator.  Physical dispersion still requires a
+separately action-selected carrier/operator or an explicit oriented-cochain
+dictionary; fitting edge weights after reading the Jacobi spectrum is
+forbidden.
 
 The targeted exact/control verifier returned
 

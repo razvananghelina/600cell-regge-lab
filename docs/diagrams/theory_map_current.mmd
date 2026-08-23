@@ -34,7 +34,8 @@ flowchart TB
         N5["NH-SECOND-TANGENT<br/>accepted two-step response"]
         N6["P-CONSTRAINT-QUOTIENT<br/>no exact coarse quotient"]
         N6R["P-REFINEMENT-CONSTRAINT<br/>matched on-shell refinement levels open"]
-        N7["P-WAVES<br/>ACTIVE: choose intrinsic spatial comparator"]
+        NL["P-EDGE-LINE-LAPLACIAN<br/>flat 600D complement: bounded no-go"]
+        N7["P-WAVES<br/>ACTIVE: local shape recurrence stability"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -69,6 +70,8 @@ flowchart TB
     N3 -. internal-kernel firewall .-> N4
     N5 --> N6 --> N6R
     N5 --> N7 --> N8
+    F0 --> NL
+    NL -. comparator no-go .-> N7
     N6R -. physical-carrier / refinement test .-> N7
     H4 --> N5
 
@@ -117,7 +120,7 @@ flowchart TB
 
     class F0,F1,L0 foundation;
     class H1,H4,H5,N1,N2,N4,N5,L1 accepted;
-    class H2,H3,H7,N3,N6,S1,L2 noGo;
+    class H2,H3,H7,N3,N6,NL,S1,L2 noGo;
     class H6,H8,N6R,N8,D0,CL,S3,L3 open;
     class S2,L7 blocked;
     class N7,L4 active;
