@@ -1,0 +1,161 @@
+{
+  "classification": {
+    "dispersion_or_speed": "NOT_COMPUTED",
+    "scale_quotient": "STRUCTURAL_CORROBORATED",
+    "tensor_or_graviton": "NOT_DERIVED"
+  },
+  "curvature": {
+    "F_counts": {
+      "NONZERO_RESOLVED": 719,
+      "ZERO_CONSISTENT": 1
+    },
+    "F_error": "8.87812618571170960e-10",
+    "H3_counts": {
+      "NONZERO_RESOLVED": 720
+    },
+    "H3_error": "8.82681194466510427e-10",
+    "local_richardson_error": "9.713089861415804921619312409956557784818e-52",
+    "method": "Cayley-Menger inverse and high-precision finite differences",
+    "nonzero_gap": "5.56417559036971876e-02",
+    "scale_kernel_overlap": "1.00000000000000000e+00"
+  },
+  "dynamic_label_counts": {
+    "INVARIANT_CONSISTENT": 8
+  },
+  "dynamic_records": [
+    {
+      "alpha_imaginary": "-2.58335132991167357e-150",
+      "alpha_real": "-6.27142889593229058e-02",
+      "error": "7.45584688891934732e-10",
+      "eta_line": "5.78285120334699621e-07",
+      "hostile_label": "MIXING_RESOLVED",
+      "label": "INVARIANT_CONSISTENT",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "phased_label": "INVARIANT_CONSISTENT",
+      "raw_pair": "Nu parallel Mu",
+      "residual": "3.26106584648261638e-19",
+      "reversed_label": "INVARIANT_CONSISTENT"
+    },
+    {
+      "alpha_imaginary": "4.90988822188323114e-150",
+      "alpha_real": "1.39176792773611668e-01",
+      "error": "1.52807953139136715e-09",
+      "eta_line": "5.78285120334699621e-07",
+      "hostile_label": "MIXING_RESOLVED",
+      "label": "INVARIANT_CONSISTENT",
+      "operator": "Omega",
+      "pair": "even_even",
+      "phased_label": "INVARIANT_CONSISTENT",
+      "raw_pair": "Vu parallel Mu",
+      "residual": "5.43623607504692305e-19",
+      "reversed_label": "INVARIANT_CONSISTENT"
+    },
+    {
+      "alpha_imaginary": "-2.58141930851907937e-150",
+      "alpha_real": "-6.27142889593229058e-02",
+      "error": "7.45584688894169050e-10",
+      "eta_line": "5.78285120335937772e-07",
+      "hostile_label": "MIXING_RESOLVED",
+      "label": "INVARIANT_CONSISTENT",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "phased_label": "INVARIANT_CONSISTENT",
+      "raw_pair": "Nu parallel Mu",
+      "residual": "3.26106584648261638e-19",
+      "reversed_label": "INVARIANT_CONSISTENT"
+    },
+    {
+      "alpha_imaginary": "4.42499582208867020e-150",
+      "alpha_real": "1.39176792773611668e-01",
+      "error": "1.52807953139399200e-09",
+      "eta_line": "5.78285120335937772e-07",
+      "hostile_label": "MIXING_RESOLVED",
+      "label": "INVARIANT_CONSISTENT",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "phased_label": "INVARIANT_CONSISTENT",
+      "raw_pair": "Vu parallel Mu",
+      "residual": "5.43623607504692305e-19",
+      "reversed_label": "INVARIANT_CONSISTENT"
+    },
+    {
+      "alpha_imaginary": "-5.55619757285983499e-150",
+      "alpha_real": "-6.27142889593229058e-02",
+      "error": "7.45584688877784567e-10",
+      "eta_line": "5.78285120297248165e-07",
+      "hostile_label": "MIXING_RESOLVED",
+      "label": "INVARIANT_CONSISTENT",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "phased_label": "INVARIANT_CONSISTENT",
+      "raw_pair": "Nu parallel Mu",
+      "residual": "3.26106584648261638e-19",
+      "reversed_label": "INVARIANT_CONSISTENT"
+    },
+    {
+      "alpha_imaginary": "1.06770580066280716e-149",
+      "alpha_real": "1.39176792773611668e-01",
+      "error": "1.52807953128948104e-09",
+      "eta_line": "5.78285120297248165e-07",
+      "hostile_label": "MIXING_RESOLVED",
+      "label": "INVARIANT_CONSISTENT",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "phased_label": "INVARIANT_CONSISTENT",
+      "raw_pair": "Vu parallel Mu",
+      "residual": "5.43623607504692305e-19",
+      "reversed_label": "INVARIANT_CONSISTENT"
+    },
+    {
+      "alpha_imaginary": "-5.55426555146724350e-150",
+      "alpha_real": "-6.27142889593229058e-02",
+      "error": "7.45584688874034026e-10",
+      "eta_line": "5.78285120295081455e-07",
+      "hostile_label": "MIXING_RESOLVED",
+      "label": "INVARIANT_CONSISTENT",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "phased_label": "INVARIANT_CONSISTENT",
+      "raw_pair": "Nu parallel Mu",
+      "residual": "3.26106584648261638e-19",
+      "reversed_label": "INVARIANT_CONSISTENT"
+    },
+    {
+      "alpha_imaginary": "1.01921656068335134e-149",
+      "alpha_real": "1.39176792773611668e-01",
+      "error": "1.52807953128440959e-09",
+      "eta_line": "5.78285120295081455e-07",
+      "hostile_label": "MIXING_RESOLVED",
+      "label": "INVARIANT_CONSISTENT",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "phased_label": "INVARIANT_CONSISTENT",
+      "raw_pair": "Vu parallel Mu",
+      "residual": "5.43623607504692305e-19",
+      "reversed_label": "INVARIANT_CONSISTENT"
+    }
+  ],
+  "independence_firewall": {
+    "Gamma_loaded": false,
+    "Omega_loaded": false,
+    "modular_rank_loaded": false,
+    "primary_dihedral_formula_loaded": false,
+    "primary_integer_B_loaded": false,
+    "primary_projector_loaded": false,
+    "sector_basis_loaded": false
+  },
+  "input_sha256": {
+    "commons_source": "840d921355e040bd4125dc8f8688b9702d63d9119e6f955f6e40b444c2d7d7a7",
+    "geometry_source": "ad93cdd08fabeeee56b009f23936696837c4362f88ae23f92a36d0395e61ffaf",
+    "jacobi_json": "3e77999dc310af798941c9afef4723c9f482758c558f05015d48d2b9f62d6036",
+    "jacobi_npz": "64274ee5b504dfb8aabf83e75b59d5bd8a9e4629179c99804f5bc3fc7c92c29a",
+    "primary": "4b16e97efbd1cb5acfbe19ed838e6c9d1173cd2b1c8fc0995286364d2c79326b",
+    "protocol": "7c080bb5d6271245445a6ea3f1b7a6d6e2bd850170f0aee9ed075af279c67b03"
+  },
+  "outcome": "ADVERSARIAL_INTRINSIC_CURVATURE_SCALE_QUOTIENT_CORROBORATED",
+  "passed": 12,
+  "protocol_commit": "9a3407d",
+  "tests": 12,
+  "title": "Adversarial current intrinsic-curvature carrier audit"
+}
