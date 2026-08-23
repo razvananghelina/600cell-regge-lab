@@ -63,6 +63,7 @@ LOCAL_EDGE_INDEX = {edge: index for index, edge in enumerate(LOCAL_EDGES)}
 PRIMES = (101, 1000003)
 MACHINE_EPSILON = np.finfo(float).eps
 mp.mp.dps = 180
+I = mp.mpc(0, 1)
 tests = 0
 passed = 0
 
