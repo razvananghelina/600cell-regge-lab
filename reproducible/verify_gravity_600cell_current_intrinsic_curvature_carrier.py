@@ -9,6 +9,7 @@ No recurrence spectrum, continuum harmonic, polarization or speed is loaded.
 import ast
 from collections import Counter
 import hashlib
+from itertools import combinations
 import json
 import math
 from pathlib import Path
