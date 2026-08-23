@@ -313,11 +313,11 @@ artifact = {
         "unit_roundoff": serialize_float(UNIT_ROUNDOFF),
         "operation_allowance_per_inner_term": OPERATION_ALLOWANCE,
         "rounding_mode": "round-to-nearest",
-        "finite_normal_no_overflow_underflow": finite_normal_ok,
+        "finite_normal_no_overflow_underflow": bool(finite_normal_ok),
         "complex_GEMM_operation_count": "STRUCTURAL HYPOTHESIS: at most 64*k contributing real roundings per output",
     },
     "cell_count": cell_count,
-    "corrected_overlap_all_cells": all_corrected_overlap,
+    "corrected_overlap_all_cells": bool(all_corrected_overlap),
     "uncorrected_failure_count": uncorrected_failure_count,
     "radius_summary": {
         "minimum_corrected": serialize_float(minimum_corrected_radius),
