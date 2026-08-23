@@ -799,7 +799,7 @@ if trivial_sector is not None and uniform_kernel is not None:
                 "pair": pair,
                 "sector_index": trivial_sector,
                 "operator": name,
-                "source_error_dominated": dominated,
+                "source_error_dominated": bool(dominated),
                 "kernel_residual": sf(residual_r),
                 "kernel_error": sf(error_r),
                 "kernel_label": label_r,
