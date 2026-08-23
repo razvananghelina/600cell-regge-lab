@@ -26,6 +26,9 @@ import numpy as np
 import scipy.linalg as la
 
 
+I = mp.mpc(0, 1)
+
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT))
