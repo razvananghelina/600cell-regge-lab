@@ -47,6 +47,8 @@
     {"source": "CTRL-NESTED-TANGENTIAL-CARRIER", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the canonical complete K600-to-K0-to-K1 tangential configuration chain, including exact source left inverses and the full K0-to-K1 prolongation"},
     {"source": "NH-SECOND-TANGENT", "target": "P-WAVES", "provides": "two consecutive regular current-branch tangent maps from which the current three-slice Jacobi coefficients can be derived without fitting"},
     {"source": "F-CARRIER", "target": "P-EDGE-LINE-LAPLACIAN", "provides": "the exact 120-vertex, 720-edge incidence graph whose ordinary edge line-Laplacian is audited"},
+    {"source": "F-CARRIER", "target": "P-ACTION-SHAPE-RECURRENCE", "provides": "the literal unsigned vertex-edge incidence whose conformal image defines the tested complement"},
+    {"source": "NH-SECOND-TANGENT", "target": "P-ACTION-SHAPE-RECURRENCE", "provides": "the current action-derived M, Gamma and Omega blocks whose complement invariance is tested"},
     {"source": "P-WAVES", "target": "P-C", "provides": "temporal kinetic and spatial stiffness coefficients on common candidate propagation sectors"},
     {"source": "R-FRIEDMANN", "target": "P-CONTINUUM-LIMIT", "provides": "an explicit three-level spatial refinement family and its target-free homogeneous convergence data"},
     {"source": "P-REFINEMENT-CONSTRAINT", "target": "P-CONTINUUM-LIMIT", "provides": "a common physical tangent carrier and constraint-scaling classifier across the nested levels, if the active gate passes"},
@@ -738,13 +740,49 @@
       "reopen_condition": "An action-derived physical carrier and operator, an oriented-cochain field dictionary, or a separately selected refined tensor operator fixed before spectrum comparison."
     },
     {
+      "id": "P-ACTION-SHAPE-RECURRENCE",
+      "title": "Literal action-relative conformal/shape recurrence",
+      "branch": "physics-gates",
+      "status": "DERIVED",
+      "route_state": "BOUNDED_NO_GO",
+      "claim": "The literal unsigned vertex-conformal image and its H_M-orthogonal complement are not reducing for the current Gamma and Omega operators; a mechanically different oblique-projector audit resolves mixing in 32 of 56 complete cells.",
+      "scope": "Only S_H=ker(C*H_M) for the literal unsigned 600-cell endpoint incidence C, the current first-two-slab Jacobi blocks, homogeneous frozen dust and the unreduced edge carrier. No exact constraint quotient, independent dust perturbation, oriented-cochain dictionary or refined limit is included.",
+      "hypotheses": [
+        "F-CARRIER",
+        "NH-SECOND-TANGENT",
+        "the certified regular current-branch three-slice Jacobi operator",
+        "literal unsigned endpoint incidence",
+        "the H_M-orthogonal complement with no post-result off-block deletion"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_600cell_finite_height_shape_recurrence_prior_art.md",
+        "docs/gravity/gravity_600cell_finite_height_shape_recurrence_protocol.md",
+        "docs/gravity/gravity_600cell_finite_height_shape_recurrence_first_failure.md",
+        "docs/gravity/gravity_600cell_finite_height_shape_recurrence_oblique_protocol.md",
+        "docs/gravity/gravity_600cell_finite_height_shape_recurrence_result.md",
+        "reproducible/gravity_600cell_finite_height_shape_recurrence_oblique.json"
+      ],
+      "depends_on": [
+        "F-CARRIER",
+        "NH-SECOND-TANGENT"
+      ],
+      "search_terms": [
+        "action relative shape recurrence",
+        "conformal shape dynamic mixing",
+        "oblique projector Regge Hessian",
+        "kernel C star H M invariant"
+      ],
+      "kill_scope": "The literal vertex-conformal image and its H_M-orthogonal complement cannot be compressed into an autonomous current shape recurrence without deleting resolved off-block dynamics.",
+      "reopen_condition": "A different carrier selected before spectrum inspection by an action-derived curvature observable, an exact physical constraint/observable construction, an oriented-cochain field dictionary or a controlled refined limit."
+    },
+    {
       "id": "P-WAVES",
       "title": "Local gravitational modes and discrete wave operator",
       "branch": "physics-gates",
       "status": "OPEN",
       "route_state": "ACTIVE_GATE",
-      "claim": "The current finite-height K600 Jacobi operators M, N and V are action-derived and schedule-robust. The naive ordinary edge line-Laplacian comparator is now a bounded no-go; local temporal/shape stability remains independently testable, while physical dispersion still lacks a selected nontrivial spatial carrier.",
-      "scope": "Classify the local action-relative recurrence without waiting for refinement or a spatial comparator. In parallel, seek an action-derived or dictionary-derived nontrivial spatial operator. A graviton interpretation still requires an invariant observable or physical constraint carrier and refinement stability.",
+      "claim": "The current finite-height K600 Jacobi operators M, N and V are action-derived and schedule-robust, but both tested shortcuts to local modes have failed: the ordinary edge line-Laplacian is flat on the unsigned complement and the literal H_M-orthogonal shape complement is not dynamically invariant. The complete recurrence remains, while no physical invariant carrier or dispersion law is selected.",
+      "scope": "Retain the complete local current recurrence without projecting away resolved mixing. Seek a carrier fixed before spectrum inspection by an action-derived curvature observable, exact physical constraint/observable construction, oriented-cochain dictionary or controlled refinement. A graviton interpretation additionally requires refinement stability.",
       "hypotheses": [
         "NH-SECOND-TANGENT",
         "the certified regular current-branch three-slice Jacobi operator",
@@ -759,7 +797,8 @@
         "docs/gravity/gravity_600cell_finite_height_jacobi_protocol.md",
         "docs/gravity/gravity_600cell_finite_height_product_roundoff_correction_protocol.md",
         "docs/gravity/gravity_600cell_finite_height_jacobi_result.md",
-        "docs/gravity/gravity_600cell_edge_line_laplacian_result.md"
+        "docs/gravity/gravity_600cell_edge_line_laplacian_result.md",
+        "docs/gravity/gravity_600cell_finite_height_shape_recurrence_result.md"
       ],
       "depends_on": [
         "NH-SECOND-TANGENT"
@@ -770,7 +809,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "Preregister the current-branch action-relative conformal/shape split and doubled recurrence-root census using only the committed Jacobi artifact. In parallel, do not replace the failed line-Laplacian by fitted weights: any new spatial comparator needs an action-derived carrier or an explicit oriented-cochain dictionary fixed before spectra."
+      "next_test": "Before reading another spectrum, audit and preregister a current action-derived curvature-response observable and its exact dictionary from edge perturbations. Test whether its kernel/image supplies a recurrence-compatible carrier. If no literal current curvature map can be reconstructed, record that dependency gap; do not substitute fitted weights or attractive eigenspaces of Gamma/Omega."
     },
     {
       "id": "P-C",

@@ -48,12 +48,30 @@ verifier returned
 `EDGE_LINE_LAPLACIAN_COMPARATOR_BOUNDED_NO_GO`, `12/12`.  This closes the
 naive line-graph dispersion shortcut, not oriented Hodge/tensor operators.
 
-The active next object is the current action-relative conformal/shape split
-and doubled local recurrence-root census.  This temporal stability diagnostic
-does not require a spatial comparator.  Physical dispersion still requires a
-separately action-selected carrier/operator or an explicit oriented-cochain
-dictionary; fitting edge weights after reading the Jacobi spectrum is
-forbidden.
+The literal current action-relative conformal/shape shortcut has now been
+closed.  The blind primary run preserved an all-cell envelope disagreement
+rather than projecting through it.  A preregistered mechanically different
+oblique-projector audit then returned
+
+```text
+CURRENT_SHAPE_OBLIQUE_MIXING_REPRODUCED
+8/8 PASS twice, byte-identical.
+```
+
+It classified `32/56` complete operator cells as `MIXING_RESOLVED`, with
+residual margins between `114` and `699` error units.  Therefore
+`S_H=ker(C*H_M)` is not dynamically invariant under the current
+`Gamma,Omega`; deleting the resolved off-block terms to obtain a shape
+companion would be fitting.  The complete unreduced Jacobi recurrence is not
+refuted.
+
+`P-WAVES` remains the only active gate, but it is narrower: before another
+spectrum is read, a physical/invariant carrier must be selected by an exact
+current action-derived curvature observable, a physical constraint/observable
+construction, an oriented-cochain dictionary or controlled refinement.  The
+ordinary line-Laplacian and the literal action-relative shape complement are
+both bounded no-gos.  No fitted edge weights or attractive eigenspaces of
+`Gamma,Omega` may replace them.
 
 The targeted exact/control verifier returned
 
