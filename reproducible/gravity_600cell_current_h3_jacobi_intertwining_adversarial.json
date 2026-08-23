@@ -1,0 +1,965 @@
+{
+  "classification": {
+    "complete_intrinsic_H3_simultaneous_decomposition": "OPEN",
+    "continuum_refinement": "OPEN / NOT COMPUTED",
+    "dispersion_or_speed": "OPEN / NOT COMPUTED",
+    "physical_graviton": "OPEN / NOT COMPUTED"
+  },
+  "controls": {
+    "centralizer": [
+      {
+        "commuting": "ENTRYWISE_COMMUTES_CONSISTENT",
+        "diagonal": "ENTRYWISE_COMMUTES_CONSISTENT",
+        "has_off_diagonal": false,
+        "sector_index": 0
+      },
+      {
+        "commuting": "ENTRYWISE_COMMUTES_CONSISTENT",
+        "diagonal": "ENTRYWISE_COMMUTES_CONSISTENT",
+        "has_off_diagonal": false,
+        "sector_index": 1
+      },
+      {
+        "commuting": "ENTRYWISE_COMMUTES_CONSISTENT",
+        "diagonal": "ENTRYWISE_COMMUTES_CONSISTENT",
+        "has_off_diagonal": false,
+        "sector_index": 2
+      },
+      {
+        "commuting": "ENTRYWISE_COMMUTES_CONSISTENT",
+        "diagonal": "ENTRYWISE_COMMUTES_CONSISTENT",
+        "has_off_diagonal": false,
+        "sector_index": 3
+      },
+      {
+        "commuting": "ENTRYWISE_COMMUTES_CONSISTENT",
+        "diagonal": "ENTRYWISE_COMMUTES_CONSISTENT",
+        "has_off_diagonal": false,
+        "sector_index": 4
+      },
+      {
+        "commuting": "ENTRYWISE_COMMUTES_CONSISTENT",
+        "diagonal": "ENTRYWISE_COMMUTES_CONSISTENT",
+        "has_off_diagonal": false,
+        "sector_index": 5
+      },
+      {
+        "commuting": "ENTRYWISE_COMMUTES_CONSISTENT",
+        "diagonal": "ENTRYWISE_COMMUTES_CONSISTENT",
+        "has_off_diagonal": false,
+        "sector_index": 6
+      }
+    ],
+    "conventions": true,
+    "inflation": true,
+    "synthetic": {
+      "commuting": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "mixing": "ENTRYWISE_MIXING_RESOLVED"
+    }
+  },
+  "disclosed_primary": {
+    "label_counts": {
+      "COMMUTES_CONSISTENT": 8,
+      "INTERTWINING_OPEN": 24,
+      "MIXING_RESOLVED": 24
+    },
+    "outcome": "CURRENT_H3_JACOBI_INTERTWINING_OPEN"
+  },
+  "distinct_labels": 1,
+  "geometry": {
+    "f_vector": [
+      120,
+      720,
+      1200,
+      600
+    ],
+    "modular_ranks": {
+      "1000003": 719,
+      "101": 719
+    },
+    "restored_quotient_dimension": 717,
+    "sector_basis_residual": "1.54521536405437106808569689929e-98",
+    "sector_dimensions": [
+      3,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+    ]
+  },
+  "input_sha256": {
+    "commons_source": "840d921355e040bd4125dc8f8688b9702d63d9119e6f955f6e40b444c2d7d7a7",
+    "curvature_source": "cefe048d0aca8ae2538d85eb0b54f3dfa8ece1a722e467dea511d93beb5534c0",
+    "geometry_source": "ad93cdd08fabeeee56b009f23936696837c4362f88ae23f92a36d0395e61ffaf",
+    "jacobi_npz": "64274ee5b504dfb8aabf83e75b59d5bd8a9e4629179c99804f5bc3fc7c92c29a",
+    "primary_json": "1e5a01b8bb2892a5518f717b7a7667a1a4ce834a5361183da55392504d7dd388",
+    "primary_source": "5494c4b86a6be73b93b168b1fff0a928a0b01189d5806f432b6fa48aac9063b3",
+    "protocol": "8ccb5e07232f1f66dffca58497f9085344b4ab0acaa6153714b2de82eb037303",
+    "sector_source": "c8662bb0835865aac6696fc3f474ed668fed3fe393b9c32a59e709a984c35571"
+  },
+  "label_counts": {
+    "ENTRYWISE_COMMUTES_CONSISTENT": 56
+  },
+  "mechanical_firewall": {
+    "continuum_or_speed_target_loaded": false,
+    "eigenvalue_target_loaded": false,
+    "helmert_basis_used": false,
+    "mandatory_cells": 56,
+    "operator_norm_used": false,
+    "scalar_complete_matrix_error_used": false,
+    "svd_used": false,
+    "working_precisions": [
+      100,
+      160
+    ]
+  },
+  "outcome": "ADVERSARIAL_H3_JACOBI_INTERTWINING_CONTROL_FAILED",
+  "passed": 11,
+  "protocol_commit": "27a085b",
+  "records": [
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 3,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 0
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 3,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "even_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 0
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 3,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 0
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 3,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 0
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 3,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 0
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 3,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 0
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 3,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 0
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 3,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 0
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 1
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "even_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 1
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 1
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 1
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 1
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 1
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 1
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 1
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 2
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "even_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 2
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 2
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 2
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 2
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 2
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 2
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 2
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 3
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "even_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 3
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 3
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 3
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 3
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 3
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 3
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 2,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 3
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 4
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "even_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 4
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 4
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 4
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 4
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 4
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 4
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 4
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 5
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "even_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 5
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 5
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 5
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 5
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 5
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 5
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 5
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "even_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 6
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "even_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 6
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "even_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 6
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "even_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 6
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "odd_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 6
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "odd_even",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 6
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Gamma",
+      "pair": "odd_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 6
+    },
+    {
+      "inflated_label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "irrep_dimension": 1,
+      "label": "ENTRYWISE_COMMUTES_CONSISTENT",
+      "maximum_entry": [
+        0,
+        0
+      ],
+      "maximum_ratio": "0.0",
+      "midpoint_at_maximum": "0.0",
+      "operator": "Omega",
+      "pair": "odd_odd",
+      "radius_at_maximum": "9.99999999999999994937506910031e-91",
+      "sector_index": 6
+    }
+  ],
+  "schedule_disagreements": {},
+  "tests": 12
+}
