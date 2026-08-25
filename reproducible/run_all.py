@@ -43,6 +43,7 @@ scripts = [
     "verify_gravity_600cell_current_full_qep_replication.py",
     "verify_gravity_600cell_current_unit_circle_census.py",
     "verify_gravity_600cell_current_unit_circle_unnormalized_sector0.py",
+    "verify_gravity_600cell_current_unit_circle_unnormalized_sector0_adversarial.py",
     "verify_gravity_600cell_dust_action_reduced_scalar.py",
     "verify_gravity_600cell_dust_action_solver_repair.py",
     "verify_gravity_600cell_dust_action_solver_repair_continuation.py",
@@ -321,6 +322,7 @@ DEFAULT_TIMEOUT = 300
 SCRIPT_TIMEOUTS = {
     "verify_gravity_600cell_current_unit_circle_census.py": 28800,
     "verify_gravity_600cell_current_unit_circle_unnormalized_sector0.py": 7200,
+    "verify_gravity_600cell_current_unit_circle_unnormalized_sector0_adversarial.py": 14400,
     "verify_gravity_600cell_canonical_data_admissibility.py": 3600,
     "verify_gravity_600cell_canonical_data_carrier.py": 3600,
     "verify_gravity_600cell_canonical_data_projection.py": 3600,
