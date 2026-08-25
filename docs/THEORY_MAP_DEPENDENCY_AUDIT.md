@@ -1,6 +1,6 @@
 # Hard-dependency audit
 
-Date: 2026-08-23
+Date: 2026-08-24
 
 ## Purpose
 
@@ -15,7 +15,7 @@ which merely motivated, preceded, obstructed or calibrated another route is
 represented as a dotted control edge or omitted from `depends_on`.
 
 The complete machine-readable answer is the `dependency_edges` array in
-[`theory_map.json`](theory_map.json).  Every one of its `38` records now
+[`theory_map.json`](theory_map.json).  Every one of its `39` records now
 contains both:
 
 - `provides`: the object supplied by the source;
@@ -55,7 +55,9 @@ constructs the remaining full noncommuting recurrence.
 The original audit retained `35` previously declared arrows and introduced
 the two correct direct-action replacements.  The later `H_3` route split
 replaced one broad hard edge with two narrower, concrete inputs, giving `38`
-hard dependencies in the current graph.  Their
+hard dependencies at that stage.  The later full-QEP subroute adds one hard
+input from `NH-SECOND-TANGENT`, giving `39` in the current graph.  Its result
+points to the broader `P-WAVES` gate only as a dotted obstruction.  Their
 missing objects fall into the following explicit classes:
 
 | Class | Hard object which would be absent |
@@ -83,15 +85,22 @@ The bounded `P-H3-JACOBI-INTERTWINING` subroute has exactly two hard inputs:
 2. `P-INTRINSIC-CURVATURE-CARRIER` supplies the intrinsic spatial operator
    and the common global-scale quotient.
 
-That subroute is now a bounded no-go.  The broader active `P-WAVES` route has
-one current hard input, `NH-SECOND-TANGENT`, because it supplies the complete
+That subroute is now a bounded no-go.  The separate
+`P-FULL-QEP-NONEXPANSION` subroute has one hard input,
+`NH-SECOND-TANGENT`, because it supplies the `28` complete direct quadratic
+polynomials whose universal strong-nonexpansion conjunction is tested.  Its
+`28/28` expansion result is a dotted obstruction, not a constructor of
+physical waves.  The broader active `P-WAVES` route likewise has one current
+hard input, `NH-SECOND-TANGENT`, because it supplies the complete
 noncommuting temporal recurrence and its scale lift.  Neither the failed
-`H_3` shortcut nor `P-REFINEMENT-CONSTRAINT` constructs that recurrence.
-Refinement and an independently derived spatial tensor/constraint observable
-remain necessary interpretation gates before any structural root can become
-a physical wave or continuum mode; they are not chronology prerequisites for
-the next adversarial replication of the existing finite quadratic-pencil
-diagnostic.
+`H_3` shortcut, the full-QEP no-go nor `P-REFINEMENT-CONSTRAINT` constructs a
+physical spatial wavenumber or observable carrier.  Refinement and an
+independently derived spatial tensor/constraint observable remain necessary
+interpretation gates before any structural root can become a physical wave
+or continuum mode; they are not chronology prerequisites for the completed
+finite quadratic-pencil diagnostic.  The next physical target must name the
+missing carrier and spatial operator before a unit-circle dispersion relation
+can be defined.
 
 This distinction is **STRUCTURAL governance**, not evidence that propagating
 gravitons exist.

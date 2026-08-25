@@ -120,7 +120,7 @@ check(
     "schema and authority are frozen",
     data.get("schema_version") == 2
     and data.get("authority") == "docs/THEORY_MAP.md"
-    and data.get("updated") == "2026-08-23",
+    and data.get("updated") == "2026-08-24",
 )
 
 check(
@@ -296,7 +296,7 @@ check(
 check(
     "the human dependency audit records the missing-object rule and all corrected chronology/control edges",
     "What concrete object in the target becomes impossible to define" in dependency_audit
-    and "`38` records" in dependency_audit
+    and "`39` records" in dependency_audit
     and "H-EXTENDIBILITY -> H-UNIVERSAL-LIMIT" in dependency_audit
     and "P-CONSTRAINT-QUOTIENT -> P-REFINEMENT-CONSTRAINT" in dependency_audit
     and "R-FRIEDMANN -> P-CONTINUUM-LIMIT" in dependency_audit,

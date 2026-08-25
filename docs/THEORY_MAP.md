@@ -1,6 +1,6 @@
 # Authoritative theory map
 
-Updated: 2026-08-23
+Updated: 2026-08-24
 
 This is the navigation and duplication-control map for the active public
 600-cell Regge programme.  It is not a promotional summary.  Every route has
@@ -81,7 +81,8 @@ flowchart TB
         NS["P-ACTION-SHAPE-RECURRENCE<br/>literal shape split mixes: bounded no-go"]
         NC["P-INTRINSIC-CURVATURE-CARRIER<br/>only global scale removed: bounded no-go"]
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
-        N7["P-WAVES<br/>ACTIVE: full noncommuting recurrence"]
+        NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
+        N7["P-WAVES<br/>ACTIVE: physical carrier + dispersion"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -123,6 +124,8 @@ flowchart TB
     N5 --> NC
     N5 --> NH3
     NC --> NH3
+    N5 --> NQ
+    NQ -. frozen-expansion no-go .-> N7
     NH3 -. simultaneous-mode no-go .-> N7
     NL -. comparator no-go .-> N7
     NS -. shape-carrier no-go .-> N7
@@ -160,7 +163,7 @@ flowchart TB
 
     class F0,F1 foundation;
     class H1,H4,H5,N1,N2,N4,N5 accepted;
-    class H2,H3,H7,N3,N6,NL,NS,NC,NH3,S1 noGo;
+    class H2,H3,H7,N3,N6,NL,NS,NC,NH3,NQ,S1 noGo;
     class H6,H8,N6R,N8,D0,CL,S3 open;
     class S2 blocked;
     class N7 active;
@@ -204,7 +207,8 @@ purple node is the only active calculation.
 | `P-ACTION-SHAPE-RECURRENCE` | DERIVED | BOUNDED_NO_GO | The literal `H_M`-orthogonal conformal/shape split is not dynamically invariant; an oblique replication resolves mixing in 32/56 complete cells | [shape-recurrence no-go](gravity/gravity_600cell_finite_height_shape_recurrence_result.md) |
 | `P-INTRINSIC-CURVATURE-CARRIER` | DERIVED | BOUNDED_NO_GO | The complete raw deficit response has exact rank 719 with only the global-scale kernel; the intrinsic Regge Hessian has rank 720, so neither selects a nontrivial local carrier | [intrinsic-curvature result](gravity/gravity_600cell_current_intrinsic_curvature_carrier_result.md) |
 | `P-H3-JACOBI-INTERTWINING` | DERIVED | BOUNDED_NO_GO | Complete simultaneous diagonalization of the current recurrence by intrinsic `H_3` is false; the two independent routes have 24 common resolved-mixing cells | [intertwining result](gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md) |
-| `P-WAVES` | OPEN | ACTIVE_GATE | The full current Jacobi recurrence remains canonical on the exact 719-dimensional scale quotient, but is a noncommuting matrix problem with no physical spatial-frequency or tensor/constraint carrier | [current Jacobi](gravity/gravity_600cell_finite_height_jacobi_result.md); [intertwining no-go](gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md) |
+| `P-FULL-QEP-NONEXPANSION` | DERIVED | BOUNDED_NO_GO | The direct quadratic-polynomial route resolves roots outside `|z|=23/20` in all 28 mandatory cells; universal frozen strong nonexpansion is false | [full-QEP result](gravity/gravity_600cell_current_full_qep_replication_result.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | The temporal recurrence is canonical but has schedule-stable expanding roots; no physical carrier, spatial `k`, unit-circle dispersion or polarization count is derived | [current Jacobi](gravity/gravity_600cell_finite_height_jacobi_result.md); [full-QEP no-go](gravity/gravity_600cell_current_full_qep_replication_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -225,6 +229,7 @@ purple node is the only active calculation.
 | `P-ACTION-SHAPE-RECURRENCE` | The literal unsigned vertex-conformal image and its `H_M`-orthogonal complement form an autonomous current recurrence after compression | A different carrier selected before spectrum inspection by an action-derived curvature observable, exact physical constraint/observable construction, oriented-cochain dictionary or controlled refined limit |
 | `P-INTRINSIC-CURVATURE-CARRIER` | The kernel or image of the complete raw-deficit response or intrinsic Regge Hessian selects a nontrivial local physical carrier beyond global scale | An independently selected exact constraint/observable carrier, oriented tensor/cochain dictionary, separately motivated dual geometry or controlled refined limit |
 | `P-H3-JACOBI-INTERTWINING` | Intrinsic `H_3` eigenspaces simultaneously diagonalize every mandatory current `Gamma/Omega` block on the exact scale quotient | An independently selected physical tensor/constraint carrier or different spatial operator, a full noncommuting pencil analysis, or a coherent refinement limit with a new exact intertwiner; selecting favorable cells does not reopen it |
+| `P-FULL-QEP-NONEXPANSION` | Every root of every mandatory frozen current recurrence cell lies inside `|z|<23/20` | A different on-shell background, physical gauge-invariant/tensor observable carrier, later-slab nonautonomous product or controlled refinement limit; repeating this frozen census does not reopen it |
 
 ## Current decision path
 
@@ -294,18 +299,24 @@ so the universal all-cells-commute conjunction is false.  The two inherited
 open cells cannot restore a universal conjunction after other mandatory
 cells exclude zero by both methods.
 
-`P-WAVES` remains active but no longer depends on the failed `H_3` shortcut.
-The blind shape-carrier run already retained a full-coordinate companion
-diagnostic (`72` expanding-resolved, `572` open and `2236` unit-consistent
-direct roots), but its enclosing route was `CONTROL_FAILED` for a separate
-invariance-envelope disagreement and those roots were never independently
-replicated.  The next test is therefore a target-disclosed, mechanically
-different direct quadratic-polynomial count on the exact scale quotient, not
-another companion census.  It can classify local temporal root-modulus
-stability without selecting favorable `H_3` eigenspaces.  It still cannot
-supply a spatial frequency, wave speed or graviton label; those require an
-independently derived physical tensor/constraint observable carrier and
-refinement stability.
+The full noncommuting quadratic recurrence has now been replicated directly.
+The target-disclosed generalized-Schur/contour route returned `12/12` and
+classified all `28/28` mandatory cells as `STRONG_EXPANSION_RESOLVED` outside
+`|z|=23/20`.  Counts are identical across schedules: `2400/472` direct roots
+inside/outside and `4792/960` after irrep weighting.  The minimum positive
+contour lower bound is `1.57e-4` and the maximum QEP residual is `1.81e-15`.
+This closes universal frozen strong nonexpansion, not physical stability.
+
+`P-WAVES` remains active but depends hard only on the accepted two-step
+response which supplies its temporal polynomial.  The failed `H_3` shortcut
+and full-QEP expansion result are dotted obstructions, not constructors.  The
+next physical target must first derive a physical constraint quotient or
+gauge-invariant tensor/curvature observable carrier and an action-selected
+spatial operator on that same carrier.  Only then are spatial `k`,
+unit-circle roots, long-wavelength `omega(k)`, polarization multiplicity and
+a candidate lattice speed definable.  A later-slab cocycle may independently
+test persistence of the frozen expanding roots, but cannot by itself supply a
+graviton or dispersion law.
 
 `P-G-PLANCK` is now explicitly `BLOCKED_GATE`, not merely an ordinary open
 descendant.  `S-SCALE-NOGO` proves that the present classical theory supplies
@@ -323,10 +334,10 @@ limit now depends directly on the action rather than branch-B extendibility;
 refined constraint restoration depends on the action and nested carrier,
 while the coarse no-go is only a comparator; and the finite homogeneous
 Friedmann trend is a dotted pattern control rather than a constructor of a
-local continuum limit.  The new `H_3` result is represented by its own
-bounded-no-go subroute: its two genuine inputs remain solid, while its edge
-to `P-WAVES` is dotted because an obstruction does not construct the full
-noncommuting recurrence.
+local continuum limit.  The `H_3` and full-QEP results are represented by
+their own bounded-no-go subroutes: their genuine temporal/spatial inputs
+remain solid, while both edges to `P-WAVES` are dotted because obstructions do
+not construct the missing physical carrier or dispersion relation.
 
 The earlier edge audit also removed two chronology arrows.  Failure of the
 tested local selectors is a firewall, not the object that generates branch-B

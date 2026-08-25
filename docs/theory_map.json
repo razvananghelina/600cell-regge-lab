@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-08-23",
+  "updated": "2026-08-24",
   "authority": "docs/THEORY_MAP.md",
   "active_gate": "P-WAVES",
   "status_labels": [
@@ -45,6 +45,7 @@
     {"source": "NH-SECOND-TANGENT", "target": "P-CONSTRAINT-QUOTIENT", "provides": "the two complete pre-Legendre systems and their regular local canonical maps", "target_undefined_without": "the pre/post Legendre kernels and local image codimensions defining the quotient test would be absent"},
     {"source": "F-ACTION", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the variational action whose matched K600, K0 and K1 Hessians and pseudo-constraint singular values must be compared", "target_undefined_without": "constraint restoration would have no cross-level Hessian or Legendre operator to test"},
     {"source": "CTRL-NESTED-TANGENTIAL-CARRIER", "target": "P-REFINEMENT-CONSTRAINT", "provides": "the canonical complete K600-to-K0-to-K1 tangential configuration chain, including exact source left inverses and the full K0-to-K1 prolongation", "target_undefined_without": "cross-level constraint directions would have no canonical common configuration carrier"},
+    {"source": "NH-SECOND-TANGENT", "target": "P-FULL-QEP-NONEXPANSION", "provides": "the complete current Gamma and Omega blocks whose direct quadratic matrix polynomials are counted on the exact scale quotient", "target_undefined_without": "the 28 frozen recurrence polynomials and their strong-nonexpansion conjunction would not be defined"},
     {"source": "NH-SECOND-TANGENT", "target": "P-WAVES", "provides": "two consecutive regular current-branch tangent maps and their exact scale lift, from which the complete current three-slice Jacobi recurrence is derived without fitting", "target_undefined_without": "the full quadratic temporal recurrence and its canonical global-scale quotient would be absent"},
     {"source": "F-CARRIER", "target": "P-EDGE-LINE-LAPLACIAN", "provides": "the exact 120-vertex, 720-edge incidence graph whose ordinary edge line-Laplacian is audited", "target_undefined_without": "the comparator graph and its unsigned incidence complement would not be defined"},
     {"source": "F-CARRIER", "target": "P-ACTION-SHAPE-RECURRENCE", "provides": "the literal unsigned vertex-edge incidence whose conformal image defines the tested complement", "target_undefined_without": "the tested conformal image and shape complement would not be defined"},
@@ -816,18 +817,55 @@
       "reopen_condition": "An independently selected exact constraint/observable carrier, oriented tensor/cochain dictionary, declared dual geometry with separate motivation, or controlled refined limit."
     },
     {
+      "id": "P-FULL-QEP-NONEXPANSION",
+      "title": "Full current QEP strong-nonexpansion test",
+      "branch": "physics-gates",
+      "status": "DERIVED",
+      "route_state": "BOUNDED_NO_GO",
+      "claim": "Universal frozen local strong nonexpansion is false: the mechanically different direct-polynomial route resolves roots outside |z|=23/20 in all 28 schedule/sector cells, with schedule-identical counts.",
+      "scope": "The fixed current branch-B first-two-slab recurrence, four staircase schedules, seven complete minimal sectors, exact quotient by only global scale and the preregistered radius 23/20. It does not classify a later-slab cocycle, a physical constraint/tensor carrier, unit-circle dispersion, polarization or continuum stability.",
+      "hypotheses": [
+        "NH-SECOND-TANGENT",
+        "the exact 359-direct/719-weighted global-scale quotient",
+        "the direct polynomial Q(z)=(I+Gamma)z^2+(-2I+Omega)z+(I-Gamma)",
+        "all four schedules and seven sectors with no post-result deletion",
+        "the target-disclosed fixed radius 23/20 and frozen error bounds"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_600cell_current_full_qep_replication_prior_art.md",
+        "docs/gravity/gravity_600cell_current_full_qep_replication_protocol.md",
+        "docs/gravity/gravity_600cell_current_full_qep_replication_fourth_run_failure.md",
+        "docs/gravity/gravity_600cell_current_full_qep_replication_serialization_correction_protocol.md",
+        "docs/gravity/gravity_600cell_current_full_qep_replication_execution_protocol.md",
+        "docs/gravity/gravity_600cell_current_full_qep_replication_result.md",
+        "reproducible/gravity_600cell_current_full_qep_replication.json"
+      ],
+      "depends_on": [
+        "NH-SECOND-TANGENT"
+      ],
+      "search_terms": [
+        "full current QEP expansion",
+        "quadratic recurrence contour count",
+        "universal nonexpansion bounded no-go",
+        "600-cell generalized Schur roots"
+      ],
+      "kill_scope": "The conjunction that every root of every mandatory frozen current recurrence cell lies inside |z|<23/20 is false; every one of the 28 cells has independently certified outside roots.",
+      "reopen_condition": "A different on-shell background, a derived physical gauge-invariant or tensor observable carrier, the nonautonomous product over later slabs, or a controlled refinement limit. Repeating the frozen companion or contour census does not reopen it."
+    },
+    {
       "id": "P-WAVES",
       "title": "Local gravitational modes and discrete wave operator",
       "branch": "physics-gates",
       "status": "OPEN",
       "route_state": "ACTIVE_GATE",
-      "claim": "The current finite-height Jacobi recurrence is canonically defined on the exact 719-dimensional global-scale quotient, but intrinsic H3 does not simultaneously diagonalize it. The full noncommuting quadratic recurrence remains testable without selecting favorable eigenspaces; no physical spatial-frequency or tensor/constraint carrier is yet derived.",
-      "scope": "Adversarially replicate the already disclosed full-coordinate temporal quadratic-pencil diagnostic on the exact scale quotient, without an H3 eigenmode split. This is only a structural local recurrence test. A physical wave or graviton interpretation still requires an independently selected spatial tensor/constraint observable carrier and refinement stability.",
+      "claim": "The current finite-height Jacobi recurrence is canonical on the exact 719-dimensional global-scale quotient, but its frozen full QEP has certified expanding roots in every mandatory cell and intrinsic H3 does not diagonalize it. No physical spatial-frequency, gauge-invariant tensor/observable carrier, unit-circle dispersion or polarization count is yet derived.",
+      "scope": "Derive a physical constraint quotient or gauge-invariant tensor/curvature observable carrier and an action-derived spatial operator on the same carrier before pairing temporal roots with a wavenumber. Then classify unit-circle roots and long-wavelength dispersion without deleting the already certified expanding directions. Later-slab nonautonomous stability and refinement remain separate required interpretation tests.",
       "hypotheses": [
         "NH-SECOND-TANGENT",
         "the certified regular current-branch three-slice Jacobi operator",
+        "P-FULL-QEP-NONEXPANSION as a dotted obstruction rather than a constructor",
         "no deletion of resolved H3-mixing terms and no post-result invariant-subspace selection",
-        "for a physical rather than structural interpretation, an invariant observable or physical constraint carrier"
+        "for a physical rather than structural interpretation, an independently derived invariant observable or physical constraint carrier and spatial operator"
       ],
       "evidence": [
         "docs/gravity/gravity_600cell_finite_height_constraint_quotient_result.md",
@@ -841,7 +879,9 @@
         "docs/gravity/gravity_600cell_finite_height_shape_recurrence_result.md",
         "docs/gravity/gravity_600cell_current_intrinsic_curvature_carrier_result.md",
         "docs/gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md",
-        "reproducible/gravity_600cell_current_h3_jacobi_intertwining_reconciliation.json"
+        "reproducible/gravity_600cell_current_h3_jacobi_intertwining_reconciliation.json",
+        "docs/gravity/gravity_600cell_current_full_qep_replication_result.md",
+        "reproducible/gravity_600cell_current_full_qep_replication.json"
       ],
       "depends_on": [
         "NH-SECOND-TANGENT"
@@ -852,7 +892,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "Preregister a target-disclosed, mechanically different replication of the existing full-companion diagnostic: use the direct quadratic matrix polynomial, a generalized-Schur count and a contour separation bound on the exact scale quotient for all four schedules and seven sectors. Do not invert I+Gamma, reuse the primary companion classifier, use H3 eigenvectors or call any root a graviton."
+      "next_test": "First derive on one common carrier a physical constraint quotient or gauge-invariant tensor/curvature observable and an action-selected spatial operator defining k^2. Only then preregister a target-free unit-circle root census, omega(k) at long wavelength, schedule/refinement stability of its slope and physical polarization multiplicity. In parallel, a later-slab cocycle may test whether the frozen expanding roots persist, but neither raw test may be called a graviton or speed."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",

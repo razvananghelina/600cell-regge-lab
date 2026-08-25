@@ -1,6 +1,6 @@
 # Current gravity status
 
-Updated: 2026-08-23
+Updated: 2026-08-24
 
 This is the authoritative resume bookmark for the active gravity route.  Read
 `CLAUDE.md`, `docs/THEORY_MAP.md`, this file, `git status --short`, and the
@@ -124,19 +124,40 @@ Thus intrinsic `H_3` eigenspaces do not simultaneously diagonalize the
 complete current recurrence.  Deleting the resolved mixing or selecting only
 favorable sectors would be fitting.
 
-`P-WAVES` remains the only active gate, but the `H_3` no-go is now a dotted
-obstruction rather than its parent.  The earlier blind shape-carrier run
-already retained a full-coordinate companion diagnostic with `72`
-expanding-resolved, `572` open and `2236` unit-consistent direct roots.  Its
-enclosing run was `CONTROL_FAILED` for a separate invariance-envelope
-disagreement, and that root diagnostic has not been independently replicated.
-The next test is therefore a target-disclosed direct quadratic-polynomial
-replication on the exact scale quotient, using a generalized-Schur count and
-contour separation rather than the primary companion/eigenvector-condition
-classifier.  It can establish only **STRUCTURAL** local temporal stability or
-hyperbolicity.  Without an independently selected spatial tensor/constraint
-observable carrier it cannot yield a graviton, dispersion relation, effective
-speed or continuum limit.
+The full noncommuting quadratic recurrence has now been independently
+replicated without the failed `H_3` shortcut or the primary companion
+classifier:
+
+```text
+CURRENT_FULL_QEP_UNIVERSAL_NONEXPANSION_BOUNDED_NO_GO
+12/12 PASS
+28/28 STRONG_EXPANSION_RESOLVED outside |z|=23/20.
+```
+
+All four schedules have identical sector counts.  Across the complete census
+there are `2400/472` direct roots inside/outside the fixed circle and
+`4792/960` after irrep weighting.  The weakest positive contour lower bound
+is `1.5730981104803725e-4`, the maximum QEP residual is
+`1.8055956329714130e-15`, and all direct/scaled/reversed/unitary Schur and
+winding counts agree.  Artifact SHA-256:
+
+```text
+2008d88e6aab510cf9c60aeddefd298340ca392b3651851b64fbf4adf1fb448d
+```
+
+**DERIVED BOUNDED NO-GO:** universal frozen strong nonexpansion is false on
+the exact global-scale quotient.  This is still only a **STRUCTURAL** local
+temporal result.  It does not prove a physical instability, ghost, graviton,
+Lyapunov exponent, unit-circle dispersion or speed.
+
+`P-WAVES` remains the only active gate.  Its next physical test must first
+derive a physical constraint quotient or gauge-invariant tensor/curvature
+observable carrier and an action-selected spatial operator on the same
+carrier.  Only then can roots be paired with a spatial `k`, tested on the unit
+circle, organized into a long-wavelength `omega(k)` relation and counted by
+physical polarization.  A later-slab cocycle is an independent test of
+whether the frozen expanding roots persist, not a substitute for the missing
+spatial carrier.
 
 The targeted exact/control verifier returned
 
@@ -227,10 +248,11 @@ it or present it as convergence.
 
 The spatial/wave diagnostic is not logically serialized behind the
 refinement calculation.  The intrinsic-`H_3` intertwining shortcut is now a
-bounded no-go, while the full current noncommuting recurrence can still be
-attacked directly from the accepted two-step response.  Without a physical
+bounded no-go, and the independent full-QEP route has now closed universal
+frozen strong nonexpansion.  Both were attacked directly from the accepted
+two-step response without waiting for refinement.  Without a physical
 constraint carrier, spatial tensor observable or refinement-stable
-dictionary, any recurrence-root classification remains only **STRUCTURAL**
+dictionary, their recurrence-root classification remains only **STRUCTURAL**
 and cannot be called a graviton or physical dispersion law.
 
 A systematic arrow audit now distinguishes hard dependencies from work
@@ -238,11 +260,12 @@ chronology.  Every solid edge in `docs/theory_map.json` names the concrete
 object supplied by its source and the target object which becomes undefined
 without it; the registered map verifier requires an exact one-to-one match
 between that ledger and `depends_on`.  Dotted edges are
-controls, obstructions or interpretation gates only.  The `H_3` bounded
-no-go therefore points to `P-WAVES` with a dotted edge: it constrains but does
-not construct the next full-pencil calculation.  That calculation can run
-from the accepted two-step response in parallel with refinement, while its
-graviton interpretation still needs an invariant physical carrier.
+controls, obstructions or interpretation gates only.  The `H_3` and full-QEP
+bounded no-gos therefore point to `P-WAVES` with dotted edges: they constrain
+but do not construct the missing physical carrier or dispersion relation.
+That carrier can be attacked at the fixed level in parallel with refinement,
+while its graviton interpretation still requires unit-circle dispersion,
+polarization and refinement controls.
 
 `P-G-PLANCK` is explicitly **BLOCKED**, not merely open.  No existing node
 supplies the non-fitted dimensional and quantum normalization required by the
