@@ -121,6 +121,25 @@ def json_native(value: object) -> object:
     return value
 
 
+def compact_synthetic_contour(contour: dict[str, object]) -> dict[str, object]:
+    """Bound artifact size without changing any synthetic-control decision."""
+    result = dict(contour)
+    intervals = list(result.get("open_intervals", []))
+    if len(intervals) <= 16:
+        return result
+    canonical = json.dumps(
+        json_native(intervals), separators=(",", ":"), sort_keys=True
+    ).encode()
+    result["open_intervals"] = {
+        "stored_completely": False,
+        "count": len(intervals),
+        "sha256": hashlib.sha256(canonical).hexdigest(),
+        "first_eight": intervals[:8],
+        "last_eight": intervals[-8:],
+    }
+    return result
+
+
 def load_named_functions(path: Path, names: set[str]) -> None:
     tree = ast.parse(path.read_text(), filename=str(path))
     selected = [
@@ -735,10 +754,10 @@ artifact = {
     },
     "schedule_disagreements": schedule_disagreements,
     "synthetic_controls": {
-        "exact_unit": {"contour": unit_contour, "count": unit_count},
-        "hyperbolic": {"contour": hyper_contour, "count": hyper_count},
-        "resolved_near_unit": {"contour": near_contour, "count": near_count},
-        "coefficient_overlap": {"contour": overlap_contour, "count": overlap_count},
+        "exact_unit": {"contour": compact_synthetic_contour(unit_contour), "count": unit_count},
+        "hyperbolic": {"contour": compact_synthetic_contour(hyper_contour), "count": hyper_count},
+        "resolved_near_unit": {"contour": compact_synthetic_contour(near_contour), "count": near_count},
+        "coefficient_overlap": {"contour": compact_synthetic_contour(overlap_contour), "count": overlap_count},
         "sign_change_detected": sign_detected,
     },
     "curvature_implication": {
