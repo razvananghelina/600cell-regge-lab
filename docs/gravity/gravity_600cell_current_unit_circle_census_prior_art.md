@@ -127,6 +127,14 @@ the removed global-scale direction or an intrinsic-curvature-null direction.
    recurrence gives a bounded oscillatory solution and a dimensionless phase
    per step.  This elementary statement does not turn the present frozen
    recurrence on an evolving background into an infinite-time evolution.
+6. Continuum tensor modes on an expanding FLRW background are not generally
+   undamped in the raw metric amplitude.  The standard equation contains a
+   Hubble-friction term, while a scale-factor-rescaled canonical variable has
+   a different oscillator equation.  See Brandenberger, Feldman and Mukhanov,
+   [*Classical and Quantum Theory of Perturbations in Inflationary Universe
+   Models*](https://arxiv.org/abs/astro-ph/9307016).  Therefore unit modulus
+   is not a necessary condition for a cosmological gravitational wave before
+   the corresponding discrete canonical normalization has been derived.
 
 ### CONTROL
 
@@ -177,8 +185,11 @@ be a graviton, a propagating tensor polarization, a long-time stable mode or
 evidence for a limiting speed.
 
 A complete absence of exact or unresolved unit roots would be a bounded
-negative for oscillatory solutions of this one frozen coarse QEP.  It would
-not close later-slab nonautonomous products, refinement, a different on-shell
+negative only for **undamped periodic solutions in the present raw quotient
+coordinate of this one frozen coarse QEP**.  Because cosmological tensor
+amplitudes can carry expansion friction, it would not by itself exclude
+physical waves.  It also would not close a derived canonical rescaling,
+later-slab nonautonomous products, refinement, a different on-shell
 background or a perfect-action limit.
 
 Only after a spatial operator and physical tensor/observable classification
