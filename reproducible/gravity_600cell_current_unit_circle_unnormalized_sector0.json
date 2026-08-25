@@ -1,0 +1,457 @@
+{
+  "classification": {
+    "canonical_tensor_rescaling": "OPEN / NOT COMPUTED",
+    "cosmological_gravitational_waves": "NOT_REFUTED_OR_DERIVED",
+    "exact_raw_q_unit_circle": "BOUNDED_NO_GO_PENDING_ADVERSARIAL_REPLICATION",
+    "external_novelty": "OPEN",
+    "physical_polarizations": "OPEN / NOT COMPUTED",
+    "spatial_dispersion_or_speed": "OPEN / NOT COMPUTED"
+  },
+  "input_sha256": {
+    "first_json": "7c9ea01f12394f274d294c0ac5347adf76e6fd9570de50e355b325107a8b0869",
+    "first_source": "4bd7818c68389dab38ce2b58927cc87108369a348ad54b22e47e46686c65316d",
+    "jacobi_json": "3e77999dc310af798941c9afef4723c9f482758c558f05015d48d2b9f62d6036",
+    "jacobi_npz": "64274ee5b504dfb8aabf83e75b59d5bd8a9e4629179c99804f5bc3fc7c92c29a",
+    "jacobi_source": "c24d8a467df583d059516d6a88363d123f37dc254108ce18975682724cd68290",
+    "prior_art": "8999077c5420a91f45f01242a82f234d31ffcbfa1a21692f831292201f4f5ba2",
+    "protocol": "bf84841112e5dc07a7586aa2f598ec234c3476602a7dce7ea41b57beb1759f2d"
+  },
+  "outcome": "CURRENT_QEP_UNNORMALIZED_SECTOR0_CERTIFIED_EMPTY",
+  "passed": 12,
+  "prior_art_commit": "8b75b34",
+  "protocol_commit": "97efedd",
+  "records": [
+    {
+      "assembly_floors": {
+        "A0": "1.99840144432528177e-11",
+        "A1": "3.99680288865056355e-11",
+        "A2": "1.99840144432528177e-11"
+      },
+      "contour": {
+        "coefficient_error": "1.08518825617600131e-07",
+        "evaluations": 1548,
+        "initial_intervals": 256,
+        "label": "CIRCLE_NONSINGULAR_CERTIFIED",
+        "maximum_depth_allowed": 36,
+        "maximum_depth_seen": 7,
+        "minimum_positive_lower_bound": "7.63191489851494265e-07",
+        "minimum_sample_singular": "3.68613470539228095e-05",
+        "norms": [
+          "6.82555149079073914e-02",
+          "1.48872357789247733e-01",
+          "7.60646048204699360e-02"
+        ],
+        "numerical_error": "7.99360577730112709e-11",
+        "open_component_count": 0,
+        "open_components": [],
+        "open_leaf_count": 0,
+        "resolved_leaf_intervals": 902
+      },
+      "count": {
+        "direct_qz_counts": [
+          31,
+          31,
+          31,
+          31
+        ],
+        "inside_count": 31,
+        "label": "COUNT_CERTIFIED",
+        "maximum_relative_residual": "7.22650646726302244e-15",
+        "minimum_beta": "8.23113915302964121e-03",
+        "outside_count": 149,
+        "scaled_by_seven_qz_counts": [
+          31,
+          31,
+          31,
+          31
+        ],
+        "winding": [
+          {
+            "count": 31,
+            "grid_size": 4096,
+            "integer_error": 0.0,
+            "maximum_phase_step": 1.1155578430646667,
+            "nonsingular": true,
+            "raw": 31.0
+          },
+          {
+            "count": 31,
+            "grid_size": 8192,
+            "integer_error": 0.0,
+            "maximum_phase_step": 0.5577929477644012,
+            "nonsingular": true,
+            "raw": 31.0
+          }
+        ]
+      },
+      "equivalence": {
+        "bounds": {
+          "A0": "2.11797730019887584e-05",
+          "A1": "3.13633672919240455e-05",
+          "A2": "2.11797730019887584e-05"
+        },
+        "midpoint_inside_count": 31,
+        "normalized_unnormalized_midpoint_qz_count_agrees": true,
+        "residuals": {
+          "A0": "6.45577491722565536e-17",
+          "A1": "1.29381024122325517e-16",
+          "A2": "5.78961154014119687e-17"
+        },
+        "upstream_ball_identities_contain_zero": true
+      },
+      "errors": {
+        "A0": "2.70864623466053594e-08",
+        "A1": "5.43459009243894193e-08",
+        "A2": "2.70864623466053594e-08"
+      },
+      "pair": "even_even",
+      "position_dimension": 90,
+      "sector_index": 0
+    },
+    {
+      "assembly_floors": {
+        "A0": "1.99840144432528177e-11",
+        "A1": "3.99680288865056355e-11",
+        "A2": "1.99840144432528177e-11"
+      },
+      "contour": {
+        "coefficient_error": "1.08518825617882961e-07",
+        "evaluations": 1548,
+        "initial_intervals": 256,
+        "label": "CIRCLE_NONSINGULAR_CERTIFIED",
+        "maximum_depth_allowed": 36,
+        "maximum_depth_seen": 7,
+        "minimum_positive_lower_bound": "7.63191489851211356e-07",
+        "minimum_sample_singular": "3.68613470539228095e-05",
+        "norms": [
+          "6.82555149079073914e-02",
+          "1.48872357789247733e-01",
+          "7.60646048204699360e-02"
+        ],
+        "numerical_error": "7.99360577730112709e-11",
+        "open_component_count": 0,
+        "open_components": [],
+        "open_leaf_count": 0,
+        "resolved_leaf_intervals": 902
+      },
+      "count": {
+        "direct_qz_counts": [
+          31,
+          31,
+          31,
+          31
+        ],
+        "inside_count": 31,
+        "label": "COUNT_CERTIFIED",
+        "maximum_relative_residual": "7.22650646726302244e-15",
+        "minimum_beta": "8.23113915302964121e-03",
+        "outside_count": 149,
+        "scaled_by_seven_qz_counts": [
+          31,
+          31,
+          31,
+          31
+        ],
+        "winding": [
+          {
+            "count": 31,
+            "grid_size": 4096,
+            "integer_error": 0.0,
+            "maximum_phase_step": 1.1155578430646667,
+            "nonsingular": true,
+            "raw": 31.0
+          },
+          {
+            "count": 31,
+            "grid_size": 8192,
+            "integer_error": 0.0,
+            "maximum_phase_step": 0.5577929477644012,
+            "nonsingular": true,
+            "raw": 31.0
+          }
+        ]
+      },
+      "equivalence": {
+        "bounds": {
+          "A0": "2.11797730019833611e-05",
+          "A1": "3.13633672921110771e-05",
+          "A2": "2.11797730019833611e-05"
+        },
+        "midpoint_inside_count": 31,
+        "normalized_unnormalized_midpoint_qz_count_agrees": true,
+        "residuals": {
+          "A0": "6.45577491722565536e-17",
+          "A1": "1.29381024122325517e-16",
+          "A2": "5.78961154014119687e-17"
+        },
+        "upstream_ball_identities_contain_zero": true
+      },
+      "errors": {
+        "A0": "2.70864623466725761e-08",
+        "A1": "5.43459009245378089e-08",
+        "A2": "2.70864623466725761e-08"
+      },
+      "pair": "even_odd",
+      "position_dimension": 90,
+      "sector_index": 0
+    },
+    {
+      "assembly_floors": {
+        "A0": "1.99840144432528177e-11",
+        "A1": "3.99680288865056355e-11",
+        "A2": "1.99840144432528177e-11"
+      },
+      "contour": {
+        "coefficient_error": "1.08518825617658987e-07",
+        "evaluations": 1548,
+        "initial_intervals": 256,
+        "label": "CIRCLE_NONSINGULAR_CERTIFIED",
+        "maximum_depth_allowed": 36,
+        "maximum_depth_seen": 7,
+        "minimum_positive_lower_bound": "7.63191489851435396e-07",
+        "minimum_sample_singular": "3.68613470539228095e-05",
+        "norms": [
+          "6.82555149079073914e-02",
+          "1.48872357789247733e-01",
+          "7.60646048204699360e-02"
+        ],
+        "numerical_error": "7.99360577730112709e-11",
+        "open_component_count": 0,
+        "open_components": [],
+        "open_leaf_count": 0,
+        "resolved_leaf_intervals": 902
+      },
+      "count": {
+        "direct_qz_counts": [
+          31,
+          31,
+          31,
+          31
+        ],
+        "inside_count": 31,
+        "label": "COUNT_CERTIFIED",
+        "maximum_relative_residual": "7.22650646726302244e-15",
+        "minimum_beta": "8.23113915302964121e-03",
+        "outside_count": 149,
+        "scaled_by_seven_qz_counts": [
+          31,
+          31,
+          31,
+          31
+        ],
+        "winding": [
+          {
+            "count": 31,
+            "grid_size": 4096,
+            "integer_error": 0.0,
+            "maximum_phase_step": 1.1155578430646667,
+            "nonsingular": true,
+            "raw": 31.0
+          },
+          {
+            "count": 31,
+            "grid_size": 8192,
+            "integer_error": 0.0,
+            "maximum_phase_step": 0.5577929477644012,
+            "nonsingular": true,
+            "raw": 31.0
+          }
+        ]
+      },
+      "equivalence": {
+        "bounds": {
+          "A0": "2.11797730019990684e-05",
+          "A1": "3.13633672919760804e-05",
+          "A2": "2.11797730019990684e-05"
+        },
+        "midpoint_inside_count": 31,
+        "normalized_unnormalized_midpoint_qz_count_agrees": true,
+        "residuals": {
+          "A0": "6.45577491722565536e-17",
+          "A1": "1.29381024122325517e-16",
+          "A2": "5.78961154014119687e-17"
+        },
+        "upstream_ball_identities_contain_zero": true
+      },
+      "errors": {
+        "A0": "2.70864623466753224e-08",
+        "A1": "5.43459009243083291e-08",
+        "A2": "2.70864623466753224e-08"
+      },
+      "pair": "odd_even",
+      "position_dimension": 90,
+      "sector_index": 0
+    },
+    {
+      "assembly_floors": {
+        "A0": "1.99840144432528177e-11",
+        "A1": "3.99680288865056355e-11",
+        "A2": "1.99840144432528177e-11"
+      },
+      "contour": {
+        "coefficient_error": "1.08518825617943405e-07",
+        "evaluations": 1548,
+        "initial_intervals": 256,
+        "label": "CIRCLE_NONSINGULAR_CERTIFIED",
+        "maximum_depth_allowed": 36,
+        "maximum_depth_seen": 7,
+        "minimum_positive_lower_bound": "7.63191489851150899e-07",
+        "minimum_sample_singular": "3.68613470539228095e-05",
+        "norms": [
+          "6.82555149079073914e-02",
+          "1.48872357789247733e-01",
+          "7.60646048204699360e-02"
+        ],
+        "numerical_error": "7.99360577730112709e-11",
+        "open_component_count": 0,
+        "open_components": [],
+        "open_leaf_count": 0,
+        "resolved_leaf_intervals": 902
+      },
+      "count": {
+        "direct_qz_counts": [
+          31,
+          31,
+          31,
+          31
+        ],
+        "inside_count": 31,
+        "label": "COUNT_CERTIFIED",
+        "maximum_relative_residual": "7.22650646726302244e-15",
+        "minimum_beta": "8.23113915302964121e-03",
+        "outside_count": 149,
+        "scaled_by_seven_qz_counts": [
+          31,
+          31,
+          31,
+          31
+        ],
+        "winding": [
+          {
+            "count": 31,
+            "grid_size": 4096,
+            "integer_error": 0.0,
+            "maximum_phase_step": 1.1155578430646667,
+            "nonsingular": true,
+            "raw": 31.0
+          },
+          {
+            "count": 31,
+            "grid_size": 8192,
+            "integer_error": 0.0,
+            "maximum_phase_step": 0.5577929477644012,
+            "nonsingular": true,
+            "raw": 31.0
+          }
+        ]
+      },
+      "equivalence": {
+        "bounds": {
+          "A0": "2.11797730019883077e-05",
+          "A1": "3.13633672918581396e-05",
+          "A2": "2.11797730019883077e-05"
+        },
+        "midpoint_inside_count": 31,
+        "normalized_unnormalized_midpoint_qz_count_agrees": true,
+        "residuals": {
+          "A0": "6.45577491722565536e-17",
+          "A1": "1.29381024122325517e-16",
+          "A2": "5.78961154014119687e-17"
+        },
+        "upstream_ball_identities_contain_zero": true
+      },
+      "errors": {
+        "A0": "2.70864623467425424e-08",
+        "A1": "5.43459009244583201e-08",
+        "A2": "2.70864623467425424e-08"
+      },
+      "pair": "odd_odd",
+      "position_dimension": 90,
+      "sector_index": 0
+    }
+  ],
+  "summary": {
+    "certified_empty_cells": 4,
+    "inside_count_per_cell": 31,
+    "mandatory_cells": 4,
+    "minimum_positive_contour_lower_bound": "7.63191489851150899e-07",
+    "open_cells": 0,
+    "other_24_cells_reevaluated": false,
+    "outside_count_per_cell": 149,
+    "total_scientific_svd_evaluations": 6192
+  },
+  "synthetic_controls": {
+    "coefficient_overlap": {
+      "contour_label": "CIRCLE_OPEN",
+      "count_label": "COUNT_NOT_LICENSED"
+    },
+    "exact_unit": {
+      "contour_label": "CIRCLE_OPEN",
+      "count_label": "COUNT_NOT_LICENSED"
+    },
+    "hyperbolic": {
+      "contour_label": "CIRCLE_NONSINGULAR_CERTIFIED",
+      "count": {
+        "direct_qz_counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "inside_count": 1,
+        "label": "COUNT_CERTIFIED",
+        "maximum_relative_residual": "3.87546881808182619e-16",
+        "minimum_beta": "1.00000000000000000e+00",
+        "outside_count": 1,
+        "scaled_by_seven_qz_counts": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "winding": [
+          {
+            "count": 1,
+            "grid_size": 4096,
+            "integer_error": 0.0,
+            "maximum_phase_step": 0.0015339807878862466,
+            "nonsingular": true,
+            "raw": 1.0
+          },
+          {
+            "count": 1,
+            "grid_size": 8192,
+            "integer_error": 0.0,
+            "maximum_phase_step": 0.0007669903939437894,
+            "nonsingular": true,
+            "raw": 1.0
+          }
+        ]
+      }
+    },
+    "left_scaling": {
+      "inflated_envelope_label": "CIRCLE_OPEN",
+      "left_inside": 2,
+      "seed_inside": 2
+    },
+    "resolved_near_unit": {
+      "contour_label": "CIRCLE_NONSINGULAR_CERTIFIED",
+      "count_label": "COUNT_CERTIFIED"
+    }
+  },
+  "target_firewall": {
+    "continuum_harmonic_loaded": false,
+    "desired_unit_count_loaded": false,
+    "mandatory_scientific_cells": 4,
+    "other_scientific_cells_reevaluated": false,
+    "particle_input_loaded": false,
+    "polarization_target_loaded": false,
+    "position_dimension": 90,
+    "previous_open_cells_disclosed": true,
+    "sector_index": 0,
+    "spatial_operator_loaded": false,
+    "speed_or_planck_loaded": false
+  },
+  "tests": 12,
+  "title": "Unnormalized current-QEP sector-0 unit-circle certificate"
+}
