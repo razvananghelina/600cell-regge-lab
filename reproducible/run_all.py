@@ -146,6 +146,7 @@ scripts = [
     "verify_gravity_centered_vertex_test.py",
     "verify_gravity_centered_vertex_test_adversarial.py",
     "verify_gravity_vertex_temporal_residual.py",
+    "verify_gravity_vertex_temporal_residual_adversarial.py",
     "verify_gravity_600cell_finite_height_asymptotic_map.py",
     "verify_gravity_600cell_finite_height_asymptotic_map_adversarial.py",
     "verify_gravity_600cell_finite_height_census.py",
