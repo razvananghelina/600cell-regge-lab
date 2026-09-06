@@ -1,0 +1,60 @@
+{
+  "acceptance": "PENDING_MECHANICALLY_DIFFERENT_CORROBORATION",
+  "checks": {
+    "a coefficient combination excludes every cubic endpoint jet": true,
+    "a nongeometric quadratic function has the same obstruction": true,
+    "both zeroth-order residuals vanish": true,
+    "complete first-order residuals have the shared jet": true,
+    "cubic_census stored resultant equals four pi squared times mass squared": true,
+    "deleting the midpoint term fails the first-order control": true,
+    "exact free-particle lapse and ordinary momentum permit every duration": true,
+    "exact_census stored resultant equals four pi squared times mass squared": true,
+    "first-order momentum slope is nonzero on the stated domain": true,
+    "frozen input gravity_600cell_generic_velocity_cubic.json": true,
+    "frozen input gravity_600cell_generic_velocity_cubic_adversarial.json": true,
+    "frozen input gravity_600cell_homothetic_frustum_action.json": true,
+    "independent residual rescalings multiply the resultant": true,
+    "overall action scaling is quadratic, not invariant": true,
+    "raw resultant invariance is rejected by a normalization attack": true,
+    "the cross-resultant is exactly the source squared over sixteen": true,
+    "the exponential endpoint convention has the identical obstruction": true,
+    "the lapse-jet momentum shift is derived, not chosen": true,
+    "the two second-order coefficients are affine with frozen slopes": true,
+    "the wrong free-particle energy sign fails away from zero velocity": true,
+    "the zero-velocity stratum is not lost by division": true,
+    "zero F second derivative gives a direct first-order obstruction": true,
+    "zero-source exclusion is essential: a static quadratic path survives": true
+  },
+  "discovery_was_blind": false,
+  "exact": {
+    "constraint_second": "-(-f0**2*f2 + f0**2*f3*v + 2*f0*f1*f2*v - 2*f0*f1*f3*v**2 + 2*f0*f2**2*v**2 - f1**2*f2*v**2 + f1**2*f3*v**3 - 2*f1*f2**2*v**3 + 8*f2**3*v*w)/(8*f2**2)",
+    "constraint_slope": "-f2*v",
+    "cross_resultant": "(-f0 + f1*v)**2/16",
+    "first_endpoint_coefficient": "(f0 - f1*v)/(2*f2)",
+    "momentum_on_lapse_jet": "(-f0 + f1*v)**2/(16*f2*v)",
+    "momentum_second": "(f0**2*f3 - 2*f0*f1*f3*v + 2*f0*f2**2*v + f1**2*f3*v**2 - 2*f1*f2**2*v**2 + 8*f2**3*w)/(16*f2**2)",
+    "momentum_slope": "f2/2",
+    "normalized_cross_resultant": "1/16",
+    "old_mass": "(-900*acos((v**2 + 2)/(2*v**2 + 6)) + 360*pi)/(pi*sqrt(v**2 + 4))",
+    "source": "f0 - f1*v"
+  },
+  "inputs": {
+    "gravity_600cell_generic_velocity_cubic.json": "1d35b46cd4db20df0af3ed3e6b5de676d69753cf5059e0eb607d1eec949b9103",
+    "gravity_600cell_generic_velocity_cubic_adversarial.json": "b5167d597a927f8b441a096c31034aa04efa435883284dc2d9bfbd3b9cb3ff0d",
+    "gravity_600cell_homothetic_frustum_action.json": "c0226a47607113930a31259d0cbee8ea33df2f7b0ba9416f9dbe5d647cede52d"
+  },
+  "limits": [
+    "A resultant is not a Hessian eigenvalue or a refinement norm.",
+    "F'' nonzero and constant nonzero source, exact leading canonical state.",
+    "No assertion that all refined carriers retain this midpoint form.",
+    "A derived momentum shift changes the discrete state and is not adopted.",
+    "Finite remote roots and physical continuum convergence are not excluded."
+  ],
+  "outcome": "MIDPOINT_OBSTRUCTION_PRIMARY_CONFIRMED",
+  "passed": 23,
+  "physical_tick_or_waves_derived": false,
+  "prior_art_commit": "b6cd5ea",
+  "protocol_commit": "02ad347",
+  "refinement_computed": false,
+  "total": 23
+}
