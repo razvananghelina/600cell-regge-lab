@@ -142,7 +142,13 @@ for digits in (80, 120):
     p0 = dfn(v)/2
     state_mass, state_p, global_length = mass0, p0, mp.mpf(1)
     radius_mp = mp.root(mp.sqrt(5000)/(2*mp.pi**2), 3)
-    mu0_mp = fn(0)/(8*mp.pi)
+    mu0_mp = fn(mp.mpf(0))/(8*mp.pi)
+    integer_input_mu0 = fn(0)/(8*mp.pi)
+    exact_mu0 = 90*(2*mp.pi-5*mp.acos(mp.mpf(1)/3))/mp.pi
+    exact_input_control = bool(
+        abs(integer_input_mu0-mu0_mp) > mp.mpf("1e-18")
+        and abs(exact_mu0-mu0_mp) < mp.mpf("1e-60")
+    )
     beta_mp = 3*mp.pi*radius_mp/(4*mu0_mp)
     lengths = [global_length]
     slabs = []
@@ -176,6 +182,7 @@ for digits in (80, 120):
         ratios[name] = [mp.root(value, 3) for value in cubes]
     independent.append({
         "precision": digits,
+        "exact_static_input_control": exact_input_control,
         "mass_from_action": mp.nstr(mass0, 65),
         "slabs": slabs,
         "D_minimum_volume_ratios": {name: enclosure(value) for name, value in bounds.items()},
@@ -196,6 +203,9 @@ precision_agreement = all(
     for name in independent[0]["finite_Q"] for i in range(3)
 )
 check("disjoint precision reconstructions agree", precision_agreement)
+check("exact zero input fixes the independently detected binary64 leak", all(
+    row["exact_static_input_control"] for row in independent
+))
 
 # Only now read the primary result. No primary data entered the calculations.
 primary = json.loads(PRIMARY.read_text())
