@@ -1,11 +1,13 @@
 {
   "acceptance": "PENDING_DIRECT_PATH_CORROBORATION",
   "checks": {
-    "Regge concavity formula follows by exact second differentiation": false,
+    "Regge concavity formula follows by exact second differentiation": true,
     "Regge energy formula follows by exact differentiation": false,
     "a strictly positive exact integral certifies pi below 22 over 7": true,
     "all forty stored cases were retained without solving new roots": true,
+    "every scoped radical conversion has an exact polynomial and positive-factor certificate": true,
     "for nonnegative squared slope the acos argument lies from one third to below one half": true,
+    "positive radical normalization rejects a nonzero rational corruption": true,
     "positive-energy concavity makes the inherited successor slope decrease": true,
     "the all-slope interval bound makes K strictly positive for squared slope at most one": true,
     "the convex quadratic control has the opposite rate for absolute slope below one": true,
@@ -35,7 +37,29 @@
   },
   "original_reduced_solution_refuted": false,
   "outcome": "OPEN",
-  "passed": 20,
+  "passed": 23,
+  "positive_radical_ledger": {
+    "-(v**2 + 2)**2 + 4*(v**2 + 3)**2": {
+      "all_strictly_positive": true,
+      "factors": "(v**2 + 4)*(3*v**2 + 8)",
+      "polynomial_identity": true
+    },
+    "-3*v**4*(v**2 + 2)**2 + 12*v**4*(v**2 + 3)**2 - 20*v**2*(v**2 + 2)**2 + 80*v**2*(v**2 + 3)**2 - 32*(v**2 + 2)**2 + 128*(v**2 + 3)**2": {
+      "all_strictly_positive": true,
+      "factors": "(v**2 + 4)**2*(3*v**2 + 8)**2",
+      "polynomial_identity": true
+    },
+    "3*v**4 + 17*v**2 + 24": {
+      "all_strictly_positive": true,
+      "factors": "(v**2 + 3)*(3*v**2 + 8)",
+      "polynomial_identity": true
+    },
+    "8*v**2 + 24": {
+      "all_strictly_positive": true,
+      "factors": "8*(v**2 + 3)",
+      "polynomial_identity": true
+    }
+  },
   "protocol_commit": "54014c1",
   "rows": [
     {
@@ -320,5 +344,5 @@
     }
   ],
   "spatial_continuum_no_go": false,
-  "total": 22
+  "total": 24
 }
