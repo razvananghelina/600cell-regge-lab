@@ -1,16 +1,17 @@
 {
   "checks": {
-    "Euclidean interval is not the timelike particle interval": false,
+    "Euclidean interval is not the timelike particle interval": true,
     "Minkowski intervals independently distinguish axis and vertices": true,
     "angle and boost follow from Lorentzian normal contractions": true,
     "angle-based constraint is strictly decreasing in angle": true,
     "axis worldline has rest energy and no endpoint matter force": true,
     "boundary triangles and shared particle counts are correct": true,
     "central-only control is not admitted as a vertex worldline": true,
+    "exact polynomial comparison rejects altered physical identities": true,
     "explicit tetrahedron has six unit edges and centre zero": true,
     "facet conormals annihilate their six face vertices": true,
     "geometric action derivatives and manufactured central lapse controls pass": true,
-    "half-angle reconstruction gives the complete central velocity domain": false,
+    "half-angle reconstruction gives the complete central velocity domain": true,
     "independent calculation agrees with the pinned primary domain and coefficient": true,
     "normal-frame particle energy equals minus time derivative": true,
     "particle intervals reproduce the nonzero matter kinetic coefficient": true,
@@ -126,11 +127,11 @@
       "static_mu": "3.6780515862267284231149983499060899"
     }
   ],
-  "outcome": "DUST_WORLDLINE_DICTIONARY_ADVERSARIAL_OPEN",
-  "passed": 15,
+  "outcome": "DUST_WORLDLINE_DICTIONARY_GEOMETRICALLY_CORROBORATED",
+  "passed": 18,
   "provenance": {
     "primary_sha256": "53a0fef10bd3cc4ace8d0df5ea7874ff7d37b261269194e9ae74f96d1272284a",
     "protocol": "218e15a"
   },
-  "tests": 17
+  "tests": 18
 }
