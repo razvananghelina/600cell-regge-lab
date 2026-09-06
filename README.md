@@ -10,6 +10,15 @@ evidence.
 
 ## Current result
 
+**Latest framing correction:** the old obstruction to arbitrarily small
+steps is not a unique feature of the 600-cell. An arbitrary-function
+midpoint-action theorem and a separate exact tangent proof pass `23/23`
+and `40/40`. The displayed squared deficit is exactly a squared source
+in the existing state parameterization, not a refinement norm. This
+redirects the next background test to the physical initial-data dictionary;
+it does not derive a tick or justify adjusting momenta to fit a solution.
+See the [theorem, controls and next gate](docs/gravity/gravity_midpoint_obstruction_result.md).
+
 **Known-wave calibration now passes:** on a separately declared flat
 hypercubic lattice, the Regge action reproduces the complete leading
 Einstein wave operator with no fitted normalization. Exact geometry
@@ -216,14 +225,13 @@ Use the project interpreter:
 
 ```bash
 /home/razvan/science/.venv/bin/python \
-  reproducible/verify_gravity_600cell_dust_worldline_dictionary.py
+  reproducible/verify_gravity_midpoint_obstruction.py
 /home/razvan/science/.venv/bin/python \
-  reproducible/verify_gravity_600cell_dust_worldline_dictionary_adversarial.py
+  reproducible/verify_gravity_midpoint_obstruction_adversarial.py
 ```
 
-Expected summaries: primary `23/23`, independent geometry `18/18`, ending
-with `DUST_WORLDLINE_DICTIONARY_GEOMETRICALLY_CORROBORATED`. The preserved
-first adversarial failure remains in Git. No full-suite result is claimed.
+Expected summaries: primary `23/23`, independent `40/40`, ending with
+`MIDPOINT_OBSTRUCTION_TANGENT_CORROBORATED`. No full-suite result is claimed.
 
 ## Repository layout
 

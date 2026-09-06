@@ -29,6 +29,12 @@ edge or a bare chronology edge from entering the machine graph.
 
 ## Corrections found by the audit
 
+`CTRL-MIDPOINT-OBSTRUCTION` is a generic scalar action-class theorem;
+its only connections to P-WAVES and refinement are dotted interpretation
+controls. The arbitrary-F theorem does not require a 600-cell carrier.
+The 600-cell specialization is checked separately against frozen evidence.
+Adding the control leaves all 42 hard dependencies unchanged.
+
 The external `CTRL-FLAT-REGGE` calibration has no hard dependency on the
 600-cell carrier or dust background. Its independently declared flat
 geometry supplies its domain, and its dotted connection to P-WAVES is a

@@ -348,6 +348,35 @@
       ]
     },
     {
+      "id": "CTRL-MIDPOINT-OBSTRUCTION",
+      "title": "Universal midpoint fixed-state obstruction",
+      "branch": "controls",
+      "status": "DERIVED",
+      "route_state": "METHOD_CONTROL",
+      "claim": "For S=h*b*F(q)-m*h on the exact leading canonical state, the cubic resultant is m^2/16 and an exact tangent-remainder proof excludes a local positive-height continuation. The old deficit-square formula equals 4*pi^2*mu^2; it is not a unique 600-cell fingerprint or a refinement norm.",
+      "scope": "Scalar midpoint action, l0=1, constant nonzero m, real C4 F, fixed m=F(v)-v*F'(v) and p0=F'(v)/2. The local tangent proof requires F''(v)!=0. No refined action, physical initial-data dictionary or multi-slab small-height family is constructed.",
+      "hypotheses": [
+        "positive scalar endpoints and positive proper height",
+        "the stated midpoint form with no silent change of source or boundary term",
+        "exact leading canonical data fixed at every candidate height",
+        "residual normalization and endpoint momentum convention kept explicit"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_midpoint_obstruction_result.md",
+        "reproducible/gravity_midpoint_obstruction.json",
+        "reproducible/gravity_midpoint_obstruction_adversarial.json"
+      ],
+      "depends_on": [],
+      "search_terms": [
+        "midpoint fixed state obstruction",
+        "cubic resultant mass squared",
+        "deficit squared refinement heuristic",
+        "tangent remainder exact no jet",
+        "discrete continuum initial momentum offset",
+        "thickened constraint surface"
+      ]
+    },
+    {
       "id": "H-INFINITE-LIMIT",
       "title": "Convergence and infinite-duration history",
       "branch": "homogeneous",
@@ -810,7 +839,7 @@
         "vertex displacement refinement carrier",
         "perfect action gauge restoration"
       ],
-      "next_test": "Derive and preregister a level-matched on-shell background and conserved-matter normalization across K600, K0 and K1. The existing finite-level static mass mismatch must be resolved without fitting before any Hessian or constraint-scaling comparison."
+      "next_test": "Derive and preregister a level-matched on-shell background, physical initial-data dictionary and conserved-matter normalization across K600, K0 and K1. CTRL-MIDPOINT-OBSTRUCTION shows why the old scalar deficit-square formula is not a refinement norm. Resolve the finite-level static mass mismatch without fitting before any Hessian or constraint-scaling comparison."
     },
     {
       "id": "P-EDGE-LINE-LAPLACIAN",
@@ -993,7 +1022,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "The flat Einstein-symbol control is accepted at 24/24 and 31/31. Preregister and compute its finite-frequency characteristic structure at frozen x phase (3+4i)/5, with temporal phase variable; distinguish the all-frequency hyperdiagonal null from characteristic modes and check Dittrich 2105.10808 IV.B.5. Then address a justified curved background and observable dictionary. Do not resume the raw branch-B census or change matter from the bounded particle test. Physical 600-cell k, polarizations and speed remain open."
+      "next_test": "The user-requested review and CTRL-MIDPOINT-OBSTRUCTION prioritize a geometry/action-derived physical initial-data dictionary and a same-action fixed-mass small-height two-slab family. The second slab must inherit the first post-momentum without reset; a prescribed h is a resolution parameter, not a tick. Freeze a new protocol before any calculation. The accepted flat Einstein control's finite-frequency extension remains an independent pending method test, not a prerequisite for this background audit. Do not resume the raw branch-B census or infer refinement decay from the scalar resultant. Physical 600-cell k, polarizations and speed remain open."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",

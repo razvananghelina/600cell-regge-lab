@@ -10,15 +10,25 @@ alone.
 
 ## Active route
 
-**In-flight framing audit after the user-requested review:** before any
-refined lattice or finite-frequency calculation, check whether the old
-deficit-square cubic obstruction is a universal midpoint-action
-fixed-state obstruction. Gate `b6cd5ea` discloses the candidate
-`Delta=4*pi^2*mu^2`; the
-[frozen verification protocol](gravity_midpoint_obstruction_protocol.md)
-does not claim blinded discovery. No old census is rerun. P-WAVES remains
-the only active route; the formerly scheduled flat finite-frequency task
-below is deferred until this cheap interpretation audit is resolved.
+**Latest accepted review result:** the
+[midpoint fixed-state obstruction](gravity_midpoint_obstruction_result.md)
+is corroborated, primary `23/23` at `24c36b6`, independent `40/40` at
+`073ad14`. The old `Delta=4*pi^2*mu^2` belongs to an arbitrary-F midpoint
+action theorem, not a unique 600-cell fingerprint or a refinement norm.
+An exact tangent remainder supplies a second proof, and direct 80/120-digit
+frustum derivatives confirm the O(h^2) discrete momentum offset. This does
+not authorize retuning the old incoming state or prove refinement decay.
+
+**Next actual task:** gate and preregister a physical initial-data
+dictionary and a same-action fixed-M small-height two-slab family. First
+explain whether geometry and the variational boundary data supply a
+resolution-dependent discrete momentum representing fixed continuum data.
+Do not choose that correction merely to make a root exist. If h is
+prescribed, it is an external resolution parameter, not a derived tick.
+The second slab must inherit the first post-momentum and satisfy its own
+lapse equation and the junction without reset. No new second slab or
+cross-level family has been computed. P-WAVES remains the single active
+route; no full suite, refined lattice or raw branch-B census is authorized.
 
 **Latest accepted method control:**
 [flat Regge Einstein-wave calibration](gravity_flat_regge_wave_control_result.md),
@@ -29,7 +39,8 @@ tensor polarizations survive modulo gauge at nonzero null momentum. An
 extra hyperdiagonal Hessian null carries curvature and is not gauge.
 This is an external flat-lattice control, not physical 600-cell waves.
 
-**Next actual task:** preregister the exact finite-frequency characteristic
+**Independent pending method test, not the next background calculation:**
+preregister the exact finite-frequency characteristic
 reduction of this accepted Lorentzian stencil at x phase `(3+4i)/5`, y=z
 spatial phases 1, and temporal phase variable. Keep the accidental null
 separate from gauge. Inspect Dittrich arXiv:2105.10808, IV.B.5,
@@ -50,7 +61,9 @@ singular geodesic theorem or a repair of the closed-dust no-go.
 The independent flat control proposed after this particle audit is now
 completed above. The full singular-star matter problem remains open, but
 is not a dependency of that control or its finite-frequency extension.
-Do not restart homogeneous searches or the paused raw unit-circle census.
+Do not restart old fixed-leading-state homogeneous searches or the paused
+raw unit-circle census. A new matched-data family has different hypotheses
+and requires its own physical dictionary and prospective protocol.
 
 **Latest equation-level audit:** the
 [vertex/central dust dictionary](gravity_600cell_dust_worldline_dictionary_result.md)

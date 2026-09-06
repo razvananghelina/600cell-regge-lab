@@ -2,6 +2,14 @@
 
 Date: 2026-08-21
 
+**2026-09-06 interpretation audit:** the old result below is retained, but
+its compact resultant is now identified as a universal midpoint-action
+fixed-state obstruction, `Delta=4*pi^2*mu(v)^2`, not a uniquely geometric
+600-cell fingerprint. See the independently corroborated
+[arbitrary-F theorem and refinement limits](gravity_midpoint_obstruction_result.md).
+This does not reopen the original fixed-state no-jet theorem or establish
+a refined continuation.
+
 ## Provenance
 
 ```text

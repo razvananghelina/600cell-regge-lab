@@ -85,7 +85,7 @@ flowchart TB
         NC["P-INTRINSIC-CURVATURE-CARRIER<br/>only global scale removed: bounded no-go"]
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
         NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
-        N7["P-WAVES<br/>ACTIVE: known-answer tensor calibration"]
+        N7["P-WAVES<br/>ACTIVE: physical background / initial-data dictionary"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -96,7 +96,8 @@ flowchart TB
         C4["CTRL-REFINED-H4-CONSTRAINT<br/>single refined constrained control"]
         C5["CTRL-NESTED-TANGENTIAL-CARRIER<br/>complete K600/K0/K1 displacement chain"]
         C6["CTRL-DUST-WORLDLINES<br/>matter differs; vertex free-fall test is one-sided"]
-        C7["CTRL-FLAT-REGGE<br/>Einstein wave calibration passes; finite roots next"]
+        C7["CTRL-FLAT-REGGE<br/>Einstein calibration passed; finite roots open"]
+        C8["CTRL-MIDPOINT-OBSTRUCTION<br/>fixed-state obstruction is not a refinement norm"]
     end
 
     subgraph SCALE["Scale and downstream physics"]
@@ -149,6 +150,8 @@ flowchart TB
     F1 --> C6
     C6 -. matter-model comparison .-> N7
     C7 -. external known-wave calibration .-> N7
+    C8 -. initial-data interpretation .-> N7
+    C8 -. scalar is not a refinement norm .-> N6R
     C3 -. refinement pattern .-> N6R
     C4 -. singular control .-> N6R
     C5 --> N6R
@@ -178,7 +181,7 @@ flowchart TB
     class H6,H8,N6R,N8,D0,CL,S3 open;
     class S2 blocked;
     class N7 active;
-    class C1,C2,C4,C5,C6,C7 control;
+    class C1,C2,C4,C5,C6,C7,C8 control;
     class C3 pattern;
 ```
 
@@ -213,6 +216,7 @@ purple node is the only active calculation.
 | `CTRL-NESTED-TANGENTIAL-CARRIER` | DERIVED | METHOD_CONTROL | The complete `K600 -> K0 -> K1` chain transports the 360 source tangential directions with exact left inverses; the full `K0 -> K1` map also transports all 7920 K0 tangential directions | [complete chain](gravity/gravity_600cell_complete_nested_displacement_result.md) |
 | `CTRL-DUST-WORLDLINES` | DERIVED | METHOD_CONTROL | Matter placement changes the action. The regular-interior free-fall criterion cannot be imported onto singular vertices; branch B passes only the restricted vertex test. No replacement or complete free-fall theorem is selected | [action dictionary](gravity/gravity_600cell_dust_worldline_dictionary_result.md); [particle junction theorem and limits](gravity/gravity_600cell_particle_junction_result.md) |
 | `CTRL-FLAT-REGGE` | DERIVED | METHOD_CONTROL | External flat Regge control reproduces the full leading Einstein symbol and two tensor polarizations, while separating a curvature-carrying accidental null from gauge. Finite-spacing dispersion and 600-cell waves remain open | [calibration and limits](gravity/gravity_flat_regge_wave_control_result.md) |
+| `CTRL-MIDPOINT-OBSTRUCTION` | DERIVED | METHOD_CONTROL | The exact leading-state obstruction is universal for the scalar midpoint class; its deficit-square form is not a unique 600-cell fingerprint or a refinement norm | [tangent theorem and momentum offset](gravity/gravity_midpoint_obstruction_result.md) |
 | `R-FRIEDMANN` | PATTERN | PATTERN_CONTROL | Three refinement levels approach the homogeneous Friedmann acceleration; no convergence theorem | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONSTRAINT-QUOTIENT` | DERIVED | BOUNDED_NO_GO | The regular two-slab map has open pre/post images and no exact local quotient selected by coarse Legendre degeneracy | [bounded no-go](gravity/gravity_600cell_finite_height_constraint_quotient_result.md) |
@@ -222,7 +226,7 @@ purple node is the only active calculation.
 | `P-INTRINSIC-CURVATURE-CARRIER` | DERIVED | BOUNDED_NO_GO | The complete raw deficit response has exact rank 719 with only the global-scale kernel; the intrinsic Regge Hessian has rank 720, so neither selects a nontrivial local carrier | [intrinsic-curvature result](gravity/gravity_600cell_current_intrinsic_curvature_carrier_result.md) |
 | `P-H3-JACOBI-INTERTWINING` | DERIVED | BOUNDED_NO_GO | Complete simultaneous diagonalization of the current recurrence by intrinsic `H_3` is false; the two independent routes have 24 common resolved-mixing cells | [intertwining result](gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md) |
 | `P-FULL-QEP-NONEXPANSION` | DERIVED | BOUNDED_NO_GO | The direct quadratic-polynomial route resolves roots outside `|z|=23/20` in all 28 mandatory cells; universal frozen strong nonexpansion is false | [full-QEP result](gravity/gravity_600cell_current_full_qep_replication_result.md) |
-| `P-WAVES` | OPEN | ACTIVE_GATE | Known-answer tensor calibration and justified background are next; raw unit-circle work is paused and no physical carrier, spatial `k` or polarization count is derived | [current Jacobi](gravity/gravity_600cell_finite_height_jacobi_result.md); [background correction](gravity/gravity_600cell_branch_b_dust_correspondence_result.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | Leading flat calibration passes; physical background and initial-data dictionary are next. Raw branch-B unit-circle work remains paused; no physical 600-cell carrier, spatial `k` or polarization count is derived | [background correction](gravity/gravity_600cell_branch_b_dust_correspondence_result.md); [initial-data audit](gravity/gravity_midpoint_obstruction_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -231,11 +235,22 @@ purple node is the only active calculation.
 
 ## No-go ledger and reopening rules
 
+`CTRL-MIDPOINT-OBSTRUCTION` is corroborated at `23/23` and `40/40`.
+The old scalar `Delta=4*pi^2*mu^2` is a universal midpoint fixed-state
+effect, not a gauge eigenvalue. A squared-deficit appearance alone does
+not predict refinement decay. The actual constraint-restoration route is
+still OPEN. The next background audit must derive a physical initial-data
+dictionary before constructing a small-height multi-slab family. Derived
+O(h^2) momentum offsets cannot simply be fitted into the old fixed-state
+theorem. The new control has only dotted interpretation edges.
+
 `CTRL-FLAT-REGGE` is accepted as an external known-answer control,
 primary `24/24`, finite-star adversary `31/31`. Gauge, curvature and action
-kernels must be distinguished even on a flat lattice. Next is its exact
-finite-frequency characteristic structure, not another 600-cell raw-root
-census. This control has no hard dependency on the homogeneous background
+kernels must be distinguished even on a flat lattice. Its exact
+finite-frequency characteristic structure remains an independent pending
+method test; the user-requested review now prioritizes a physically
+justified background. No 600-cell raw-root census is resumed. This control
+has no hard dependency on the homogeneous background
 or matter selection; its dotted arrow is methodological, not a claim of
 physical inheritance.
 

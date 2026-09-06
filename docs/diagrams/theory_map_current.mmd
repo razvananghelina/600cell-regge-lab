@@ -1,4 +1,4 @@
-%% Snapshot of docs/THEORY_MAP.md on 2026-08-24; the Markdown/JSON map is authoritative.
+%% Source updated 2026-09-06; existing PDF/SVG snapshots are not rebuilt.
 %%{init: {
   "theme": "base",
   "flowchart": {"curve": "basis", "nodeSpacing": 28, "rankSpacing": 48},
@@ -40,7 +40,7 @@ flowchart TB
         NC["P-INTRINSIC-CURVATURE-CARRIER<br/>only global scale removed: bounded no-go"]
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
         NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
-        N7["P-WAVES<br/>ACTIVE: known-answer tensor calibration"]
+        N7["P-WAVES<br/>ACTIVE: physical background / initial-data dictionary"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -52,7 +52,8 @@ flowchart TB
         C4["CTRL-REFINED-H4-CONSTRAINT<br/>single refined constrained control"]
         C5["CTRL-NESTED-TANGENTIAL-CARRIER<br/>complete K600/K0/K1 displacement chain"]
         C6["CTRL-DUST-WORLDLINES<br/>matter differs; vertex free-fall test is one-sided"]
-        C7["CTRL-FLAT-REGGE<br/>Einstein wave calibration passes; finite roots next"]
+        C7["CTRL-FLAT-REGGE<br/>Einstein calibration passed; finite roots open"]
+        C8["CTRL-MIDPOINT-OBSTRUCTION<br/>fixed-state obstruction is not a refinement norm"]
     end
 
     subgraph SCALE["Scale and downstream physics"]
@@ -106,6 +107,8 @@ flowchart TB
     F1 --> C6
     C6 -. matter-model comparison .-> N7
     C7 -. external known-wave calibration .-> N7
+    C8 -. initial-data interpretation .-> N7
+    C8 -. scalar is not a refinement norm .-> N6R
     C3 -. refinement pattern .-> N6R
     C4 -. singular control .-> N6R
     C5 --> N6R
@@ -149,5 +152,5 @@ flowchart TB
     class H6,H8,N6R,N8,D0,CL,S3,L3 open;
     class S2,L7 blocked;
     class N7,L4 active;
-    class C1,C2,C4,C5,C6,C7,L5,L8,L9 control;
+    class C1,C2,C4,C5,C6,C7,C8,L5,L8,L9 control;
     class C3,L6 pattern;
