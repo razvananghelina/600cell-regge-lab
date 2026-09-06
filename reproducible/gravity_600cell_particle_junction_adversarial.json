@@ -1,0 +1,172 @@
+{
+  "checks": {
+    "140 digits/v=1.5/q2=0.02125: direct proper-time decision": true,
+    "140 digits/v=1.5/q2=31.2792: direct proper-time decision": true,
+    "140 digits/v=3.0/q2=1.21092: direct proper-time decision": true,
+    "140 digits/v=3.0/q2=18.9308: direct proper-time decision": true,
+    "90 digits/v=1.5/q2=0.02125: direct proper-time decision": true,
+    "90 digits/v=1.5/q2=31.2792: direct proper-time decision": true,
+    "90 digits/v=3.0/q2=1.21092: direct proper-time decision": true,
+    "90 digits/v=3.0/q2=18.9308: direct proper-time decision": true,
+    "all and only four stored admissible second slabs": true,
+    "all-cone proper-time upper bound, without gradient or Hessian": true,
+    "bound has strictly negative quadratic part away from the vertex": true,
+    "complete admissible cone has the exact inward radial sign": true,
+    "decreasing: known proper-time and containment controls": true,
+    "equal_nonstatic: known proper-time and containment controls": true,
+    "four-vectors reproduce both perturbed interval squares": true,
+    "higher precision preserves the direct proper-time gaps": true,
+    "increasing: known proper-time and containment controls": true,
+    "independent duration and primary action decisions agree": true,
+    "independent tetrahedron from one edge and two altitudes": true,
+    "inherited root artifact unchanged": true,
+    "metric-sign reversal leaves proper intervals unchanged": true,
+    "primary artifact frozen before independent calculation": true,
+    "rational outgoing-frame boost preserves metric and future orientation": true,
+    "shared face tangents and future normal fix the unfolded gluing": true,
+    "square-root tangent bound has an exact nonpositive remainder": true,
+    "turnaround: known proper-time and containment controls": true
+  },
+  "controls": [
+    {
+      "case": "increasing",
+      "proper_time_gaps": {
+        "center": "0.0",
+        "interior": "6.37749167218577857e-6",
+        "vertex": "-0.00034859395760673542"
+      }
+    },
+    {
+      "case": "decreasing",
+      "proper_time_gaps": {
+        "center": "0.0",
+        "interior": "1.49473214468484466e-6",
+        "vertex": "0.00012632802534446947"
+      }
+    },
+    {
+      "case": "equal_nonstatic",
+      "proper_time_gaps": {
+        "center": "0.0",
+        "interior": "0.0",
+        "vertex": "-1.35834374139670218e-6"
+      }
+    },
+    {
+      "case": "turnaround",
+      "proper_time_gaps": {
+        "center": "0.0",
+        "interior": "0.0000237049395964017112",
+        "vertex": "0.000491041482075155774"
+      }
+    }
+  ],
+  "full_singular_geodesic_theorem": false,
+  "matter_replacement_selected": false,
+  "method": "Four-vector intervals, unfolded straight path, square-root bound; no action derivatives",
+  "outcome": "PARTICLE_JUNCTION_DISTINCTION_CORROBORATED",
+  "passed": 26,
+  "precision_records": [
+    {
+      "digits": 90,
+      "rows": [
+        {
+          "incoming_v": "1.5",
+          "interior_stationary": false,
+          "proper_time_gaps": {
+            "center": "0.0",
+            "interior": "3.143617212664927e-9",
+            "vertex": "1.066174344794986e-7"
+          },
+          "q1": "0.021259433710969",
+          "vertex_restricted_minimum": false
+        },
+        {
+          "incoming_v": "1.5",
+          "interior_stationary": false,
+          "proper_time_gaps": {
+            "center": "0.0",
+            "interior": "5.772030493757975e-13",
+            "vertex": "-2.406511771061789e-7"
+          },
+          "q1": "31.27922362082526",
+          "vertex_restricted_minimum": true
+        },
+        {
+          "incoming_v": "3.0",
+          "interior_stationary": false,
+          "proper_time_gaps": {
+            "center": "0.0",
+            "interior": "1.97614943222887e-12",
+            "vertex": "1.459732849955166e-9"
+          },
+          "q1": "1.210923621119563",
+          "vertex_restricted_minimum": false
+        },
+        {
+          "incoming_v": "3.0",
+          "interior_stationary": false,
+          "proper_time_gaps": {
+            "center": "0.0",
+            "interior": "4.303894569791105e-11",
+            "vertex": "-7.537688369158253e-8"
+          },
+          "q1": "18.93087775428898",
+          "vertex_restricted_minimum": true
+        }
+      ]
+    },
+    {
+      "digits": 140,
+      "rows": [
+        {
+          "incoming_v": "1.5",
+          "interior_stationary": false,
+          "proper_time_gaps": {
+            "center": "0.0",
+            "interior": "3.143617212664927e-9",
+            "vertex": "1.066174344794986e-7"
+          },
+          "q1": "0.021259433710969",
+          "vertex_restricted_minimum": false
+        },
+        {
+          "incoming_v": "1.5",
+          "interior_stationary": false,
+          "proper_time_gaps": {
+            "center": "0.0",
+            "interior": "5.772030493757975e-13",
+            "vertex": "-2.406511771061789e-7"
+          },
+          "q1": "31.27922362082526",
+          "vertex_restricted_minimum": true
+        },
+        {
+          "incoming_v": "3.0",
+          "interior_stationary": false,
+          "proper_time_gaps": {
+            "center": "0.0",
+            "interior": "1.97614943222887e-12",
+            "vertex": "1.459732849955166e-9"
+          },
+          "q1": "1.210923621119563",
+          "vertex_restricted_minimum": false
+        },
+        {
+          "incoming_v": "3.0",
+          "interior_stationary": false,
+          "proper_time_gaps": {
+            "center": "0.0",
+            "interior": "4.303894569791105e-11",
+            "vertex": "-7.537688369158253e-8"
+          },
+          "q1": "18.93087775428898",
+          "vertex_restricted_minimum": true
+        }
+      ]
+    }
+  ],
+  "primary_sha256": "7ef935fb70a0014b75d63b955b7a5e3554a2fea4b59e1d1515186a7a4e94bc63",
+  "source_sha256": "d4e36141863bd2ae515b96eeeff4f50eb087016cca8cfb6f4b1e3355d6fba447",
+  "total": 26
+}
