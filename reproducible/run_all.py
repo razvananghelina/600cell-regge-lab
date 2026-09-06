@@ -134,6 +134,7 @@ scripts = [
     "verify_gravity_600cell_dust_weak_lapse_recurrence.py",
     "verify_gravity_600cell_dust_weak_scale_path.py",
     "verify_gravity_600cell_dust_worldline_dictionary.py",
+    "verify_gravity_600cell_dust_worldline_dictionary_adversarial.py",
     "verify_gravity_600cell_finite_height_asymptotic_map.py",
     "verify_gravity_600cell_finite_height_asymptotic_map_adversarial.py",
     "verify_gravity_600cell_finite_height_census.py",
