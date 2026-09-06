@@ -377,6 +377,34 @@
       ]
     },
     {
+      "id": "CTRL-CENTERED-SMALL-STEP",
+      "title": "Centered local positive homogeneous continuation",
+      "branch": "controls",
+      "status": "DERIVED",
+      "route_state": "METHOD_CONTROL",
+      "claim": "Centered geometric data admit a distinct local positive second slab preserving source and inherited momentum. Two implicit-function proofs and independent original-action solves agree, consistently with the same action's temporal limit.",
+      "scope": "General scalar midpoint action and unchanged vertex-dust 600-cell specialization. Local homogeneous existence, not complete edge or particle stationarity, global uniqueness, finite-time or spatial convergence, waves or a tick.",
+      "hypotheses": [
+        "real C4 F near v, B>0, E(v)=F(v)-v*F'(v)>0 and F''(v)!=0",
+        "l0=B-h*v/2, l1=B+h*v/2, fixed m=B*E(v), first h external resolution",
+        "same second source and inherited ordinary or consistently transformed logarithmic momentum",
+        "positive endpoints and durations, small local branch distinct from signed reverse"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_centered_small_step_result.md",
+        "reproducible/gravity_centered_small_step.json",
+        "reproducible/gravity_centered_small_step_adversarial.json"
+      ],
+      "depends_on": [],
+      "search_terms": [
+        "centered geometric initial data",
+        "fixed mass small height two slab family",
+        "coupled blowup positive duration",
+        "divided difference reverse branch",
+        "adaptive energy momentum variational integrator"
+      ]
+    },
+    {
       "id": "H-INFINITE-LIMIT",
       "title": "Convergence and infinite-duration history",
       "branch": "homogeneous",
@@ -1022,7 +1050,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "The user-requested review and CTRL-MIDPOINT-OBSTRUCTION prioritize a geometry/action-derived physical initial-data dictionary and a same-action fixed-mass small-height two-slab family. The second slab must inherit the first post-momentum without reset; a prescribed h is a resolution parameter, not a tick. Freeze a new protocol before any calculation. The accepted flat Einstein control's finite-frequency extension remains an independent pending method test, not a prerequisite for this background audit. Do not resume the raw branch-B census or infer refinement decay from the scalar resultant. Physical 600-cell k, polarizations and speed remain open."
+      "next_test": "CTRL-CENTERED-SMALL-STEP now supplies a corroborated local homogeneous family. First apply the existing one-sided vertex criterion q_next>=q_previous: the slope derivative E/(B*F'') suggests concave-sector failure. Freeze that audit before computing. Reduced stationarity does not imply full internal or particle stationarity. Flat finite-frequency calibration remains independently pending. Do not resume branch-B roots or infer a tick or spatial convergence from this scalar result. Physical 600-cell k, polarizations and speed remain open."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",

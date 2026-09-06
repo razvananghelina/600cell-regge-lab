@@ -10,6 +10,22 @@ alone.
 
 ## Active route
 
+**Latest accepted conditional result:** the
+[centered small-step family](gravity_centered_small_step_result.md) passes
+primary `79/79` at `92b54e6` and independent `77/77` at `7117621`.
+The separate coupled proof and original-action solver agree in all 40
+cases. A local positive successor inherits momentum and mass; the first h
+is external resolution. This is not full-edge or particle stationarity.
+
+**Next actual physical task:** apply the existing cell-confined vertex
+criterion q_next>=q_previous to this family. The slope derivative
+E/(B*F'') suggests a concave-sector failure. Freeze that audit before new
+calculation. Do not assume reduced stationarity implies free dust. Full
+internal stationarity and GR/refinement correspondence remain separate.
+P-WAVES is the only active route. No full suite, PDF or live subprocess.
+
+### Previous review state (superseded next-task instructions)
+
 **Latest accepted review result:** the
 [midpoint fixed-state obstruction](gravity_midpoint_obstruction_result.md)
 is corroborated, primary `23/23` at `24c36b6`, independent `40/40` at
@@ -19,15 +35,15 @@ An exact tangent remainder supplies a second proof, and direct 80/120-digit
 frustum derivatives confirm the O(h^2) discrete momentum offset. This does
 not authorize retuning the old incoming state or prove refinement decay.
 
-**Next actual task:** gate and preregister a physical initial-data
+**Previous task, completed in the conditional scope above:** gate and preregister a physical initial-data
 dictionary and a same-action fixed-M small-height two-slab family. First
 explain whether geometry and the variational boundary data supply a
 resolution-dependent discrete momentum representing fixed continuum data.
 Do not choose that correction merely to make a root exist. If h is
 prescribed, it is an external resolution parameter, not a derived tick.
 The second slab must inherit the first post-momentum and satisfy its own
-lapse equation and the junction without reset. No new second slab or
-cross-level family has been computed. P-WAVES remains the single active
+lapse equation and the junction without reset. The centered second-slab
+family now exists; no cross-spatial-level family exists. P-WAVES remains the single active
 route; no full suite, refined lattice or raw branch-B census is authorized.
 
 **Latest accepted method control:**

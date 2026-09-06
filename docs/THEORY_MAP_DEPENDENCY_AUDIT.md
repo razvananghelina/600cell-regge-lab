@@ -29,6 +29,11 @@ edge or a bare chronology edge from entering the machine graph.
 
 ## Corrections found by the audit
 
+`CTRL-CENTERED-SMALL-STEP` is also a general-F local theorem with a
+separately verified 600-cell specialization. It supplies a candidate, not
+physical dust or a mandatory constructor of every wave probe. Its edge to
+P-WAVES is dotted; all 42 hard dependencies remain unchanged.
+
 `CTRL-MIDPOINT-OBSTRUCTION` is a generic scalar action-class theorem;
 its only connections to P-WAVES and refinement are dotted interpretation
 controls. The arbitrary-F theorem does not require a 600-cell carrier.
