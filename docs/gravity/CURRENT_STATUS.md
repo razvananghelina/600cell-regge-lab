@@ -10,6 +10,16 @@ alone.
 
 ## Active route
 
+**In-flight framing audit after the user-requested review:** before any
+refined lattice or finite-frequency calculation, check whether the old
+deficit-square cubic obstruction is a universal midpoint-action
+fixed-state obstruction. Gate `b6cd5ea` discloses the candidate
+`Delta=4*pi^2*mu^2`; the
+[frozen verification protocol](gravity_midpoint_obstruction_protocol.md)
+does not claim blinded discovery. No old census is rerun. P-WAVES remains
+the only active route; the formerly scheduled flat finite-frequency task
+below is deferred until this cheap interpretation audit is resolved.
+
 **Latest accepted method control:**
 [flat Regge Einstein-wave calibration](gravity_flat_regge_wave_control_result.md),
 exact primary `24/24` at `39e4594`, independent finite-star `31/31` at
