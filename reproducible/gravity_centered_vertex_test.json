@@ -1,0 +1,324 @@
+{
+  "acceptance": "PENDING_DIRECT_PATH_CORROBORATION",
+  "checks": {
+    "Regge concavity formula follows by exact second differentiation": false,
+    "Regge energy formula follows by exact differentiation": false,
+    "a strictly positive exact integral certifies pi below 22 over 7": true,
+    "all forty stored cases were retained without solving new roots": true,
+    "for nonnegative squared slope the acos argument lies from one third to below one half": true,
+    "positive-energy concavity makes the inherited successor slope decrease": true,
+    "the all-slope interval bound makes K strictly positive for squared slope at most one": true,
+    "the convex quadratic control has the opposite rate for absolute slope below one": true,
+    "the exact pentagon cosine bound gives strictly positive epsilon": true,
+    "the existing vertex action has a negative inward first variation for small positive height": true,
+    "the inherited centered primary artifact is unchanged": true,
+    "v=-1/1 at 120 digits: every inherited pair fails the necessary vertex sign": true,
+    "v=-1/1 at 80 digits: every inherited pair fails the necessary vertex sign": true,
+    "v=-1/2 at 120 digits: every inherited pair fails the necessary vertex sign": true,
+    "v=-1/2 at 80 digits: every inherited pair fails the necessary vertex sign": true,
+    "v=0/1 at 120 digits: every inherited pair fails the necessary vertex sign": true,
+    "v=0/1 at 80 digits: every inherited pair fails the necessary vertex sign": true,
+    "v=1/1 at 120 digits: every inherited pair fails the necessary vertex sign": true,
+    "v=1/1 at 80 digits: every inherited pair fails the necessary vertex sign": true,
+    "v=1/2 at 120 digits: every inherited pair fails the necessary vertex sign": true,
+    "v=1/2 at 80 digits: every inherited pair fails the necessary vertex sign": true,
+    "zero energy is excluded and zero curvature cannot use the nondegenerate formula": true
+  },
+  "exact": {
+    "F_second_sign": "strictly negative",
+    "K_lower_bound": "strictly greater than 380/63 on 0<=v^2<=1",
+    "energy_sign": "positive because cos(2*pi/5)<1/3<=acos_argument<1/2",
+    "interval": "Every real |v|<=1, B>0; sufficiently small positive h at each state",
+    "inward_action_derivative_leading": "mu*h*E(v)/(2*B*F''(v))<0 per cone generator",
+    "scope": "Fixed singular two-cell geometry, freely varied test-particle crossing; not self-force, complete coupled matter or a spatial continuum no-go.",
+    "successor_slope_derivative": "E(v)/(B*F''(v))<0"
+  },
+  "original_reduced_solution_refuted": false,
+  "outcome": "OPEN",
+  "passed": 20,
+  "protocol_commit": "54014c1",
+  "rows": [
+    {
+      "dps": 80,
+      "h": "0.01",
+      "slope_difference": "-0.01331895123855988494442020243297088241747387902507794043029",
+      "velocity": "-1/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.005",
+      "slope_difference": "-0.00661941678043471746582747684539687803965072423913600091255",
+      "velocity": "-1/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.0025",
+      "slope_difference": "-0.00329980255187132880918353491081859159675529859543891284625",
+      "velocity": "-1/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.00125",
+      "slope_difference": "-0.00164743823408133050737504148086508614882112556243770013601",
+      "velocity": "-1/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.01",
+      "slope_difference": "-0.004304582054064916492174672224956957377164390461019710751329",
+      "velocity": "-1/2",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.005",
+      "slope_difference": "-0.002148234089329713576640590340599385913426123947958833842418",
+      "velocity": "-1/2",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.0025",
+      "slope_difference": "-0.00107310625122620001833539054488731267987087034444499772181",
+      "velocity": "-1/2",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.00125",
+      "slope_difference": "-0.0005363008554997585046805603519479049422004243564697180066",
+      "velocity": "-1/2",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.01",
+      "slope_difference": "-0.0023043407500865897668413666327548947452062022892435463626953",
+      "velocity": "0/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.005",
+      "slope_difference": "-0.00115216966700848755129650916833105799979354098789992398760738",
+      "velocity": "0/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.0025",
+      "slope_difference": "-0.000576084744999996173762567098463434726005727981688729618184891",
+      "velocity": "0/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.00125",
+      "slope_difference": "-0.000288042361436970365223297260894442869596163629183958137260257",
+      "velocity": "0/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.01",
+      "slope_difference": "-0.004272345410762337803104338805449504510236395519706650482053",
+      "velocity": "1/2",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.005",
+      "slope_difference": "-0.00214017506445215351408376456347022842260621916173118831898",
+      "velocity": "1/2",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.0025",
+      "slope_difference": "-0.001071091503503337507508399543616026682025859105076668535616",
+      "velocity": "1/2",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.00125",
+      "slope_difference": "-0.000535797169100072287020806312671711923009591265083246268439",
+      "velocity": "1/2",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.01",
+      "slope_difference": "-0.013005311088576046166676704126532278294662527192482869701497",
+      "velocity": "1/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.005",
+      "slope_difference": "-0.006541020289919806354935149967813707996797654318076574703192",
+      "velocity": "1/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.0025",
+      "slope_difference": "-0.003280204275689413555846181838740010198109638088637362707646",
+      "velocity": "1/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 80,
+      "h": "0.00125",
+      "slope_difference": "-0.00164253871793503649740045703681429809656103480862710520433",
+      "velocity": "1/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.01",
+      "slope_difference": "-0.01331895123855988494442020243297088241747387902507794043029",
+      "velocity": "-1/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.005",
+      "slope_difference": "-0.00661941678043471746582747684539687803965072423913600091255",
+      "velocity": "-1/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.0025",
+      "slope_difference": "-0.00329980255187132880918353491081859159675529859543891284625",
+      "velocity": "-1/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.00125",
+      "slope_difference": "-0.00164743823408133050737504148086508614882112556243770013601",
+      "velocity": "-1/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.01",
+      "slope_difference": "-0.004304582054064916492174672224956957377164390461019710751329",
+      "velocity": "-1/2",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.005",
+      "slope_difference": "-0.002148234089329713576640590340599385913426123947958833842418",
+      "velocity": "-1/2",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.0025",
+      "slope_difference": "-0.00107310625122620001833539054488731267987087034444499772181",
+      "velocity": "-1/2",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.00125",
+      "slope_difference": "-0.0005363008554997585046805603519479049422004243564697180066",
+      "velocity": "-1/2",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.01",
+      "slope_difference": "-0.0023043407500865897668413666327548947452062022892435463626953",
+      "velocity": "0/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.005",
+      "slope_difference": "-0.00115216966700848755129650916833105799979354098789992398760738",
+      "velocity": "0/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.0025",
+      "slope_difference": "-0.000576084744999996173762567098463434726005727981688729618184891",
+      "velocity": "0/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.00125",
+      "slope_difference": "-0.000288042361436970365223297260894442869596163629183958137260257",
+      "velocity": "0/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.01",
+      "slope_difference": "-0.004272345410762337803104338805449504510236395519706650482053",
+      "velocity": "1/2",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.005",
+      "slope_difference": "-0.00214017506445215351408376456347022842260621916173118831898",
+      "velocity": "1/2",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.0025",
+      "slope_difference": "-0.001071091503503337507508399543616026682025859105076668535616",
+      "velocity": "1/2",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.00125",
+      "slope_difference": "-0.000535797169100072287020806312671711923009591265083246268439",
+      "velocity": "1/2",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.01",
+      "slope_difference": "-0.013005311088576046166676704126532278294662527192482869701497",
+      "velocity": "1/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.005",
+      "slope_difference": "-0.006541020289919806354935149967813707996797654318076574703192",
+      "velocity": "1/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.0025",
+      "slope_difference": "-0.003280204275689413555846181838740010198109638088637362707646",
+      "velocity": "1/1",
+      "vertex_test_fails": true
+    },
+    {
+      "dps": 120,
+      "h": "0.00125",
+      "slope_difference": "-0.00164253871793503649740045703681429809656103480862710520433",
+      "velocity": "1/1",
+      "vertex_test_fails": true
+    }
+  ],
+  "spatial_continuum_no_go": false,
+  "total": 22
+}
