@@ -2,7 +2,8 @@
   "acceptance": "PENDING_INDEPENDENT_CORROBORATION",
   "checks": {
     "both seed momenta are generated rather than fitted": true,
-    "center position and time separation have the correct first derivatives": false,
+    "center derivative inputs remain exact and reject a nonzero corruption": true,
+    "center position and time separation have the correct first derivatives": true,
     "fixed center geometry and volume rate do not depend on duration": true,
     "the action temporal limit gives the same center acceleration": true,
     "the centered first slab satisfies its lapse equation exactly": true,
@@ -843,11 +844,11 @@
       "velocity": "1/1"
     }
   ],
-  "outcome": "OPEN",
-  "passed": 77,
+  "outcome": "CENTERED_SMALL_STEP_PRIMARY_CONFIRMED",
+  "passed": 79,
   "physical_waves_derived": false,
   "prior_art_commit": "8266f8b",
   "protocol_commit": "2482209",
   "spatial_refinement_computed": false,
-  "total": 78
+  "total": 79
 }
