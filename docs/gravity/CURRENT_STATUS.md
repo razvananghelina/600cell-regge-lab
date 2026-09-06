@@ -10,6 +10,25 @@ alone.
 
 ## Active route
 
+**Latest equation-level audit:** the
+[vertex/central dust dictionary](gravity_600cell_dust_worldline_dictionary_result.md)
+is corroborated, primary `23/23`, independent geometry `18/18`. The first
+independent `15/17 OPEN` artifact is preserved at `9eabf96`; its correction
+only replaces structural polynomial comparisons by exact differences.
+Changing the clock preserves the old vertex action; replacing vertex
+worldlines by central axes changes matter forces and the lapse energy.
+The external central constraint bounds the midpoint, but no new canonical
+history or uniquely selected matter prescription has been constructed.
+
+Post-result primary-source finding: Liu--Williams, arXiv:1502.03000,
+section III and the particle-trajectory discussion, already identify the
+placement-dependent divergence and the distinction between local straight
+segments and global geodesics. Inspect the matter variational/free-fall
+problem before another homogeneous branch search. This does not block an
+independent known-answer flat tensor-wave control. All old branch-B
+correspondence and no-quotient limits remain in force. Source/protocol
+commits and artifact hashes are in the result note. No full suite was run.
+
 **Current interpretation supersedes the historical diagnostics below:**
 the branch-B [closed-dust correspondence audit](gravity_600cell_branch_b_dust_correspondence_result.md)
 is a **DERIVED BOUNDED NO-GO**, primary `15/15`, independent `16/16`.

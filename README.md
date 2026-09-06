@@ -10,6 +10,14 @@ evidence.
 
 ## Current result
 
+**Latest controlled comparison:** vertex dust and central-axis dust are not
+the same moving matter model. An exact action dictionary and independent
+Minkowski-particle calculation pass `23/23` and `18/18`. The difference
+changes the lapse energy and endpoint forces; static controls cannot detect
+it. The published central model supplies a bounded midpoint scale, but is
+not adopted as a fitted replacement and no new finite history is claimed.
+See the [worldline audit and known prior art](docs/gravity/gravity_600cell_dust_worldline_dictionary_result.md).
+
 **2026-09-06 physical correspondence correction:** the mathematically
 continuable branch B below is **not** a validated closed Einstein--dust
 cosmology. Its second outgoing slice has an equal-volume radius about
@@ -191,12 +199,14 @@ Use the project interpreter:
 
 ```bash
 /home/razvan/science/.venv/bin/python \
-  reproducible/verify_gravity_600cell_finite_height_constraint_quotient_no_go.py
+  reproducible/verify_gravity_600cell_dust_worldline_dictionary.py
+/home/razvan/science/.venv/bin/python \
+  reproducible/verify_gravity_600cell_dust_worldline_dictionary_adversarial.py
 ```
 
-Expected summary: `14/14 PASS` and
-`FINITE_HEIGHT_TWO_STEP_EXACT_CONSTRAINT_QUOTIENT_BOUNDED_NO_GO`. No
-full-suite result is claimed for the current checkpoint.
+Expected summaries: primary `23/23`, independent geometry `18/18`, ending
+with `DUST_WORLDLINE_DICTIONARY_GEOMETRICALLY_CORROBORATED`. The preserved
+first adversarial failure remains in Git. No full-suite result is claimed.
 
 ## Repository layout
 

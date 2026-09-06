@@ -51,6 +51,7 @@ flowchart TB
         C3["R-FRIEDMANN<br/>three-level refinement pattern"]
         C4["CTRL-REFINED-H4-CONSTRAINT<br/>single refined constrained control"]
         C5["CTRL-NESTED-TANGENTIAL-CARRIER<br/>complete K600/K0/K1 displacement chain"]
+        C6["CTRL-DUST-WORLDLINES<br/>vertex and central dust differ dynamically"]
     end
 
     subgraph SCALE["Scale and downstream physics"]
@@ -101,6 +102,8 @@ flowchart TB
     F1 --> C3
     F1 --> C4
     F0 --> C5
+    F1 --> C6
+    C6 -. matter-model comparison .-> N7
     C3 -. refinement pattern .-> N6R
     C4 -. singular control .-> N6R
     C5 --> N6R
@@ -144,5 +147,5 @@ flowchart TB
     class H6,H8,N6R,N8,D0,CL,S3,L3 open;
     class S2,L7 blocked;
     class N7,L4 active;
-    class C1,C2,C4,C5,L5,L8,L9 control;
+    class C1,C2,C4,C5,C6,L5,L8,L9 control;
     class C3,L6 pattern;

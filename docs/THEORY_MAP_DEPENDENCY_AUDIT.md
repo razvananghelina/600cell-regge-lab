@@ -15,7 +15,7 @@ which merely motivated, preceded, obstructed or calibrated another route is
 represented as a dotted control edge or omitted from `depends_on`.
 
 The complete machine-readable answer is the `dependency_edges` array in
-[`theory_map.json`](theory_map.json).  Every one of its `41` records now
+[`theory_map.json`](theory_map.json).  Every one of its `42` records now
 contains both:
 
 - `provides`: the object supplied by the source;
@@ -78,6 +78,11 @@ duplicated in prose, so the verifier can detect missing, extra and duplicate
 records.
 
 ## Active-route consequence
+
+The dust-worldline dictionary adds one hard edge, `F-ACTION` to
+`CTRL-DUST-WORLDLINES`: it needs the existing action to define the compared
+vertex prescription. Its arrow to P-WAVES is dotted. A known flat-wave
+control does not require choosing central dust or solving the matter audit.
 
 **2026-09-06 addition:** `H-DUST-CORRESPONDENCE` has hard inputs from
 `F-ACTION` (conserved mass and branch definition) and `H-INVARIANT-REGION`

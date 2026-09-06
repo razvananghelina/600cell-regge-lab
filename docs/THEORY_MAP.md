@@ -95,6 +95,7 @@ flowchart TB
         C3["R-FRIEDMANN<br/>three-level refinement pattern"]
         C4["CTRL-REFINED-H4-CONSTRAINT<br/>single refined constrained control"]
         C5["CTRL-NESTED-TANGENTIAL-CARRIER<br/>complete K600/K0/K1 displacement chain"]
+        C6["CTRL-DUST-WORLDLINES<br/>vertex and central dust differ dynamically"]
     end
 
     subgraph SCALE["Scale and downstream physics"]
@@ -144,6 +145,8 @@ flowchart TB
     F1 --> C3
     F1 --> C4
     F0 --> C5
+    F1 --> C6
+    C6 -. matter-model comparison .-> N7
     C3 -. refinement pattern .-> N6R
     C4 -. singular control .-> N6R
     C5 --> N6R
@@ -173,7 +176,7 @@ flowchart TB
     class H6,H8,N6R,N8,D0,CL,S3 open;
     class S2 blocked;
     class N7 active;
-    class C1,C2,C4,C5 control;
+    class C1,C2,C4,C5,C6 control;
     class C3 pattern;
 ```
 
@@ -206,6 +209,7 @@ purple node is the only active calculation.
 | `CTRL-OLD-JACOBI` | DERIVED | METHOD_CONTROL | Three-slice acceleration-drift-stiffness machinery already exists on that old background | [old Jacobi result](gravity/gravity_600cell_dust_three_slice_jacobi_result.md) |
 | `CTRL-REFINED-H4-CONSTRAINT` | DERIVED | METHOD_CONTROL | A different stationary barycentric `H4` sector has one exact internal null, a compatibility hyperplane and a schedule-independent constrained response | [null coupling](gravity/gravity_600cell_refined_h4_null_coupling_result.md); [constrained response](gravity/gravity_600cell_refined_h4_constrained_response_result.md) |
 | `CTRL-NESTED-TANGENTIAL-CARRIER` | DERIVED | METHOD_CONTROL | The complete `K600 -> K0 -> K1` chain transports the 360 source tangential directions with exact left inverses; the full `K0 -> K1` map also transports all 7920 K0 tangential directions | [complete chain](gravity/gravity_600cell_complete_nested_displacement_result.md) |
+| `CTRL-DUST-WORLDLINES` | DERIVED | METHOD_CONTROL | Vertex and central dust have different lapse energies and endpoint forces; static equality hides their quadratic difference. Central dust is an external comparator with a midpoint bound, not a selected replacement | [dictionary and physical limits](gravity/gravity_600cell_dust_worldline_dictionary_result.md) |
 | `R-FRIEDMANN` | PATTERN | PATTERN_CONTROL | Three refinement levels approach the homogeneous Friedmann acceleration; no convergence theorem | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONSTRAINT-QUOTIENT` | DERIVED | BOUNDED_NO_GO | The regular two-slab map has open pre/post images and no exact local quotient selected by coarse Legendre degeneracy | [bounded no-go](gravity/gravity_600cell_finite_height_constraint_quotient_result.md) |
@@ -223,6 +227,13 @@ purple node is the only active calculation.
 | `P-MATTER-SM` | OPEN | OPEN_GATE | Matter construction is an independent open branch, not an output of gravity refinement; no particles, masses, gauge algebra or Standard-Model sector are derived | [repository scope](../README.md) |
 
 ## No-go ledger and reopening rules
+
+`CTRL-DUST-WORLDLINES` now fixes the two-prescription matter dictionary,
+primary `23/23`, geometric adversary `18/18`. The broader placement issue is
+already discussed by Liu--Williams. Before adopting another homogeneous
+background, inspect the particle free-fall/junction problem. The flat
+known-answer wave calibration is independent of that audit; raw branch-B
+spectra remain paused. No existing matter action or no-go is replaced.
 
 `H-DUST-CORRESPONDENCE` closes the declared branch-B/closed-FLRW-dust
 identification. Reopening requires a different physically justified

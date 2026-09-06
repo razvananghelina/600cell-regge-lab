@@ -32,12 +32,21 @@ scientific calculation:
   reproducible/verify_theory_map.py
 ```
 
-The expected summary is `14/14 PASS`. It requires unique route IDs, exactly
+The expected summary is `17/17 PASS`. It requires unique route IDs, exactly
 one active gate, existing evidence paths, an acyclic dependency graph,
 explicit reopening conditions for bounded no-go results, and exactly one
 registration of the verifier itself.
 
-## Latest bounded no-go
+## Latest worldline dictionary control
+
+The registered pair is
+`verify_gravity_600cell_dust_worldline_dictionary.py` (`23/23`) and
+`verify_gravity_600cell_dust_worldline_dictionary_adversarial.py` (`18/18`).
+It distinguishes a change of clock from a change of dust trajectories and
+reproduces the known central-shell constraint. The old vertex action is
+unchanged. See the [complete result and preserved failure](../docs/gravity/gravity_600cell_dust_worldline_dictionary_result.md).
+
+## Earlier bounded constraint no-go
 
 ```bash
 /home/razvan/science/.venv/bin/python \

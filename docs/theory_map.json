@@ -20,6 +20,7 @@
     "PATTERN_CONTROL"
   ],
   "dependency_edges": [
+    {"source": "F-ACTION", "target": "CTRL-DUST-WORLDLINES", "provides": "the unchanged vertex-worldline matter action and homogeneous gravitational cells used in the two-prescription dictionary", "target_undefined_without": "the comparison would lack its fixed source action, proper struts and mass normalization"},
     {"source": "F-ACTION", "target": "H-DUST-CORRESPONDENCE", "provides": "the conserved worldline mass and fixed cellular action defining the audited dust branch", "target_undefined_without": "the mass entering the continuum comparison would have no fixed dynamical identification"},
     {"source": "H-INVARIANT-REGION", "target": "H-DUST-CORRESPONDENCE", "provides": "the all-state domain and its continuing branch history for the global correspondence statement", "target_undefined_without": "the whole-domain and every-future-step claim would lack its certified set of evolving states"},
     {"source": "F-CARRIER", "target": "F-ACTION", "provides": "the 600-cell incidence complex and labelled spatial simplices on which the slab action is evaluated", "target_undefined_without": "the simplex sums and hinge incidences in the fixed slab action would have no declared domain"},
@@ -278,6 +279,36 @@
       ],
       "kill_scope": "Identifying this complete branch-B history with real closed FLRW conserved dust under the declared dictionaries; a clock change or fixed finite positive linear recalibration cannot rescue the history.",
       "reopen_condition": "A different on-shell background or a coherently refined action and matched physical data with demonstrated correspondence. Changed matter or dictionary requires independent physical justification and is a different hypothesis set, not a clock-only repair."
+    },
+    {
+      "id": "CTRL-DUST-WORLDLINES",
+      "title": "Vertex versus central-axis dust dictionary",
+      "branch": "controls",
+      "status": "DERIVED",
+      "route_state": "METHOD_CONTROL",
+      "claim": "The same finite homogeneous gravity action has distinct vertex and central dust terms. Their lapse energies are M/r and M, with r=tau/T; static equality hides a nonzero quadratic matter difference. The external central constraint is monotone and bounds b by M/mu0.",
+      "scope": "Two declared worldline prescriptions, positive endpoints and rest mass, Lambda=0, common timelike-strut domain w^2<8/3 and central-only causal extension w^2<8. No matter selection, finite canonical history, global effective-fluid theorem or repair of branch B.",
+      "hypotheses": [
+        "the unchanged homogeneous cellular gravitational action with boundary term",
+        "120 vertex particles or 600 central particles with the same total rest mass",
+        "explicit Minkowski frusta and real timelike lateral hinges",
+        "lapse derivatives at fixed endpoint geometry; full chain rule retained"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_600cell_dust_worldline_dictionary_result.md",
+        "docs/gravity/gravity_600cell_dust_worldline_dictionary_symbolic_correction.md",
+        "reproducible/gravity_600cell_dust_worldline_dictionary.json",
+        "reproducible/gravity_600cell_dust_worldline_dictionary_adversarial.json"
+      ],
+      "depends_on": ["F-ACTION"],
+      "search_terms": [
+        "vertex dust central axis dust",
+        "proper time worldline placement",
+        "local normal energy Lorentz factor",
+        "central dust midpoint bound",
+        "Liu Williams particle convergence region",
+        "Dittrich Gielen Schander shell dust"
+      ]
     },
     {
       "id": "H-INFINITE-LIMIT",
@@ -925,7 +956,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "Before another large matrix run, compare the cellular canonical equations and data with the non-Friedmann expanding root pair described in Barrett et al. gr-qc/9411008 section 6; identical qualitative behaviour does not prove branch identity. Independently preregister a known-answer tensor-wave observable/canonical-normalization control. A background with justified physical correspondence is required for a physical interpretation; raw branch-B unit-circle replication remains paused. The spatial operator, k, polarization count and refined speed remain open."
+      "next_test": "Preregister a known-answer flat-background tensor-wave observable/canonical-normalization control; this is independent of the homogeneous dust audit. For a physical 600-cell background first reconcile prescribed particle worldlines and their free-fall/junction equations with Liu-Williams 1502.03000 and the accepted vertex/central dictionary. Do not adopt central dust or start another branch census solely because its bound is attractive. Barrett truncated-branch identity remains open. Raw branch-B unit-circle replication stays paused; spatial k, physical polarizations and refined speed remain open."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",
