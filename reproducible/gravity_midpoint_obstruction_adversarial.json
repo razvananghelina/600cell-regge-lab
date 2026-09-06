@@ -1,0 +1,297 @@
+{
+  "checks": {
+    "a wrong free energy sign is an actual failing control": true,
+    "duration derivative before substitution gives the entire constraint": true,
+    "eliminating duration independently gives the same tangent remainder": true,
+    "endpoint derivative before substitution gives the entire pre-momentum": true,
+    "exact residual combination is the tangent remainder at every height": true,
+    "polynomial resultant excludes every nonzero-duration quadratic root": true,
+    "the delayed primary comparison has frozen provenance": true,
+    "the exact free principal function retains variable-duration dynamics": true,
+    "the independent mechanism is consistent with the primary normalized identity": true,
+    "the integral remainder has the same derivative and initial value": true,
+    "the local tangent zero q=v forces zero duration for nonzero source": true,
+    "the quadratic nongeometric control has only its double tangent zero": true,
+    "the unexpanded endpoint-action provenance is unchanged": true,
+    "v=-7/5 at 120 digits: direct derivatives obey both endpoint conventions": true,
+    "v=-7/5 at 120 digits: lapse-only roots stay local and satisfy the original equation": true,
+    "v=-7/5 at 120 digits: reversed pre-momentum is rejected": true,
+    "v=-7/5 at 120 digits: the frozen momentum-defect coefficient converges without fitting": true,
+    "v=-7/5 at 80 digits: direct derivatives obey both endpoint conventions": true,
+    "v=-7/5 at 80 digits: lapse-only roots stay local and satisfy the original equation": true,
+    "v=-7/5 at 80 digits: reversed pre-momentum is rejected": true,
+    "v=-7/5 at 80 digits: the frozen momentum-defect coefficient converges without fitting": true,
+    "v=-7/5: cross-precision roots and momenta agree": true,
+    "v=2/3 at 120 digits: direct derivatives obey both endpoint conventions": true,
+    "v=2/3 at 120 digits: lapse-only roots stay local and satisfy the original equation": true,
+    "v=2/3 at 120 digits: reversed pre-momentum is rejected": true,
+    "v=2/3 at 120 digits: the frozen momentum-defect coefficient converges without fitting": true,
+    "v=2/3 at 80 digits: direct derivatives obey both endpoint conventions": true,
+    "v=2/3 at 80 digits: lapse-only roots stay local and satisfy the original equation": true,
+    "v=2/3 at 80 digits: reversed pre-momentum is rejected": true,
+    "v=2/3 at 80 digits: the frozen momentum-defect coefficient converges without fitting": true,
+    "v=2/3: cross-precision roots and momenta agree": true,
+    "v=3/1 at 120 digits: direct derivatives obey both endpoint conventions": true,
+    "v=3/1 at 120 digits: lapse-only roots stay local and satisfy the original equation": true,
+    "v=3/1 at 120 digits: reversed pre-momentum is rejected": true,
+    "v=3/1 at 120 digits: the frozen momentum-defect coefficient converges without fitting": true,
+    "v=3/1 at 80 digits: direct derivatives obey both endpoint conventions": true,
+    "v=3/1 at 80 digits: lapse-only roots stay local and satisfy the original equation": true,
+    "v=3/1 at 80 digits: reversed pre-momentum is rejected": true,
+    "v=3/1 at 80 digits: the frozen momentum-defect coefficient converges without fitting": true,
+    "v=3/1: cross-precision roots and momenta agree": true
+  },
+  "exact_tangent_remainder": "-(q - v)*Derivative(F(v), v) + F(q) - F(v)",
+  "local_proof": "For C2 F with F''(v) nonzero, continuity fixes the sign of F'' on a neighbourhood. The integral remainder is nonzero at every q!=v there. At q=v the momentum equation is -h*E(v)/4=0. For E(v)!=0 no positive-height local continuation exists.",
+  "numeric": [
+    {
+      "dps": 80,
+      "error_ratios": [
+        "2.00460430855614700777638417239",
+        "2.00229585983082397597924030505",
+        "2.00114636321721952136507087006"
+      ],
+      "items": [
+        {
+          "coefficient": "43.7061961377891630232859795471330757008965108443582644616945",
+          "denominator": 1000,
+          "lapse_residual": "1.33586992973424211197690381333495676159086942838456367907481e-79",
+          "q": "-1.40171920754570319157358705128171846840457598684289935407651",
+          "relative_error": "0.00378309252584446956866775257774432887609941816347175783701915"
+        },
+        {
+          "coefficient": "43.6236462524514510872240088081882708894313335573647536131145",
+          "denominator": 2000,
+          "lapse_residual": "1.38232849566784440878178275210696091937445778306141451698506e-79",
+          "q": "-1.40085827280617396163658982400376464731381665435938282660798",
+          "relative_error": "0.00188720163360783719669929484687476227584884864004478048589734"
+        },
+        {
+          "coefficient": "43.5825133718426810237758658916828595358317571045746829980789",
+          "denominator": 4000,
+          "lapse_residual": "4.17289115713677338928554556908734041079577167369123756514516e-79",
+          "q": "-1.40042880472885713902820256882131395682791274137113317749578",
+          "relative_error": "0.000942518871195832563871325354311756741709718659813990730557599"
+        },
+        {
+          "coefficient": "43.5619822864800952649294372857600645155204718627129107248497",
+          "denominator": 8000,
+          "lapse_residual": "1.31052488182272931192850190909803817821822447909056816020289e-78",
+          "q": "-1.40021431957871966147509402074767160574111507084072907666199",
+          "relative_error": "0.000470989473094089947861469946451028175084933600149296290611679"
+        }
+      ],
+      "predicted_coefficient": "43.5414747102485756455018629277928377307662288596950219816621",
+      "velocity": "-7/5"
+    },
+    {
+      "dps": 80,
+      "error_ratios": [
+        "1.99889567806969001254819447313",
+        "1.99944749438220458050513520918",
+        "1.9997236609427364678660600691"
+      ],
+      "items": [
+        {
+          "coefficient": "-9.53039993165504946400838928682153676938655099373109414238715",
+          "denominator": 1000,
+          "lapse_residual": "5.01843826672577703127614227128179790685148413468242179194124e-80",
+          "q": "0.666360274104726892937961957983040744209725119065931194768941",
+          "relative_error": "0.000897551462245239449506361012575266541653803799171506426570204"
+        },
+        {
+          "coefficient": "-9.53467842111285188860830353738032441889412503907551665702989",
+          "denominator": 2000,
+          "lapse_residual": "1.62652814981588001498271646631088785921858579773608685850285e-78",
+          "q": "0.666513413959379127950751795381750111794120441039866305361311",
+          "relative_error": "0.000449023664462566807698870049301902641367935019143803486194178"
+        },
+        {
+          "coefficient": "-9.53681943907917833554350108847173932400617890723123044355879",
+          "denominator": 4000,
+          "lapse_residual": "2.96928420553467681029823109653212901782586588906716619819912e-78",
+          "q": "0.66659002619597169260182039535406820548097540053650539145887",
+          "relative_error": "0.000224573871394061046241351693692261860946018935690717376380265"
+        },
+        {
+          "coefficient": "-9.53789039183759566135194655466037876773327520604637827833482",
+          "denominator": 8000,
+          "lapse_residual": "8.75491682272463462283069892091972883710691701633431311970764e-78",
+          "q": "0.666628342900746103268018583914239481208363804798075031272517",
+          "relative_error": "0.000112302452473953040523289665430967214729458473650987613535808"
+        }
+      ],
+      "predicted_coefficient": "-9.538961640623892687183510853384387747907661553009833657428",
+      "velocity": "2/3"
+    },
+    {
+      "dps": 80,
+      "error_ratios": [
+        "1.9783375292806993106063508447",
+        "1.9890201827050792540950231892",
+        "1.99447211928886529473534291922"
+      ],
+      "items": [
+        {
+          "coefficient": "232.693387334682947947527469454977929587649714681919964588728",
+          "denominator": 1000,
+          "lapse_residual": "5.43057407533937820528337127736183578154099485927585884856597e-80",
+          "q": "3.01737181091173884246211636543803516057414609753536943790846",
+          "relative_error": "0.00954445903686306605765290230815049084408977521839206920113357"
+        },
+        {
+          "coefficient": "233.802277924371684096598443948276236934051974347395195739859",
+          "denominator": 2000,
+          "lapse_residual": "7.51591714080513518625962645502589537786335308382513819284036e-80",
+          "q": "3.0087011777799783904081814568341416134596148909373383524538",
+          "relative_error": "0.00482448464713365731392924552932753714830050204056049471294763"
+        },
+        {
+          "coefficient": "234.365871389405292822467389272746984956727198557694988235949",
+          "denominator": 4000,
+          "lapse_residual": "7.64473469616241071218051153782865883264700214863548367376336e-80",
+          "q": "3.00435449157017728668232835744535651308545314964945045074193",
+          "relative_error": "0.00242555841769907510873817617137156523535254506362036929939001"
+        },
+        {
+          "coefficient": "234.650006849282468309819530562330110205254735774156063641248",
+          "denominator": 8000,
+          "lapse_residual": "6.61113288087251044550088572889303054230569817298424276121732e-79",
+          "q": "3.00217823224846550810246151036900143175816640720574768599316",
+          "relative_error": "0.00121614054879038111571227285964455941352479156724980682259796"
+        }
+      ],
+      "predicted_coefficient": "234.935721706809451809718277035436272948304406792154803912705",
+      "velocity": "3/1"
+    },
+    {
+      "dps": 120,
+      "error_ratios": [
+        "2.00460430855614700777638417239",
+        "2.00229585983082397597924030505",
+        "2.00114636321721952136507087006"
+      ],
+      "items": [
+        {
+          "coefficient": "43.7061961377891630232859795471330757008965108443582644616945",
+          "denominator": 1000,
+          "lapse_residual": "3.28571312451708433505502211854610111184437716186860030580314e-122",
+          "q": "-1.40171920754570319157358705128171846840457598684289935407651",
+          "relative_error": "0.00378309252584446956866775257774432887609941816347175783701915"
+        },
+        {
+          "coefficient": "43.6236462524514510872240088081882708894313335573647536131145",
+          "denominator": 2000,
+          "lapse_residual": "3.60976963206013941531603152914421671018526348932757762499063e-120",
+          "q": "-1.40085827280617396163658982400376464731381665435938282660798",
+          "relative_error": "0.00188720163360783719669929484687476227584884864004478048589734"
+        },
+        {
+          "coefficient": "43.5825133718426810237758658916828595358317571045746829980789",
+          "denominator": 4000,
+          "lapse_residual": "9.01929516795576813145436952248876066445189429243369231933557e-120",
+          "q": "-1.40042880472885713902820256882131395682791274137113317749578",
+          "relative_error": "0.000942518871195832563871325354311756741709718659813990730557599"
+        },
+        {
+          "coefficient": "43.5619822864800952649294372857600645155204718627129107248497",
+          "denominator": 8000,
+          "lapse_residual": "1.44252219566052732374617644228536634676983256907346828413587e-118",
+          "q": "-1.40021431957871966147509402074767160574111507084072907666199",
+          "relative_error": "0.000470989473094089947861469946451028175084933600149296290611679"
+        }
+      ],
+      "predicted_coefficient": "43.5414747102485756455018629277928377307662288596950219816621",
+      "velocity": "-7/5"
+    },
+    {
+      "dps": 120,
+      "error_ratios": [
+        "1.99889567806969001254819447313",
+        "1.99944749438220458050513520918",
+        "1.9997236609427364678660600691"
+      ],
+      "items": [
+        {
+          "coefficient": "-9.53039993165504946400838928682153676938655099373109414238715",
+          "denominator": 1000,
+          "lapse_residual": "1.59739270304569130815332760276745392296338355602821477780381e-119",
+          "q": "0.666360274104726892937961957983040744209725119065931194768941",
+          "relative_error": "0.000897551462245239449506361012575266541653803799171506426570204"
+        },
+        {
+          "coefficient": "-9.53467842111285188860830353738032441889412503907551665702989",
+          "denominator": 2000,
+          "lapse_residual": "1.37016324540008895960004761632856037115539718131468644528046e-118",
+          "q": "0.666513413959379127950751795381750111794120441039866305361311",
+          "relative_error": "0.000449023664462566807698870049301902641367935019143803486194178"
+        },
+        {
+          "coefficient": "-9.53681943907917833554350108847173932400617890723123044355879",
+          "denominator": 4000,
+          "lapse_residual": "4.13663587301878833283110433523928698291971841955007700101085e-120",
+          "q": "0.66659002619597169260182039535406820548097540053650539145887",
+          "relative_error": "0.000224573871394061046241351693692261860946018935690717376380265"
+        },
+        {
+          "coefficient": "-9.53789039183759566135194655466037876773327520604637827833482",
+          "denominator": 8000,
+          "lapse_residual": "1.43667620565131226023758814562750404736709724453391549721857e-118",
+          "q": "0.666628342900746103268018583914239481208363804798075031272517",
+          "relative_error": "0.000112302452473953040523289665430967214729458473650987613535808"
+        }
+      ],
+      "predicted_coefficient": "-9.538961640623892687183510853384387747907661553009833657428",
+      "velocity": "2/3"
+    },
+    {
+      "dps": 120,
+      "error_ratios": [
+        "1.9783375292806993106063508447",
+        "1.9890201827050792540950231892",
+        "1.99447211928886529473534291922"
+      ],
+      "items": [
+        {
+          "coefficient": "232.693387334682947947527469454977929587649714681919964588728",
+          "denominator": 1000,
+          "lapse_residual": "3.19808813528626861008943567589961746543468720588680536223152e-120",
+          "q": "3.01737181091173884246211636543803516057414609753536943790846",
+          "relative_error": "0.00954445903686306605765290230815049084408977521839206920113357"
+        },
+        {
+          "coefficient": "233.802277924371684096598443948276236934051974347395195739859",
+          "denominator": 2000,
+          "lapse_residual": "5.22299835921966031718911299948272944475550775051943533567706e-120",
+          "q": "3.0087011777799783904081814568341416134596148909373383524538",
+          "relative_error": "0.00482448464713365731392924552932753714830050204056049471294763"
+        },
+        {
+          "coefficient": "234.365871389405292822467389272746984956727198557694988235949",
+          "denominator": 4000,
+          "lapse_residual": "2.13002628136027856956606473908181611580203251361708978436132e-119",
+          "q": "3.00435449157017728668232835744535651308545314964945045074193",
+          "relative_error": "0.00242555841769907510873817617137156523535254506362036929939001"
+        },
+        {
+          "coefficient": "234.650006849282468309819530562330110205254735774156063641248",
+          "denominator": 8000,
+          "lapse_residual": "5.54875907697643235967429177064579212358720948278885274355051e-119",
+          "q": "3.00217823224846550810246151036900143175816640720574768599316",
+          "relative_error": "0.00121614054879038111571227285964455941352479156724980682259796"
+        }
+      ],
+      "predicted_coefficient": "234.935721706809451809718277035436272948304406792154803912705",
+      "velocity": "3/1"
+    }
+  ],
+  "outcome": "MIDPOINT_OBSTRUCTION_TANGENT_CORROBORATED",
+  "passed": 40,
+  "physical_tick_or_waves_derived": false,
+  "primary_read_after_independent_work": true,
+  "primary_sha256": "c335b8930e88ceb78f87cfb01c8ba868ba4ec37edfb9ace48d119cd8a82de7d2",
+  "protocol_commit": "45d90e2",
+  "quadratic_resultant": "-(q - 1)**2*(q**2 + 1)/4",
+  "refinement_computed": false,
+  "total": 40
+}
