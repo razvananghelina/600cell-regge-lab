@@ -137,6 +137,7 @@ scripts = [
     "verify_gravity_600cell_dust_worldline_dictionary_adversarial.py",
     "verify_gravity_600cell_particle_junction.py",
     "verify_gravity_600cell_particle_junction_adversarial.py",
+    "verify_gravity_flat_regge_wave_control.py",
     "verify_gravity_600cell_finite_height_asymptotic_map.py",
     "verify_gravity_600cell_finite_height_asymptotic_map_adversarial.py",
     "verify_gravity_600cell_finite_height_census.py",
