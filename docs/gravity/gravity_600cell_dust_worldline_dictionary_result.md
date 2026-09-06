@@ -152,6 +152,12 @@ theorem. No such stronger statement is imported into this result.
 
 ## Status and next action
 
+Follow-up: the [particle junction audit](gravity_600cell_particle_junction_result.md)
+now resolves a bounded part of this question. Interior stationarity cannot
+be imported onto singular vertices; branch B passes the restricted
+one-sided crossing test. A complete singular free-fall theorem and matter
+selection remain open. The old action dictionary below is unchanged.
+
 | Claim | Status |
 |---|---|
 | Exact clock change preserves the existing vertex action | DERIVED |

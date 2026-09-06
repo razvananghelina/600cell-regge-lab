@@ -14,7 +14,8 @@ active gate. The status note records the accepted checkpoint, complete
 hypotheses, exact artifact hashes and current numerical margins.
 
 Latest interpretation gates: the [branch-B closed-dust failure](gravity/gravity_600cell_branch_b_dust_correspondence_result.md)
-and the [vertex/central matter dictionary](gravity/gravity_600cell_dust_worldline_dictionary_result.md).
+and the [vertex/central matter dictionary](gravity/gravity_600cell_dust_worldline_dictionary_result.md),
+now supplemented by the [interior versus singular-vertex particle test](gravity/gravity_600cell_particle_junction_result.md).
 The latter reproduces known shell physics without adopting another matter
 model. Discrete admissibility in the older chain below is not a validated
 Einstein--dust interpretation. The PDF/SVG snapshots predate these audits;

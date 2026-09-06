@@ -282,23 +282,27 @@
     },
     {
       "id": "CTRL-DUST-WORLDLINES",
-      "title": "Vertex versus central-axis dust dictionary",
+      "title": "Dust prescriptions and regular versus singular particle junctions",
       "branch": "controls",
       "status": "DERIVED",
       "route_state": "METHOD_CONTROL",
-      "claim": "The same finite homogeneous gravity action has distinct vertex and central dust terms. Their lapse energies are M/r and M, with r=tau/T; static equality hides a nonzero quadratic matter difference. The external central constraint is monotone and bounds b by M/mu0.",
-      "scope": "Two declared worldline prescriptions, positive endpoints and rest mass, Lambda=0, common timelike-strut domain w^2<8/3 and central-only causal extension w^2<8. No matter selection, finite canonical history, global effective-fluid theorem or repair of branch B.",
+      "claim": "Vertex and central dust differ dynamically. At fixed two-frustum geometry, a regular interior comoving particle is stationary iff central or equal unfolded velocity. The singular vertex restricted-crossing criterion is instead q_next>=q_previous; branch B passes it, so the interior failure does not select central dust.",
+      "scope": "The action dictionary retains its two declared domains. The junction theorem holds only for future timelike paths confined to the corresponding two cells with a variable crossing point in their shared tetrahedron. No all-path singular free-fall theorem, matter selection, coupled particle solution or repair of branch B.",
       "hypotheses": [
         "the unchanged homogeneous cellular gravitational action with boundary term",
         "120 vertex particles or 600 central particles with the same total rest mass",
         "explicit Minkowski frusta and real timelike lateral hinges",
-        "lapse derivatives at fixed endpoint geometry; full chain rule retained"
+        "lapse derivatives at fixed endpoint geometry; full chain rule retained",
+        "particle junction variations hold geometry fixed and distinguish open interior neighborhoods from one-sided vertex cones"
       ],
       "evidence": [
         "docs/gravity/gravity_600cell_dust_worldline_dictionary_result.md",
         "docs/gravity/gravity_600cell_dust_worldline_dictionary_symbolic_correction.md",
         "reproducible/gravity_600cell_dust_worldline_dictionary.json",
-        "reproducible/gravity_600cell_dust_worldline_dictionary_adversarial.json"
+        "reproducible/gravity_600cell_dust_worldline_dictionary_adversarial.json",
+        "docs/gravity/gravity_600cell_particle_junction_result.md",
+        "reproducible/gravity_600cell_particle_junction.json",
+        "reproducible/gravity_600cell_particle_junction_adversarial.json"
       ],
       "depends_on": ["F-ACTION"],
       "search_terms": [
@@ -307,7 +311,11 @@
         "local normal energy Lorentz factor",
         "central dust midpoint bound",
         "Liu Williams particle convergence region",
-        "Dittrich Gielen Schander shell dust"
+        "Dittrich Gielen Schander shell dust",
+        "free fall particle junction variation",
+        "singular vertex one sided cone",
+        "proper time maximizing unfolded path",
+        "comoving interior geodesic"
       ]
     },
     {
@@ -956,7 +964,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "Preregister a known-answer flat-background tensor-wave observable/canonical-normalization control; this is independent of the homogeneous dust audit. For a physical 600-cell background first reconcile prescribed particle worldlines and their free-fall/junction equations with Liu-Williams 1502.03000 and the accepted vertex/central dictionary. Do not adopt central dust or start another branch census solely because its bound is attractive. Barrett truncated-branch identity remains open. Raw branch-B unit-circle replication stays paused; spatial k, physical polarizations and refined speed remain open."
+      "next_test": "Preregister the independent known-answer flat-background tensor observable and canonical-normalization control. The accepted particle junction audit refutes importing the interior free-fall test onto singular vertices; branch B passes only the restricted cone test, not full free fall or closed-dust correspondence. Do not switch to central dust or run another homogeneous census from this result. Full singular-star particle equations and Barrett branch identity remain open. Raw branch-B unit-circle replication stays paused; spatial k, physical polarizations and refined speed remain open."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",

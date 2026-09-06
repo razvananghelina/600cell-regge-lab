@@ -37,6 +37,15 @@ one active gate, existing evidence paths, an acyclic dependency graph,
 explicit reopening conditions for bounded no-go results, and exactly one
 registration of the verifier itself.
 
+## Latest particle-junction control
+
+`verify_gravity_600cell_particle_junction.py` passes `61/61` and
+`verify_gravity_600cell_particle_junction_adversarial.py` passes `26/26`.
+The second uses direct unfolded proper times, not the first's derivatives.
+Both preserve the distinction between regular interior stationarity and
+the restricted one-sided vertex condition. No roots or histories are
+recomputed. See the [result and protocols](../docs/gravity/gravity_600cell_particle_junction_result.md).
+
 ## Latest worldline dictionary control
 
 The registered pair is

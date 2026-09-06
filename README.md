@@ -10,6 +10,14 @@ evidence.
 
 ## Current result
 
+**Latest adversarial correction:** the free-fall test for an interior
+particle cannot be applied unchanged at a singular lattice vertex. An
+exact one-sided variation theorem and an independent proper-time bound
+pass `61/61` and `26/26`. Branch B passes this restricted vertex test;
+it still fails the closed-dust correspondence test below. This prevents
+selecting central dust by an invalid argument, not a new gravity claim.
+See the [particle junction result and full scope](docs/gravity/gravity_600cell_particle_junction_result.md).
+
 **Latest controlled comparison:** vertex dust and central-axis dust are not
 the same moving matter model. An exact action dictionary and independent
 Minkowski-particle calculation pass `23/23` and `18/18`. The difference

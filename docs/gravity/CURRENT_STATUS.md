@@ -10,6 +10,24 @@ alone.
 
 ## Active route
 
+**Latest completed audit:** [particle junction variations](gravity_600cell_particle_junction_result.md),
+primary `61/61` at `97bf75f`, derivative-free `26/26` at `7a7fe40`.
+Regular interior comoving stationarity holds exactly at the center or
+equal unfolded velocity. Vertex paths require one-sided variations:
+q_next>=q_previous gives a maximum of proper time in the cell-confined
+crossing class. Two of four old examples pass, including branch B; all
+four noncentral interior probes fail. This blocks the proposed shortcut
+from interior failure to selection of central dust. It is not a complete
+singular geodesic theorem or a repair of the closed-dust no-go.
+
+**Next actual calculation:** the independently available known-answer
+flat-background tensor observable/canonical-normalization control. Perform
+its map and primary-literature gate before freezing a specific operator.
+Do not continue homogeneous branch searches or revive the paused raw
+unit-circle calculation. The full singular-star matter problem remains
+open, but is not a dependency of the flat control. No subprocess is left
+running by the particle audit; no full suite was run.
+
 **Latest equation-level audit:** the
 [vertex/central dust dictionary](gravity_600cell_dust_worldline_dictionary_result.md)
 is corroborated, primary `23/23`, independent geometry `18/18`. The first
