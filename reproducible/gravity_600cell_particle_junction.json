@@ -1,0 +1,264 @@
+{
+  "acceptance": "PENDING_MECHANICALLY_DISTINCT_CORROBORATION",
+  "all_singular_paths_certified": false,
+  "branch_b_closed_dust_no_go_repaired": false,
+  "central_matter_selected": false,
+  "checks": {
+    "120 digits/v=1.5/q2=0.02125: exact sign dictionary": true,
+    "120 digits/v=1.5/q2=31.2792: exact sign dictionary": true,
+    "120 digits/v=3.0/q2=1.21092: exact sign dictionary": true,
+    "120 digits/v=3.0/q2=18.9308: exact sign dictionary": true,
+    "80 digits/v=1.5/q2=0.02125: exact sign dictionary": true,
+    "80 digits/v=1.5/q2=31.2792: exact sign dictionary": true,
+    "80 digits/v=3.0/q2=1.21092: exact sign dictionary": true,
+    "80 digits/v=3.0/q2=18.9308: exact sign dictionary": true,
+    "Hessian is the positive identity plus positive rank-one form": true,
+    "all twelve vertex cone generators point strictly inward": true,
+    "clock transformation is injective and recovers vertex momentum": true,
+    "complete stored positive-height physical census, no root search": true,
+    "decelerating vertex has a proper-time-increasing allowed variation": true,
+    "decreasing/center: direct crossing derivative and timelike domain": true,
+    "decreasing/center: regular residual zero criterion": true,
+    "decreasing/center: relabeling and full time reversal": true,
+    "decreasing/interior: direct crossing derivative and timelike domain": true,
+    "decreasing/interior: regular residual zero criterion": true,
+    "decreasing/interior: relabeling and full time reversal": true,
+    "decreasing/vertex: direct crossing derivative and timelike domain": true,
+    "decreasing/vertex: regular residual zero criterion": true,
+    "decreasing/vertex: relabeling and full time reversal": true,
+    "decreasing: full vertex cone criterion": true,
+    "equal_nonstatic/center: direct crossing derivative and timelike domain": true,
+    "equal_nonstatic/center: regular residual zero criterion": true,
+    "equal_nonstatic/center: relabeling and full time reversal": true,
+    "equal_nonstatic/interior: direct crossing derivative and timelike domain": true,
+    "equal_nonstatic/interior: regular residual zero criterion": true,
+    "equal_nonstatic/interior: relabeling and full time reversal": true,
+    "equal_nonstatic/vertex: direct crossing derivative and timelike domain": true,
+    "equal_nonstatic/vertex: regular residual zero criterion": true,
+    "equal_nonstatic/vertex: relabeling and full time reversal": true,
+    "equal_nonstatic: full vertex cone criterion": true,
+    "frozen composition artifact unchanged": true,
+    "increasing/center: direct crossing derivative and timelike domain": true,
+    "increasing/center: regular residual zero criterion": true,
+    "increasing/center: relabeling and full time reversal": true,
+    "increasing/interior: direct crossing derivative and timelike domain": true,
+    "increasing/interior: regular residual zero criterion": true,
+    "increasing/interior: relabeling and full time reversal": true,
+    "increasing/vertex: direct crossing derivative and timelike domain": true,
+    "increasing/vertex: regular residual zero criterion": true,
+    "increasing/vertex: relabeling and full time reversal": true,
+    "increasing: full vertex cone criterion": true,
+    "nonstatic off-center inertial control rejects an overbroad failure": true,
+    "nonzero vertex gradient does not refute a one-sided minimum": true,
+    "precision change preserves all four qualitative outcomes": true,
+    "proper-time action yields its three-dimensional gradient": true,
+    "radial momentum is strictly monotone on its timelike interval": true,
+    "strict convexity is analytic on the open timelike ball": true,
+    "turnaround/center: direct crossing derivative and timelike domain": true,
+    "turnaround/center: regular residual zero criterion": true,
+    "turnaround/center: relabeling and full time reversal": true,
+    "turnaround/interior: direct crossing derivative and timelike domain": true,
+    "turnaround/interior: regular residual zero criterion": true,
+    "turnaround/interior: relabeling and full time reversal": true,
+    "turnaround/vertex: direct crossing derivative and timelike domain": true,
+    "turnaround/vertex: regular residual zero criterion": true,
+    "turnaround/vertex: relabeling and full time reversal": true,
+    "turnaround: full vertex cone criterion": true,
+    "unit tetrahedron and outward vertex radii": true
+  },
+  "claim_scope": "Fixed geometry, shared-tetrahedron crossing variation, each segment in its corresponding cell",
+  "exact_controls": [
+    {
+      "case": "increasing",
+      "center": {
+        "formal_gradient_zero": true,
+        "gradient_norm_squared": "0"
+      },
+      "interior": {
+        "formal_gradient_zero": false,
+        "gradient_norm_squared": "462/3625 - 6*sqrt(145)/725"
+      },
+      "vertex": {
+        "complete_singular_geodesic_claim": false,
+        "cone_derivative": "-sqrt(58)/29 + sqrt(10)/5",
+        "formal_gradient_zero": false,
+        "gradient_norm_squared": "102/145 - 6*sqrt(145)/145",
+        "restricted_minimum": true
+      },
+      "w0": "1/2",
+      "w1": "1"
+    },
+    {
+      "case": "decreasing",
+      "center": {
+        "formal_gradient_zero": true,
+        "gradient_norm_squared": "0"
+      },
+      "interior": {
+        "formal_gradient_zero": false,
+        "gradient_norm_squared": "1902/63625 - 6*sqrt(2545)/12725"
+      },
+      "vertex": {
+        "complete_singular_geodesic_claim": false,
+        "cone_derivative": "-sqrt(58)/29 + sqrt(10)/25",
+        "formal_gradient_zero": false,
+        "gradient_norm_squared": "462/3625 - 6*sqrt(145)/725",
+        "restricted_minimum": false
+      },
+      "w0": "1/2",
+      "w1": "1/4"
+    },
+    {
+      "case": "equal_nonstatic",
+      "center": {
+        "formal_gradient_zero": true,
+        "gradient_norm_squared": "0"
+      },
+      "interior": {
+        "formal_gradient_zero": true,
+        "gradient_norm_squared": "0"
+      },
+      "vertex": {
+        "complete_singular_geodesic_claim": false,
+        "cone_derivative": "0",
+        "formal_gradient_zero": true,
+        "gradient_norm_squared": "0",
+        "restricted_minimum": true
+      },
+      "w0": "1/2",
+      "w1": "1/2"
+    },
+    {
+      "case": "turnaround",
+      "center": {
+        "formal_gradient_zero": true,
+        "gradient_norm_squared": "0"
+      },
+      "interior": {
+        "formal_gradient_zero": false,
+        "gradient_norm_squared": "12/125"
+      },
+      "vertex": {
+        "complete_singular_geodesic_claim": false,
+        "cone_derivative": "-2*sqrt(58)/29",
+        "formal_gradient_zero": false,
+        "gradient_norm_squared": "12/29",
+        "restricted_minimum": false
+      },
+      "w0": "1/2",
+      "w1": "-1/2"
+    }
+  ],
+  "outcome": "INTERIOR_AND_VERTEX_CRITERIA_DIFFER",
+  "passed": 61,
+  "precision_records": [
+    {
+      "digits": 80,
+      "rows": [
+        {
+          "full_particle_equations_certified": false,
+          "incoming_v": "1.5",
+          "interior_radial_residual_per_mass": "1.829134487270451",
+          "interior_stationary": false,
+          "q0": "9.618002653341898",
+          "q1": "0.02125943371096921",
+          "vertex_cone_derivative_per_mass": "-4.798371609815464",
+          "vertex_restricted_minimum": false,
+          "w0": "1.609952995941068",
+          "w1": "0.02125763234834642"
+        },
+        {
+          "full_particle_equations_certified": false,
+          "incoming_v": "1.5",
+          "interior_radial_residual_per_mass": "-0.03180857172552826",
+          "interior_stationary": false,
+          "q0": "9.618002653341898",
+          "q1": "31.27922362082526",
+          "vertex_cone_derivative_per_mass": "10.83061048374168",
+          "vertex_restricted_minimum": true,
+          "w0": "1.609952995941068",
+          "w1": "1.630772284857392"
+        },
+        {
+          "full_particle_equations_certified": false,
+          "incoming_v": "3.0",
+          "interior_radial_residual_per_mass": "0.177347436531584",
+          "interior_stationary": false,
+          "q0": "1.547565406365226",
+          "q1": "1.210923621119564",
+          "vertex_cone_derivative_per_mass": "-0.1683208926228311",
+          "vertex_restricted_minimum": false,
+          "w0": "1.123280916892024",
+          "w1": "0.9726761642281011"
+        },
+        {
+          "full_particle_equations_certified": false,
+          "incoming_v": "3.0",
+          "interior_radial_residual_per_mass": "-0.6800735080158318",
+          "interior_stationary": false,
+          "q0": "1.547565406365226",
+          "q1": "18.93087775428898",
+          "vertex_cone_derivative_per_mass": "8.691656173961878",
+          "vertex_restricted_minimum": true,
+          "w0": "1.123280916892024",
+          "w1": "1.626951364409443"
+        }
+      ]
+    },
+    {
+      "digits": 120,
+      "rows": [
+        {
+          "full_particle_equations_certified": false,
+          "incoming_v": "1.5",
+          "interior_radial_residual_per_mass": "1.829134487270451",
+          "interior_stationary": false,
+          "q0": "9.618002653341898",
+          "q1": "0.02125943371096921",
+          "vertex_cone_derivative_per_mass": "-4.798371609815464",
+          "vertex_restricted_minimum": false,
+          "w0": "1.609952995941068",
+          "w1": "0.02125763234834642"
+        },
+        {
+          "full_particle_equations_certified": false,
+          "incoming_v": "1.5",
+          "interior_radial_residual_per_mass": "-0.03180857172552826",
+          "interior_stationary": false,
+          "q0": "9.618002653341898",
+          "q1": "31.27922362082526",
+          "vertex_cone_derivative_per_mass": "10.83061048374168",
+          "vertex_restricted_minimum": true,
+          "w0": "1.609952995941068",
+          "w1": "1.630772284857392"
+        },
+        {
+          "full_particle_equations_certified": false,
+          "incoming_v": "3.0",
+          "interior_radial_residual_per_mass": "0.177347436531584",
+          "interior_stationary": false,
+          "q0": "1.547565406365226",
+          "q1": "1.210923621119564",
+          "vertex_cone_derivative_per_mass": "-0.1683208926228311",
+          "vertex_restricted_minimum": false,
+          "w0": "1.123280916892024",
+          "w1": "0.9726761642281011"
+        },
+        {
+          "full_particle_equations_certified": false,
+          "incoming_v": "3.0",
+          "interior_radial_residual_per_mass": "-0.6800735080158318",
+          "interior_stationary": false,
+          "q0": "1.547565406365226",
+          "q1": "18.93087775428898",
+          "vertex_cone_derivative_per_mass": "8.691656173961878",
+          "vertex_restricted_minimum": true,
+          "w0": "1.123280916892024",
+          "w1": "1.626951364409443"
+        }
+      ]
+    }
+  ],
+  "source_sha256": "d4e36141863bd2ae515b96eeeff4f50eb087016cca8cfb6f4b1e3355d6fba447",
+  "total": 61
+}
