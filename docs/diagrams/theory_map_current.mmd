@@ -23,6 +23,7 @@ flowchart TB
         H6["H-INFINITE-LIMIT<br/>convergence / total duration open"]
         H7["H-UNIVERSAL-LIMIT<br/>continuous fixed family"]
         H8["H-GENERIC-BASIN<br/>generic incoming basin open"]
+        H9["H-DUST-CORRESPONDENCE<br/>branch B fails closed-dust bound"]
     end
 
     subgraph NH["Nonhomogeneous canonical response"]
@@ -39,7 +40,7 @@ flowchart TB
         NC["P-INTRINSIC-CURVATURE-CARRIER<br/>only global scale removed: bounded no-go"]
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
         NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
-        N7["P-WAVES<br/>ACTIVE: physical carrier + dispersion"]
+        N7["P-WAVES<br/>ACTIVE: known-answer tensor calibration"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -66,6 +67,9 @@ flowchart TB
     H2 --> H4 --> H5
     H3 -. local-selector firewall .-> H4
     H5 --> H6
+    F1 --> H9
+    H5 --> H9
+    H9 -. background-interpretation obstruction .-> N7
     F1 --> H7
     H5 --> H8
 
@@ -136,7 +140,7 @@ flowchart TB
 
     class F0,F1,L0 foundation;
     class H1,H4,H5,N1,N2,N4,N5,L1 accepted;
-    class H2,H3,H7,N3,N6,NL,NS,NC,NH3,NQ,S1,L2 noGo;
+    class H2,H3,H7,H9,N3,N6,NL,NS,NC,NH3,NQ,S1,L2 noGo;
     class H6,H8,N6R,N8,D0,CL,S3,L3 open;
     class S2,L7 blocked;
     class N7,L4 active;

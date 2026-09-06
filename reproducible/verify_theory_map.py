@@ -120,7 +120,9 @@ check(
     "schema and authority are frozen",
     data.get("schema_version") == 2
     and data.get("authority") == "docs/THEORY_MAP.md"
-    and data.get("updated") == "2026-08-24",
+    and isinstance(data.get("updated"), str)
+    and re.fullmatch(r"\d{4}-\d{2}-\d{2}", data["updated"]) is not None
+    and f"Updated: {data['updated']}" in MARKDOWN_PATH.read_text(),
 )
 
 check(
@@ -296,7 +298,7 @@ check(
 check(
     "the human dependency audit records the missing-object rule and all corrected chronology/control edges",
     "What concrete object in the target becomes impossible to define" in dependency_audit
-    and "`39` records" in dependency_audit
+    and f"`{len(dependency_edges)}` records" in dependency_audit
     and "H-EXTENDIBILITY -> H-UNIVERSAL-LIMIT" in dependency_audit
     and "P-CONSTRAINT-QUOTIENT -> P-REFINEMENT-CONSTRAINT" in dependency_audit
     and "R-FRIEDMANN -> P-CONTINUUM-LIMIT" in dependency_audit,

@@ -10,6 +10,17 @@ evidence.
 
 ## Current result
 
+**2026-09-06 physical correspondence correction:** the mathematically
+continuable branch B below is **not** a validated closed Einstein--dust
+cosmology. Its second outgoing slice has an equal-volume radius about
+`2.87` times the maximum allowed by its conserved rest mass (`2.93` with
+the published static calibration). Every state in the invariant region
+fails the same clock-independent bound. The primary and mechanically
+different ADM/direct-action checks pass `15/15` and `16/16`.
+See the [bounded result and full hypotheses](docs/gravity/gravity_600cell_branch_b_dust_correspondence_result.md).
+This retains the discrete existence theorems, but withdraws their automatic
+Friedmann interpretation. It does not exclude other branches or refinements.
+
 The strongest current statement is global in discrete step number but still
 deliberately narrow in physical scope.
 
@@ -50,12 +61,13 @@ successor at every later finite step in the frozen homogeneous model.  It
 does not prove convergence, infinite total proper duration, completeness, a
 local evolution law or a fundamental time quantum.
 
-The latest physical continuation is
+The latest recorded continuation satisfying the discrete admissibility gates
+(not the Einstein--dust correspondence test) is
 
 ```text
-q5    = 1006.53493784425818414892...
-h5    = 0.002163977529932147004...
-L5/L4 = 3.17811898858662493889...
+q5    = 1006.53
+h5    = 0.00216398
+L5/L4 = 3.17812
 ```
 
 The limiting map explains the large-slope self-similarity but also supplies a
@@ -63,10 +75,10 @@ negative: it fixes a continuum of boundary states and therefore selects no
 universal ratio. The invariant-region theorem removes the finite-horizon
 weakness. The incoming census shows that the `v=3/2` pattern persists at
 adjacent diagnostic inputs but is not representative of the full domain. The
-continuum basin remains **OPEN**: the next mathematical gate is an interval
-certificate, while the next physical gate is a geometry-selected
-nonhomogeneous perturbation reconciled with the existing anisotropic no-go
-results.
+continuum basin remains **OPEN**. These mathematical questions do not cure
+the new physical correspondence failure. The next physical step is a
+known-answer calibration of wave observables and a controlled choice of
+background, not another raw spectral census on branch B.
 Another isolated slab is not enough.
 
 ## Latest nonhomogeneous canonicity gate
@@ -105,9 +117,11 @@ codimension.  The targeted verifier passes `14/14`.
 
 This is a **DERIVED BOUNDED NO-GO** for an exact local constraint quotient on
 the fixed coarse two-slab action. Weak but nonzero pseudo-constraint
-directions cannot be removed by a chosen threshold. The single active gate is
-now constraint restoration under a coherent refinement or improved-action
-family.
+directions cannot be removed by a chosen threshold. Constraint restoration
+under coherent refinement remains independently open. The single active
+gate is `P-WAVES`, now at known-answer physical calibration; raw branch-B
+unit-circle refinement is paused. See the authoritative
+[theory map](docs/THEORY_MAP.md).
 
 The first refinement feasibility theorem has passed. The normalized
 `K0 -> K1` midpoint construction canonically transports all 7920 coarse

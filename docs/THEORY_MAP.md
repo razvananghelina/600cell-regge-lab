@@ -1,6 +1,6 @@
 # Authoritative theory map
 
-Updated: 2026-08-24
+Updated: 2026-09-06
 
 This is the navigation and duplication-control map for the active public
 600-cell Regge programme.  It is not a promotional summary.  Every route has
@@ -17,6 +17,8 @@ Rendered snapshot: [current theory-map PDF](diagrams/theory_map_current.pdf)
 ([SVG](diagrams/theory_map_current.svg),
 [Mermaid source](diagrams/theory_map_current.mmd)).  The JSON registry and
 this Markdown file remain authoritative if a rendered snapshot becomes stale.
+The PDF/SVG snapshot predates the 2026-09-06 correspondence result; only the
+Markdown/JSON and Mermaid source are current. No PDF was rebuilt.
 
 ## How to use the map
 
@@ -67,6 +69,7 @@ flowchart TB
         H6["H-INFINITE-LIMIT<br/>convergence / total duration open"]
         H7["H-UNIVERSAL-LIMIT<br/>continuous fixed family"]
         H8["H-GENERIC-BASIN<br/>generic incoming basin open"]
+        H9["H-DUST-CORRESPONDENCE<br/>branch B fails closed-dust bound"]
     end
 
     subgraph NH["Nonhomogeneous canonical response"]
@@ -82,7 +85,7 @@ flowchart TB
         NC["P-INTRINSIC-CURVATURE-CARRIER<br/>only global scale removed: bounded no-go"]
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
         NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
-        N7["P-WAVES<br/>ACTIVE: physical carrier + dispersion"]
+        N7["P-WAVES<br/>ACTIVE: known-answer tensor calibration"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -107,6 +110,9 @@ flowchart TB
     H2 --> H4 --> H5
     H3 -. local-selector firewall .-> H4
     H5 --> H6
+    F1 --> H9
+    H5 --> H9
+    H9 -. background-interpretation obstruction .-> N7
     F1 --> H7
     H5 --> H8
 
@@ -163,7 +169,7 @@ flowchart TB
 
     class F0,F1 foundation;
     class H1,H4,H5,N1,N2,N4,N5 accepted;
-    class H2,H3,H7,N3,N6,NL,NS,NC,NH3,NQ,S1 noGo;
+    class H2,H3,H7,H9,N3,N6,NL,NS,NC,NH3,NQ,S1 noGo;
     class H6,H8,N6R,N8,D0,CL,S3 open;
     class S2 blocked;
     class N7 active;
@@ -187,6 +193,7 @@ purple node is the only active calculation.
 | `H-LOCAL-SELECTORS` | DERIVED | BOUNDED_NO_GO | Causality, orientation, real branch and local regularity do not select between them | [selector audit](gravity/gravity_600cell_finite_height_selector_result.md) |
 | `H-EXTENDIBILITY` | STRUCTURAL | ACCEPTED | Branch A dies; branch B has the accepted third, fourth and fifth continuations | [third-slab result](gravity/gravity_600cell_finite_height_third_slab_result.md) |
 | `H-INVARIANT-REGION` | DERIVED | ACCEPTED | The accepted branch has one successor at every prescribed finite step | [invariant-region theorem](gravity/gravity_600cell_finite_height_invariant_region_result.md) |
+| `H-DUST-CORRESPONDENCE` | DERIVED | BOUNDED_NO_GO | The branch-B equal-volume radius violates the closed-dust mass bound at L2 and throughout D; no clock-only or fixed-calibration rescue of the complete history | [correspondence result](gravity/gravity_600cell_branch_b_dust_correspondence_result.md) |
 | `H-INFINITE-LIMIT` | OPEN | OPEN_GATE | Convergence, infinite total proper duration and completeness are not proved | [invariant-region limits](gravity/gravity_600cell_finite_height_invariant_region_result.md) |
 | `H-UNIVERSAL-LIMIT` | DERIVED | BOUNDED_NO_GO | The compactified boundary contains a continuous fixed family, not one universal endpoint | [asymptotic map](gravity/gravity_600cell_finite_height_asymptotic_map_result.md) |
 | `H-GENERIC-BASIN` | OPEN | OPEN_GATE | The finite census has 36 signatures; only a local neighbourhood of the representative tree is certified | [basin census](gravity/gravity_600cell_finite_height_incoming_basin_discovery_result.md) |
@@ -208,7 +215,7 @@ purple node is the only active calculation.
 | `P-INTRINSIC-CURVATURE-CARRIER` | DERIVED | BOUNDED_NO_GO | The complete raw deficit response has exact rank 719 with only the global-scale kernel; the intrinsic Regge Hessian has rank 720, so neither selects a nontrivial local carrier | [intrinsic-curvature result](gravity/gravity_600cell_current_intrinsic_curvature_carrier_result.md) |
 | `P-H3-JACOBI-INTERTWINING` | DERIVED | BOUNDED_NO_GO | Complete simultaneous diagonalization of the current recurrence by intrinsic `H_3` is false; the two independent routes have 24 common resolved-mixing cells | [intertwining result](gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md) |
 | `P-FULL-QEP-NONEXPANSION` | DERIVED | BOUNDED_NO_GO | The direct quadratic-polynomial route resolves roots outside `|z|=23/20` in all 28 mandatory cells; universal frozen strong nonexpansion is false | [full-QEP result](gravity/gravity_600cell_current_full_qep_replication_result.md) |
-| `P-WAVES` | OPEN | ACTIVE_GATE | The temporal recurrence is canonical but has schedule-stable expanding roots; no physical carrier, spatial `k`, unit-circle dispersion or polarization count is derived | [current Jacobi](gravity/gravity_600cell_finite_height_jacobi_result.md); [full-QEP no-go](gravity/gravity_600cell_current_full_qep_replication_result.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | Known-answer tensor calibration and justified background are next; raw unit-circle work is paused and no physical carrier, spatial `k` or polarization count is derived | [current Jacobi](gravity/gravity_600cell_finite_height_jacobi_result.md); [background correction](gravity/gravity_600cell_branch_b_dust_correspondence_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -216,6 +223,12 @@ purple node is the only active calculation.
 | `P-MATTER-SM` | OPEN | OPEN_GATE | Matter construction is an independent open branch, not an output of gravity refinement; no particles, masses, gauge algebra or Standard-Model sector are derived | [repository scope](../README.md) |
 
 ## No-go ledger and reopening rules
+
+`H-DUST-CORRESPONDENCE` closes the declared branch-B/closed-FLRW-dust
+identification. Reopening requires a different physically justified
+background or controlled refinement with matched data. A new clock or
+constant conversion factor cannot repair the complete fixed history.
+It is not a no-go for Regge gravity or physical waves.
 
 | Route | Closed claim under the stated hypotheses | What would legitimately reopen it |
 |---|---|---|
@@ -233,14 +246,22 @@ purple node is the only active calculation.
 
 ## Current decision path
 
-**2026-09-06 review preflight:** before further raw-wave root classification,
-the active `P-WAVES` interpretation audit checks whether its branch-B
-background can represent closed Einstein--dust cosmology at all. The
-[prospective protocol](gravity/gravity_600cell_branch_b_dust_correspondence_protocol.md)
-fixes intrinsic volume, both published mass conventions, and a
-clock-independent necessary bound. This is a change of research priority,
-not a new hard dependency for computing a temporal matrix. The pending
-sector-zero replication has not been executed or accepted.
+**2026-09-06 physical correction:** the [correspondence audit](gravity/gravity_600cell_branch_b_dust_correspondence_result.md)
+passed its primary `15/15` and independent `16/16` checks. Branch B fails
+the declared closed Einstein--dust correspondence. Its exact discrete
+existence and response matrices remain mathematical results, not validated
+cosmological wave backgrounds. The next active `P-WAVES` task is a
+known-answer tensor-wave calibration with action-derived observables and
+normalization. This is a priority change, not a hard dependency on the
+failure for defining waves. The pending sector-zero replication remains
+unexecuted and unaccepted. All following dated spectral conclusions retain
+only their explicitly bounded structural interpretation.
+
+The post-result primary-source search also found an explicit non-Friedmann
+unbounded-expansion root pair in Barrett et al., arXiv:gr-qc/9411008,
+section 6. An equation-level comparison with our action and canonical data
+is the next cheap background check; qualitative resemblance does not prove
+branch identity. It does not block an independent known-answer tensor test.
 
 The only active route is `P-WAVES`.  The earlier coarse gate,
 `P-CONSTRAINT-QUOTIENT`, is now a bounded no-go: all accepted first/second

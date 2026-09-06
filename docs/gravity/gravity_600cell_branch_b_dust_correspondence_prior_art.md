@@ -90,3 +90,13 @@ A fixed coarse discrepancy is not a no-go for all Regge refinements or for
 600-cell geometry. An incompatible branch must not be renamed inflation,
 dark energy, or emergent time. Conversely, matching this necessary bound
 would not prove the full dynamics or wave content correct.
+
+## Post-result reconciliation, not part of the frozen pre-result gate
+
+After the primary and independent computations, inspection of
+[Barrett et al.](https://arxiv.org/pdf/gr-qc/9411008), section 6, found an
+explicit discussion of non-Friedmann root pairs expanding without limit
+from finite volume. This is stronger qualitative prior art than the
+general pseudo-constraint literature. The present branch has not been
+identified algebraically with that paper's truncated-system root. The
+qualitative effect is KNOWN; the specific equation dictionary is OPEN.

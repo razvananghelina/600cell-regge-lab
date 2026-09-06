@@ -164,7 +164,10 @@ R'(q)=4*pi*(m-mu(q))/q^2.
 
 The already certified unimodality of `mu` leaves only the outer positive root
 as a possible positive-height solution.  `q=0` is excluded by
-`m<=2/5<mu(0)=30`.  On the negative axis a physical root would require
+`m<=2/5<mu(0)=90*[2*pi-5*acos(1/3)]/pi`, approximately `3.67805`.
+The earlier printed value `30` was a documentation error; see the
+[2026-09-06 correspondence audit](gravity_600cell_branch_b_dust_correspondence_result.md).
+On the negative axis a physical root would require
 `m<mu<2m`; the rigorous tail margin above prevents its momentum correction
 from cancelling `p(q)-pi_plus`.  Therefore the successor found inside `D` is
 the only physical real root.

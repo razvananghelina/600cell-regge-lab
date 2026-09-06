@@ -1,6 +1,6 @@
 # Current gravity status
 
-Updated: 2026-08-24
+Updated: 2026-09-06
 
 This is the authoritative resume bookmark for the active gravity route.  Read
 `CLAUDE.md`, `docs/THEORY_MAP.md`, this file, `git status --short`, and the
@@ -9,6 +9,36 @@ acceptance from an uncommitted artifact, a dimension match, or a modular rank
 alone.
 
 ## Active route
+
+**Current interpretation supersedes the historical diagnostics below:**
+the branch-B [closed-dust correspondence audit](gravity_600cell_branch_b_dust_correspondence_result.md)
+is a **DERIVED BOUNDED NO-GO**, primary `15/15`, independent `16/16`.
+The second outgoing equal-volume radius exceeds the closed-dust maximum by
+a factor `2.8684` (`2.9264` with the published calibration). All states in
+the accepted invariant domain have a factor greater than `9`. This is
+independent of a clock convention, but is not a no-go for other Regge
+backgrounds, refinements or physical waves.
+
+The single active `P-WAVES` gate now requires known-answer tensor-wave
+calibration and a physically justified background. The Neumann sector-zero
+replication registered at `7d8fc52` remains **not run**, paused by the review;
+do not silently resume it as the next physics calculation. The next action
+must pass the map/prior-art gates and distinguish real wave observables
+from frozen raw-coordinate roots. No full suite has been authorized.
+
+**New primary-source lead:** Barrett et al., arXiv:gr-qc/9411008, section 6,
+already describe a non-Friedmann root pair expanding without bound from a
+finite initial volume. Before any large matrix run, compare their equations
+6.4/6.7, their omitted equations and physical root convention with our
+complete cellular action/canonical data. Do not assert branch identity from
+qualitative resemblance. This equation-level background audit and a
+known-answer tensor control can be formulated independently.
+
+Current provenance: prior-art `23ff02a`, primary protocol `7fa4a08`, primary
+artifact `de9f6b2`; adversarial protocol `89ef33c`, preserved numerical
+failure `5930a4a`, exact-input correction `b3ab50c`, final artifact `3ff4a9a`.
+
+### Historical structural work through 2026-08-24
 
 The single active gate is `P-WAVES` in the authoritative theory map.  The
 refinement-constraint route remains independently open, while the former

@@ -1,6 +1,6 @@
 # Hard-dependency audit
 
-Date: 2026-08-24
+Date: 2026-08-24; updated 2026-09-06.
 
 ## Purpose
 
@@ -15,7 +15,7 @@ which merely motivated, preceded, obstructed or calibrated another route is
 represented as a dotted control edge or omitted from `depends_on`.
 
 The complete machine-readable answer is the `dependency_edges` array in
-[`theory_map.json`](theory_map.json).  Every one of its `39` records now
+[`theory_map.json`](theory_map.json).  Every one of its `41` records now
 contains both:
 
 - `provides`: the object supplied by the source;
@@ -78,6 +78,15 @@ duplicated in prose, so the verifier can detect missing, extra and duplicate
 records.
 
 ## Active-route consequence
+
+**2026-09-06 addition:** `H-DUST-CORRESPONDENCE` has hard inputs from
+`F-ACTION` (conserved mass and branch definition) and `H-INVARIANT-REGION`
+(the set and continued history covered by its global claim), bringing the
+record count from 39 to 41. Its arrow to `P-WAVES` is dotted: the
+correspondence failure does not construct a wave observable or forbid an
+independent known-answer wave control. It changes the research priority and
+invalidates automatic interpretation of branch B as Einstein--dust FLRW.
+The next paragraphs describe the earlier structural spectral tests.
 
 The bounded `P-H3-JACOBI-INTERTWINING` subroute has exactly two hard inputs:
 

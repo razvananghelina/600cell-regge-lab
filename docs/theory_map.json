@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-08-24",
+  "updated": "2026-09-06",
   "authority": "docs/THEORY_MAP.md",
   "active_gate": "P-WAVES",
   "status_labels": [
@@ -20,6 +20,8 @@
     "PATTERN_CONTROL"
   ],
   "dependency_edges": [
+    {"source": "F-ACTION", "target": "H-DUST-CORRESPONDENCE", "provides": "the conserved worldline mass and fixed cellular action defining the audited dust branch", "target_undefined_without": "the mass entering the continuum comparison would have no fixed dynamical identification"},
+    {"source": "H-INVARIANT-REGION", "target": "H-DUST-CORRESPONDENCE", "provides": "the all-state domain and its continuing branch history for the global correspondence statement", "target_undefined_without": "the whole-domain and every-future-step claim would lack its certified set of evolving states"},
     {"source": "F-CARRIER", "target": "F-ACTION", "provides": "the 600-cell incidence complex and labelled spatial simplices on which the slab action is evaluated", "target_undefined_without": "the simplex sums and hinge incidences in the fixed slab action would have no declared domain"},
     {"source": "F-ACTION", "target": "H-ONE-SLAB", "provides": "the homogeneous Euler-Lagrange and boundary Legendre equations whose positive-height roots are classified", "target_undefined_without": "the root equations defining a one-slab solution would be absent"},
     {"source": "H-ONE-SLAB", "target": "H-NONUNIQUE", "provides": "the accepted first outgoing canonical state used as the input to the second-slab root problem", "target_undefined_without": "the second-slab branch equation would lack its incoming canonical state"},
@@ -245,6 +247,37 @@
         "unique successor induction",
         "m less than two fifths x 125"
       ]
+    },
+    {
+      "id": "H-DUST-CORRESPONDENCE",
+      "title": "Branch B fails closed Einstein--dust correspondence",
+      "branch": "homogeneous",
+      "status": "DERIVED",
+      "route_state": "BOUNDED_NO_GO",
+      "claim": "The second outgoing branch-B slice exceeds the closed-dust maximum equal-volume radius by factors 2.8684 or 2.9264 under the native or published-static mass dictionary. Every state in D has Q>9, and r>3 forbids complete-history rescue by any fixed finite positive linear radius/mass recalibration.",
+      "scope": "Fixed regular homogeneous 600-cell branch B, v=3/2 finite witness and the inherited invariant domain, compared with real closed FLRW Einstein gravity with positive conserved dust and Lambda=0. No claim about all Regge refinements or inhomogeneous solutions.",
+      "hypotheses": [
+        "the unchanged cellular Regge action and its conserved worldline mass",
+        "equal intrinsic spatial volume defines a=kappa*L",
+        "native rest-mass identity or the fixed published turning-point mass calibration",
+        "real homogeneous expansion rate, positive spatial FLRW curvature and zero Lambda",
+        "the accepted domain 0<m<=2/5, x>=125 for the all-state conclusion"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_600cell_branch_b_dust_correspondence_result.md",
+        "reproducible/gravity_600cell_branch_b_dust_correspondence.json",
+        "reproducible/gravity_600cell_branch_b_dust_correspondence_adversarial.json"
+      ],
+      "depends_on": ["F-ACTION", "H-INVARIANT-REGION"],
+      "search_terms": [
+        "branch B Friedmann correspondence",
+        "closed dust maximum volume",
+        "ADM mass radius bound",
+        "runaway expanding branch",
+        "recollapse conserved mass clock independent"
+      ],
+      "kill_scope": "Identifying this complete branch-B history with real closed FLRW conserved dust under the declared dictionaries; a clock change or fixed finite positive linear recalibration cannot rescue the history.",
+      "reopen_condition": "A different on-shell background or a coherently refined action and matched physical data with demonstrated correspondence. Changed matter or dictionary requires independent physical justification and is a different hypothesis set, not a clock-only repair."
     },
     {
       "id": "H-INFINITE-LIMIT",
@@ -892,7 +925,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "Background-interpretation preflight (2026-09-06): audit the accepted branch B against the clock-independent closed-dust volume/mass bound under the published dictionaries. Raw unit-circle runs are paused. Separately calibrate a physical wave criterion on known cosmological tensor modes; unit modulus in raw expanding coordinates is not necessary. The eventual common observable carrier and action-selected spatial operator defining k remain open."
+      "next_test": "Before another large matrix run, compare the cellular canonical equations and data with the non-Friedmann expanding root pair described in Barrett et al. gr-qc/9411008 section 6; identical qualitative behaviour does not prove branch identity. Independently preregister a known-answer tensor-wave observable/canonical-normalization control. A background with justified physical correspondence is required for a physical interpretation; raw branch-B unit-circle replication remains paused. The spatial operator, k, polarization count and refined speed remain open."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",
