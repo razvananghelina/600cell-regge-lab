@@ -16,6 +16,10 @@ hypotheses, exact artifact hashes and current numerical margins.
 Latest interpretation gates: the [branch-B closed-dust failure](gravity/gravity_600cell_branch_b_dust_correspondence_result.md)
 and the [vertex/central matter dictionary](gravity/gravity_600cell_dust_worldline_dictionary_result.md),
 now supplemented by the [interior versus singular-vertex particle test](gravity/gravity_600cell_particle_junction_result.md).
+
+Latest independent physics-method control:
+[flat Regge reproduces the leading Einstein wave operator](gravity/gravity_flat_regge_wave_control_result.md).
+This calibrates the method; it does not validate a curved 600-cell wave sector.
 The latter reproduces known shell physics without adopting another matter
 model. Discrete admissibility in the older chain below is not a validated
 Einstein--dust interpretation. The PDF/SVG snapshots predate these audits;

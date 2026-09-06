@@ -10,6 +10,23 @@ alone.
 
 ## Active route
 
+**Latest accepted method control:**
+[flat Regge Einstein-wave calibration](gravity_flat_regge_wave_control_result.md),
+exact primary `24/24` at `39e4594`, independent finite-star `31/31` at
+`49f372e`. All 15 edge types and 50 hinge types were retained. The leading
+metric symbol equals linearized Einstein with fixed normalization; two
+tensor polarizations survive modulo gauge at nonzero null momentum. An
+extra hyperdiagonal Hessian null carries curvature and is not gauge.
+This is an external flat-lattice control, not physical 600-cell waves.
+
+**Next actual task:** preregister the exact finite-frequency characteristic
+reduction of this accepted Lorentzian stencil at x phase `(3+4i)/5`, y=z
+spatial phases 1, and temporal phase variable. Keep the accidental null
+separate from gauge. Inspect Dittrich arXiv:2105.10808, IV.B.5,
+(4.8)--(4.9), for the relevant Euclidean metric-block precedent before
+importing any Lorentzian dispersion formula. No full suite and no paused
+curved-background root census. There is no live subprocess.
+
 **Latest completed audit:** [particle junction variations](gravity_600cell_particle_junction_result.md),
 primary `61/61` at `97bf75f`, derivative-free `26/26` at `7a7fe40`.
 Regular interior comoving stationarity holds exactly at the center or
@@ -20,13 +37,10 @@ four noncentral interior probes fail. This blocks the proposed shortcut
 from interior failure to selection of central dust. It is not a complete
 singular geodesic theorem or a repair of the closed-dust no-go.
 
-**Next actual calculation:** the independently available known-answer
-flat-background tensor observable/canonical-normalization control. Perform
-its map and primary-literature gate before freezing a specific operator.
-Do not continue homogeneous branch searches or revive the paused raw
-unit-circle calculation. The full singular-star matter problem remains
-open, but is not a dependency of the flat control. No subprocess is left
-running by the particle audit; no full suite was run.
+The independent flat control proposed after this particle audit is now
+completed above. The full singular-star matter problem remains open, but
+is not a dependency of that control or its finite-frequency extension.
+Do not restart homogeneous searches or the paused raw unit-circle census.
 
 **Latest equation-level audit:** the
 [vertex/central dust dictionary](gravity_600cell_dust_worldline_dictionary_result.md)

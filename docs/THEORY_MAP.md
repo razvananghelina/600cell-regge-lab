@@ -96,6 +96,7 @@ flowchart TB
         C4["CTRL-REFINED-H4-CONSTRAINT<br/>single refined constrained control"]
         C5["CTRL-NESTED-TANGENTIAL-CARRIER<br/>complete K600/K0/K1 displacement chain"]
         C6["CTRL-DUST-WORLDLINES<br/>matter differs; vertex free-fall test is one-sided"]
+        C7["CTRL-FLAT-REGGE<br/>Einstein wave calibration passes; finite roots next"]
     end
 
     subgraph SCALE["Scale and downstream physics"]
@@ -147,6 +148,7 @@ flowchart TB
     F0 --> C5
     F1 --> C6
     C6 -. matter-model comparison .-> N7
+    C7 -. external known-wave calibration .-> N7
     C3 -. refinement pattern .-> N6R
     C4 -. singular control .-> N6R
     C5 --> N6R
@@ -176,7 +178,7 @@ flowchart TB
     class H6,H8,N6R,N8,D0,CL,S3 open;
     class S2 blocked;
     class N7 active;
-    class C1,C2,C4,C5,C6 control;
+    class C1,C2,C4,C5,C6,C7 control;
     class C3 pattern;
 ```
 
@@ -210,6 +212,7 @@ purple node is the only active calculation.
 | `CTRL-REFINED-H4-CONSTRAINT` | DERIVED | METHOD_CONTROL | A different stationary barycentric `H4` sector has one exact internal null, a compatibility hyperplane and a schedule-independent constrained response | [null coupling](gravity/gravity_600cell_refined_h4_null_coupling_result.md); [constrained response](gravity/gravity_600cell_refined_h4_constrained_response_result.md) |
 | `CTRL-NESTED-TANGENTIAL-CARRIER` | DERIVED | METHOD_CONTROL | The complete `K600 -> K0 -> K1` chain transports the 360 source tangential directions with exact left inverses; the full `K0 -> K1` map also transports all 7920 K0 tangential directions | [complete chain](gravity/gravity_600cell_complete_nested_displacement_result.md) |
 | `CTRL-DUST-WORLDLINES` | DERIVED | METHOD_CONTROL | Matter placement changes the action. The regular-interior free-fall criterion cannot be imported onto singular vertices; branch B passes only the restricted vertex test. No replacement or complete free-fall theorem is selected | [action dictionary](gravity/gravity_600cell_dust_worldline_dictionary_result.md); [particle junction theorem and limits](gravity/gravity_600cell_particle_junction_result.md) |
+| `CTRL-FLAT-REGGE` | DERIVED | METHOD_CONTROL | External flat Regge control reproduces the full leading Einstein symbol and two tensor polarizations, while separating a curvature-carrying accidental null from gauge. Finite-spacing dispersion and 600-cell waves remain open | [calibration and limits](gravity/gravity_flat_regge_wave_control_result.md) |
 | `R-FRIEDMANN` | PATTERN | PATTERN_CONTROL | Three refinement levels approach the homogeneous Friedmann acceleration; no convergence theorem | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONSTRAINT-QUOTIENT` | DERIVED | BOUNDED_NO_GO | The regular two-slab map has open pre/post images and no exact local quotient selected by coarse Legendre degeneracy | [bounded no-go](gravity/gravity_600cell_finite_height_constraint_quotient_result.md) |
@@ -228,14 +231,22 @@ purple node is the only active calculation.
 
 ## No-go ledger and reopening rules
 
+`CTRL-FLAT-REGGE` is accepted as an external known-answer control,
+primary `24/24`, finite-star adversary `31/31`. Gauge, curvature and action
+kernels must be distinguished even on a flat lattice. Next is its exact
+finite-frequency characteristic structure, not another 600-cell raw-root
+census. This control has no hard dependency on the homogeneous background
+or matter selection; its dotted arrow is methodological, not a claim of
+physical inheritance.
+
 `CTRL-DUST-WORLDLINES` fixes the matter dictionary (`23/23`, `18/18`) and
 now the bounded particle junction theorem (`61/61`, `26/26`). An interior
 comoving path is stationary exactly at the center or equal unfolded
 velocity. Singular vertices have one-sided cones: increasing vertex
 velocity passes this restricted test, including branch B. The interior
 failure therefore cannot select central dust. Full singular free fall is
-still open. The next calculation is the independent flat known-answer
-tensor control; raw branch-B spectra remain paused. No existing matter
+still open. The independent flat tensor control now passes, with its
+finite-frequency extension next; raw branch-B spectra remain paused. No existing matter
 action or closed-dust no-go is replaced.
 
 `H-DUST-CORRESPONDENCE` closes the declared branch-B/closed-FLRW-dust

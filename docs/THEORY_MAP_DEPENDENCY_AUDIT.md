@@ -29,6 +29,11 @@ edge or a bare chronology edge from entering the machine graph.
 
 ## Corrections found by the audit
 
+The external `CTRL-FLAT-REGGE` calibration has no hard dependency on the
+600-cell carrier or dust background. Its independently declared flat
+geometry supplies its domain, and its dotted connection to P-WAVES is a
+method control. Adding it leaves the 42 hard dependencies unchanged.
+
 Three former solid arrows failed the missing-object test.
 
 | Former arrow | Verdict | Correction |

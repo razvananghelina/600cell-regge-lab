@@ -319,6 +319,35 @@
       ]
     },
     {
+      "id": "CTRL-FLAT-REGGE",
+      "title": "External flat Regge Einstein-wave calibration",
+      "branch": "controls",
+      "status": "DERIVED",
+      "route_state": "METHOD_CONTROL",
+      "claim": "The complete leading metric pullback of the exact flat Regge symbol equals linearized Einstein with fixed normalization. Its null covector supports two tensor polarizations modulo four coordinate modes. The lattice also has a curvature-carrying hyperdiagonal quadratic null distinct from gauge.",
+      "scope": "External infinite Freudenthal hypercubic control, 15 edge and 50 hinge translation types, Lorentzian time step 1/2 and spatial steps 1, and a unit Euclidean comparator. Order-two metric symbol only; no finite-frequency dispersion or physical 600-cell waves.",
+      "hypotheses": [
+        "flat vacuum backgrounds, zero Lambda, all 24 chain simplices retained",
+        "signed squared-edge variations and the declared continued Regge action",
+        "edge-integral smooth-metric interpolation fixed before comparison",
+        "complete gauge and curvature stencils, with no prior mode deletion"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_flat_regge_wave_control_result.md",
+        "reproducible/gravity_flat_regge_wave_control.json",
+        "reproducible/gravity_flat_regge_wave_control_adversarial.json"
+      ],
+      "depends_on": [],
+      "search_terms": [
+        "flat Regge wave calibration",
+        "Freudenthal hypercubic Einstein symbol",
+        "hyperbody diagonal accidental null",
+        "gauge curvature Hessian distinction",
+        "Hamber Williams weak field tensor control",
+        "Dittrich 2105.10808 lattice projector"
+      ]
+    },
+    {
       "id": "H-INFINITE-LIMIT",
       "title": "Convergence and infinite-duration history",
       "branch": "homogeneous",
@@ -964,7 +993,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "Preregister the independent known-answer flat-background tensor observable and canonical-normalization control. The accepted particle junction audit refutes importing the interior free-fall test onto singular vertices; branch B passes only the restricted cone test, not full free fall or closed-dust correspondence. Do not switch to central dust or run another homogeneous census from this result. Full singular-star particle equations and Barrett branch identity remain open. Raw branch-B unit-circle replication stays paused; spatial k, physical polarizations and refined speed remain open."
+      "next_test": "The flat Einstein-symbol control is accepted at 24/24 and 31/31. Preregister and compute its finite-frequency characteristic structure at frozen x phase (3+4i)/5, with temporal phase variable; distinguish the all-frequency hyperdiagonal null from characteristic modes and check Dittrich 2105.10808 IV.B.5. Then address a justified curved background and observable dictionary. Do not resume the raw branch-B census or change matter from the bounded particle test. Physical 600-cell k, polarizations and speed remain open."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",

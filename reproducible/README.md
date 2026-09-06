@@ -39,6 +39,14 @@ registration of the verifier itself.
 
 ## Latest particle-junction control
 
+The newer independent wave calibration is
+`verify_gravity_flat_regge_wave_control.py` (`24/24`) and
+`verify_gravity_flat_regge_wave_control_adversarial.py` (`31/31`).
+It stores the complete exact flat Regge Hessian/curvature stencils and
+reproduces the full leading Einstein symbol. See the
+[external-control scope and provenance](../docs/gravity/gravity_flat_regge_wave_control_result.md).
+It does not execute the 600-cell wave census or the full suite.
+
 `verify_gravity_600cell_particle_junction.py` passes `61/61` and
 `verify_gravity_600cell_particle_junction_adversarial.py` passes `26/26`.
 The second uses direct unfolded proper times, not the first's derivatives.

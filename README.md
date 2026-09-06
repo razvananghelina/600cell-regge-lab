@@ -10,6 +10,15 @@ evidence.
 
 ## Current result
 
+**Known-wave calibration now passes:** on a separately declared flat
+hypercubic lattice, the Regge action reproduces the complete leading
+Einstein wave operator with no fitted normalization. Exact geometry
+(`24/24`) and an independent finite-star calculation (`31/31`) agree.
+The two leading tensor polarizations are distinguished from gauge and a
+known accidental lattice null. This is an external method control, not
+yet a wave result for the curved 600-cell. See the
+[calibration and remaining finite-frequency test](docs/gravity/gravity_flat_regge_wave_control_result.md).
+
 **Latest adversarial correction:** the free-fall test for an interior
 particle cannot be applied unchanged at a singular lattice vertex. An
 exact one-sided variation theorem and an independent proper-time bound
