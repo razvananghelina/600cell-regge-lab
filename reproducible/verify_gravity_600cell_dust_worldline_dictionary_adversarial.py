@@ -85,7 +85,7 @@ check("axis worldline has rest energy and no endpoint matter force", (
     and sp.simplify(sp.diff(particle_action, l1)-3*m*d/(8*sp.sqrt(target2))) == 0
 ))
 check("Euclidean interval is not the timelike particle interval", (
-    sp.factor((T*T+sp.Rational(3, 8)*d*d)-target2) == sp.Rational(3, 4)*d*d
+    sp.expand((T*T+sp.Rational(3, 8)*d*d)-target2-sp.Rational(3, 4)*d*d) == 0
 ))
 
 # Independent parameter: real dihedral angle theta, and its half-angle t.
@@ -94,8 +94,12 @@ t = sp.symbols("t", positive=True)
 c_half = (1-t*t)/(1+t*t)
 z_half = sp.factor(8*(3*c_half-1)/(1+c_half))
 check("half-angle reconstruction gives the complete central velocity domain", (
-    z_half == 8-16*t*t
+    sp.expand(z_half-(8-16*t*t)) == 0
     and sp.simplify((8+z_half)/(24-z_half)-c_half) == 0
+))
+check("exact polynomial comparison rejects altered physical identities", (
+    sp.expand((T*T+sp.Rational(3, 8)*d*d)-target2-sp.Rational(3, 4)*d*d-1) != 0
+    and sp.expand(z_half-(8-16*t*t)-1) != 0
 ))
 eps_theta = 2*sp.pi-5*theta
 mu_theta = 45*sp.sqrt(2)*eps_theta*sp.cot(theta/2)/sp.pi
