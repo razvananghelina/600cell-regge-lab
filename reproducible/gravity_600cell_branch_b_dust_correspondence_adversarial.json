@@ -5,8 +5,9 @@
     "both slabs reconstructed from the action without old roots": true,
     "direct primitive intervals independently establish r>3": true,
     "disjoint precision reconstructions agree": true,
+    "exact zero input fixes the independently detected binary64 leak": true,
     "independent all-domain cubed-volume exclusion at both precisions": true,
-    "independent roots and volume margins corroborate the primary": false,
+    "independent roots and volume margins corroborate the primary": true,
     "lapse and endpoint momenta come from unrestricted differentiation": true,
     "midpoint action equals the complete fixed cellular action": true,
     "primary disclosure follows independent records and hash is fixed": true,
@@ -24,6 +25,7 @@
         "published_static_matching": "[777.4518016857022820452575041342450295188182312994033406 +/- 4.18e-53]"
       },
       "U_upper": "[0.4800271185096353292465209960937500000000000000000000000 +/- 3e-60]",
+      "exact_static_input_control": true,
       "finite_Q": {
         "native_rest_mass": [
           "0.3067626074747556605558671247361783298923163191607863042916382598",
@@ -31,9 +33,9 @@
           "2.8683991212802862394871519055914445312232172192947833090721719726"
         ],
         "published_static_matching": [
-          "0.31296133108979680809224631743711804464996624073443339283194742123",
-          "0.92717963331107087518010350337524322418361762305749480845097086824",
-          "2.9263605968225965455668600263329621642844448686878403966119264796"
+          "0.31296133108979704729751763391637061012476704494755705081861608196",
+          "0.92717963331107158384994131682755089916805580820815785856580405758",
+          "2.926360596822598782267726856282511193288100751869437615905982322"
         ]
       },
       "hostile_junction_controls": true,
@@ -68,6 +70,7 @@
         "published_static_matching": "[777.4518016857022820452575041342450295188182312994033406 +/- 4.18e-53]"
       },
       "U_upper": "[0.4800271185096353292465209960937500000000000000000000000 +/- 1e-60]",
+      "exact_static_input_control": true,
       "finite_Q": {
         "native_rest_mass": [
           "0.3067626074747556605558671247361783298923163191607863042916382598",
@@ -75,9 +78,9 @@
           "2.8683991212802862394871519055914445312232172192947833090721719726"
         ],
         "published_static_matching": [
-          "0.31296133108979680809224631743711804464996624073443339283194742123",
-          "0.92717963331107087518010350337524322418361762305749480845097086824",
-          "2.9263605968225965455668600263329621642844448686878403966119264796"
+          "0.31296133108979704729751763391637061012476704494755705081861608196",
+          "0.92717963331107158384994131682755089916805580820815785856580405758",
+          "2.926360596822598782267726856282511193288100751869437615905982322"
         ]
       },
       "hostile_junction_controls": true,
@@ -121,11 +124,11 @@
     "new_interval_root_existence_claim": false,
     "primary_read_after_independent_computation": true
   },
-  "outcome": "BRANCH_B_CLOSED_DUST_CORRESPONDENCE_ADVERSARIAL_OPEN",
-  "passed": 14,
+  "outcome": "BRANCH_B_CLOSED_DUST_CORRESPONDENCE_ADVERSARIALLY_CORROBORATED",
+  "passed": 16,
   "provenance": {
     "primary_sha256": "8039f37711c1cb3d75ec51b977755366c55da8e8cdf8ff9af1f2d8e0a83f95a7",
     "protocol_commit": "89ef33c"
   },
-  "tests": 15
+  "tests": 16
 }
