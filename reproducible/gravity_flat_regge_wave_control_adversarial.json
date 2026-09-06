@@ -1,0 +1,132 @@
+{
+  "angle_source_sha256": "834b97c85e386def853b6308e65e831c52d62d7cbcc4b23118602120d6c676e5",
+  "checks": {
+    "euclidean/130/epsilon=1e-12: full independent Einstein normalization": true,
+    "euclidean/130/epsilon=1e-8: full independent Einstein normalization": true,
+    "euclidean/130: complete background flatness and causal branch": true,
+    "euclidean/130: every H stencil coefficient agrees": true,
+    "euclidean/130: every K stencil coefficient agrees": true,
+    "euclidean/130: numerical stars distinguish gauge and accidental null": true,
+    "euclidean/130: wrong action sign and added mass are rejected": true,
+    "euclidean/90/epsilon=1e-12: full independent Einstein normalization": true,
+    "euclidean/90/epsilon=1e-8: full independent Einstein normalization": true,
+    "euclidean/90: complete background flatness and causal branch": true,
+    "euclidean/90: every H stencil coefficient agrees": true,
+    "euclidean/90: every K stencil coefficient agrees": true,
+    "euclidean/90: numerical stars distinguish gauge and accidental null": true,
+    "euclidean/90: wrong action sign and added mass are rejected": true,
+    "lorentzian/130/epsilon=1e-12: full independent Einstein normalization": true,
+    "lorentzian/130/epsilon=1e-8: full independent Einstein normalization": true,
+    "lorentzian/130: complete background flatness and causal branch": true,
+    "lorentzian/130: every H stencil coefficient agrees": true,
+    "lorentzian/130: every K stencil coefficient agrees": true,
+    "lorentzian/130: numerical stars distinguish gauge and accidental null": true,
+    "lorentzian/130: wrong action sign and added mass are rejected": true,
+    "lorentzian/90/epsilon=1e-12: full independent Einstein normalization": true,
+    "lorentzian/90/epsilon=1e-8: full independent Einstein normalization": true,
+    "lorentzian/90: complete background flatness and causal branch": true,
+    "lorentzian/90: every H stencil coefficient agrees": true,
+    "lorentzian/90: every K stencil coefficient agrees": true,
+    "lorentzian/90: numerical stars distinguish gauge and accidental null": true,
+    "lorentzian/90: wrong action sign and added mass are rejected": true,
+    "old angle source is the frozen audited implementation": true,
+    "only four geometry functions are loaded without upstream execution": true,
+    "primary coefficient artifact retains frozen provenance": true
+  },
+  "finite_dispersion_computed": false,
+  "outcome": "FLAT_REGGE_CALIBRATION_CORROBORATED",
+  "passed": 31,
+  "physical_600cell_waves_derived": false,
+  "primary_sha256": "b8f9e42e581c69a1b2fc99c9a65e7960ab543670af689ec084e8fc3285744d2d",
+  "records": [
+    {
+      "H_max_error": "2.354166666666666666666667e-36",
+      "K_max_error": "6.134346610139773747909706e-36",
+      "background_error": "5.031593039032153985194456e-91",
+      "digits": 90,
+      "gauge_error": "1.260412686900694513179861e-34",
+      "name": "euclidean",
+      "normalization": [
+        {
+          "allowance": "1.0000000000000001e-14",
+          "epsilon": "1e-8",
+          "relative_error": "3.047366236203434127642434e-16"
+        },
+        {
+          "allowance": "1.00000001e-22",
+          "epsilon": "1e-12",
+          "relative_error": "3.047366236205132009856949e-24"
+        }
+      ],
+      "patterns": 1,
+      "tolerance": "1e-32"
+    },
+    {
+      "H_max_error": "1.6875e-36",
+      "K_max_error": "1.01036297108184508789101e-35",
+      "background_error": "1.552391659698957580605053e-90",
+      "digits": 90,
+      "gauge_error": "1.664785473821109517771274e-34",
+      "name": "lorentzian",
+      "normalization": [
+        {
+          "allowance": "1.0000000000000001e-14",
+          "epsilon": "1e-8",
+          "relative_error": "2.942570714826196955965366e-16"
+        },
+        {
+          "allowance": "1.00000001e-22",
+          "epsilon": "1e-12",
+          "relative_error": "2.942570714824471910642167e-24"
+        }
+      ],
+      "patterns": 4,
+      "tolerance": "1e-32"
+    },
+    {
+      "H_max_error": "2.354166666666666666666667e-44",
+      "K_max_error": "6.134346610139773747909706e-44",
+      "background_error": "7.126796774882058593766223e-131",
+      "digits": 130,
+      "gauge_error": "1.260412686900694513179861e-42",
+      "name": "euclidean",
+      "normalization": [
+        {
+          "allowance": "1.0000000000000001e-14",
+          "epsilon": "1e-8",
+          "relative_error": "3.04736623620343412762546e-16"
+        },
+        {
+          "allowance": "1.00000001e-22",
+          "epsilon": "1e-12",
+          "relative_error": "3.047366236203434569755018e-24"
+        }
+      ],
+      "patterns": 1,
+      "tolerance": "1e-40"
+    },
+    {
+      "H_max_error": "1.6875e-44",
+      "K_max_error": "1.01036297108184508789101e-43",
+      "background_error": "7.126796774882058593766223e-131",
+      "digits": 130,
+      "gauge_error": "1.664785473821109517771274e-42",
+      "name": "lorentzian",
+      "normalization": [
+        {
+          "allowance": "1.0000000000000001e-14",
+          "epsilon": "1e-8",
+          "relative_error": "2.942570714826196955982621e-16"
+        },
+        {
+          "allowance": "1.00000001e-22",
+          "epsilon": "1e-12",
+          "relative_error": "2.942570714826197378204107e-24"
+        }
+      ],
+      "patterns": 4,
+      "tolerance": "1e-40"
+    }
+  ],
+  "total": 31
+}
