@@ -34,3 +34,14 @@ base of a rational half-integer power and split it ONLY if every resulting
 factor has provable strict positivity. Check equality of the factored
 polynomial to the original base before each conversion and retain the
 conversion ledger. No sign-undecidable or nonpositive factor is split.
+
+Second preserved run `eaa6945`: **23/24 OPEN**. Concavity is now exact;
+the energy derivative still contains positive RATIONAL radical bases,
+`1+v^2/(8*(v^2+3))` and
+`1-(v^2+2)^2/(4*(v^2+3)^2)`. Their factorizations are respectively
+`3*(3*v^2+8)/(8*(v^2+3))` and
+`(v^2+4)*(3*v^2+8)/(4*(v^2+3)^2)`.
+The converter will include rational functions, not just polynomials, with
+the same strict factor-positivity gate and an exact rational-difference
+identity check. Every denominator is nonzero for real v. No branch is
+forced and no sign or numerical criterion changes.

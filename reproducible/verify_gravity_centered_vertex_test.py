@@ -41,11 +41,11 @@ def main():
         expression = s.simplify(expression)
         replacements = {}
         for power in expression.atoms(s.Pow):
-            if not (power.exp.is_Rational and power.exp.q == 2 and power.base.is_polynomial(v)):
+            if not (power.exp.is_Rational and power.exp.q == 2 and power.base.is_rational_function(v)):
                 continue
             factors = s.factor(power.base)
             if factors.is_Mul and all(term.is_positive is True for term in factors.args):
-                identity = s.expand(factors-power.base) == 0
+                identity = s.cancel(factors-power.base) == 0
                 if not identity:
                     raise ValueError("factorization changed a polynomial")
                 replacements[power] = s.Mul(*(term**power.exp for term in factors.args))
