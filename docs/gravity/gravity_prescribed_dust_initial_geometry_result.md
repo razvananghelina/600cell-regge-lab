@@ -235,3 +235,15 @@ diagnosing the documentation discrepancy. The machine map itself has
 Mermaid hard-edge comparisons passed. Documentation layout passed `7/7`;
 the registry-only guard passed with `279` unique registrations. These
 governance counts are not a full-suite scientific result.
+
+Diagnosis after preservation at `03fe801`: the audit's introductory count
+still read `44`, although its added section and the JSON already correctly
+recorded 46. The prospective correction changes only that stale prose
+count to `46`. No dependency, verifier condition, scientific result or
+tolerance is changed; only the targeted governance guard is rerun.
+
+After that one-line correction the theory-map guard passes `17/17`:
+41 routes, 46 hard edges, one active gate, and matching Markdown/Mermaid
+arrows. The final targeted governance state is therefore map `17/17`,
+layout `7/7`, and registry-only `279` unique entries. Scientific artifacts
+remain unchanged at `27/27` and `62/62`; no full suite was executed.

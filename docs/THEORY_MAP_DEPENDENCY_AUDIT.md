@@ -15,7 +15,7 @@ which merely motivated, preceded, obstructed or calibrated another route is
 represented as a dotted control edge or omitted from `depends_on`.
 
 The complete machine-readable answer is the `dependency_edges` array in
-[`theory_map.json`](theory_map.json).  Every one of its `44` records now
+[`theory_map.json`](theory_map.json).  Every one of its `46` records now
 contains both:
 
 - `provides`: the object supplied by the source;

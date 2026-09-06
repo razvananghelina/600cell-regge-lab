@@ -21,6 +21,11 @@ two supplied durations. This is numerical constraint compatibility, not
 formal uniqueness, a selected conformal ansatz, full evolution or free fall.
 The complete protocol/source/artifact chain is in the note. Do not rerun.
 
+Consolidation: `03fe801` records the new seed and the first documentation
+guard discrepancy (a stale 44 versus 46 edge count). The count-only
+correction passes map `17/17`; layout is `7/7`, registry-only `279` unique
+entries. No scientific rerun, full suite, PDF or live process remains.
+
 **Latest completed physical result:**
 [temporal refinement alone fails](gravity_vertex_temporal_residual_result.md),
 primary `77/77` at `02c65da`, independent `34/34` at `a5d423c`.
