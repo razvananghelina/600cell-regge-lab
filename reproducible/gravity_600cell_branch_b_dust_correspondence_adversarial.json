@@ -1,0 +1,131 @@
+{
+  "checks": {
+    "ADM contraction yields the independent volume ceiling": true,
+    "Cayley--Menger independently fixes the spatial volume": true,
+    "both slabs reconstructed from the action without old roots": true,
+    "direct primitive intervals independently establish r>3": true,
+    "disjoint precision reconstructions agree": true,
+    "independent all-domain cubed-volume exclusion at both precisions": true,
+    "independent roots and volume margins corroborate the primary": false,
+    "lapse and endpoint momenta come from unrestricted differentiation": true,
+    "midpoint action equals the complete fixed cellular action": true,
+    "primary disclosure follows independent records and hash is fixed": true,
+    "radius and volume tests are symbolically equivalent": true,
+    "reversed determinant sign fails positive-volume control": true,
+    "wrong sign and reset mass spoil the reconstructed junction": true,
+    "zero-H control saturates while twice-maximum volume fails": true,
+    "zero-velocity action coefficient gives the static mass": true
+  },
+  "independent_records": [
+    {
+      "D_all_excluded": true,
+      "D_minimum_volume_ratios": {
+        "native_rest_mass": "[732.1645466935784220546190596413496695715013770333473878 +/- 3.76e-53]",
+        "published_static_matching": "[777.4518016857022820452575041342450295188182312994033406 +/- 4.18e-53]"
+      },
+      "U_upper": "[0.4800271185096353292465209960937500000000000000000000000 +/- 3e-60]",
+      "finite_Q": {
+        "native_rest_mass": [
+          "0.3067626074747556605558671247361783298923163191607863042916382598",
+          "0.908815286928796998843666419398054726439955908306328447475287276",
+          "2.8683991212802862394871519055914445312232172192947833090721719726"
+        ],
+        "published_static_matching": [
+          "0.31296133108979680809224631743711804464996624073443339283194742123",
+          "0.92717963331107087518010350337524322418361762305749480845097086824",
+          "2.9263605968225965455668600263329621642844448686878403966119264796"
+        ]
+      },
+      "hostile_junction_controls": true,
+      "independent_r_exceeds_three": true,
+      "mass_from_action": "11.752415461101794125787262293498073461540225916610285653645618758",
+      "precision": 80,
+      "reset_mass_residual": "51.7232734980537",
+      "slabs": [
+        {
+          "height": "0.20405497161082371292811338025500016722071226538955542557393071424",
+          "max_residual": "5.9373659e-77",
+          "passed": true,
+          "q": "9.618002653341898097389452520652463552883835446315608680791809312",
+          "ratio": "2.9626012583805081610145042646754878733900946900493319337885867115",
+          "slab": 1
+        },
+        {
+          "height": "0.068933806313450445215911792705957807610869643169855059248259179398",
+          "max_residual": "1.2144612e-77",
+          "passed": true,
+          "q": "31.279223620825263619828998204216828121757333553409247171647516741",
+          "ratio": "3.1561959427130728522238933106844648408541466044735832052270796457",
+          "slab": 2
+        }
+      ],
+      "wrong_post_sign_residual": "345.767203203465"
+    },
+    {
+      "D_all_excluded": true,
+      "D_minimum_volume_ratios": {
+        "native_rest_mass": "[732.1645466935784220546190596413496695715013770333473878 +/- 3.76e-53]",
+        "published_static_matching": "[777.4518016857022820452575041342450295188182312994033406 +/- 4.18e-53]"
+      },
+      "U_upper": "[0.4800271185096353292465209960937500000000000000000000000 +/- 1e-60]",
+      "finite_Q": {
+        "native_rest_mass": [
+          "0.3067626074747556605558671247361783298923163191607863042916382598",
+          "0.908815286928796998843666419398054726439955908306328447475287276",
+          "2.8683991212802862394871519055914445312232172192947833090721719726"
+        ],
+        "published_static_matching": [
+          "0.31296133108979680809224631743711804464996624073443339283194742123",
+          "0.92717963331107087518010350337524322418361762305749480845097086824",
+          "2.9263605968225965455668600263329621642844448686878403966119264796"
+        ]
+      },
+      "hostile_junction_controls": true,
+      "independent_r_exceeds_three": true,
+      "mass_from_action": "11.752415461101794125787262293498073461540225916610285653645618758",
+      "precision": 120,
+      "reset_mass_residual": "51.7232734980537",
+      "slabs": [
+        {
+          "height": "0.20405497161082371292811338025500016722071226538955542557393071424",
+          "max_residual": "1.1595425e-112",
+          "passed": true,
+          "q": "9.618002653341898097389452520652463552883835446315608680791809312",
+          "ratio": "2.9626012583805081610145042646754878733900946900493319337885867115",
+          "slab": 1
+        },
+        {
+          "height": "0.068933806313450445215911792705957807610869643169855059248259179398",
+          "max_residual": "7.9310682e-118",
+          "passed": true,
+          "q": "31.279223620825263619828998204216828121757333553409247171647516741",
+          "ratio": "3.1561959427130728522238933106844648408541466044735832052270796457",
+          "slab": 2
+        }
+      ],
+      "wrong_post_sign_residual": "345.767203203465"
+    }
+  ],
+  "interpretation": {
+    "all_Regge_refinements_excluded": false,
+    "external_novelty": "OPEN",
+    "label": "DERIVED BOUNDED NO-GO under the explicit Einstein--dust dictionary",
+    "new_physics": false,
+    "physical_waves_excluded": false
+  },
+  "method": {
+    "decisive_test": "ADM constraint and volume ceiling",
+    "finite_witness": "differentiated midpoint action, two direct two-variable solves",
+    "geometry": "Cayley--Menger determinant",
+    "invariant_domain_theorem_inherited_not_rerun": true,
+    "new_interval_root_existence_claim": false,
+    "primary_read_after_independent_computation": true
+  },
+  "outcome": "BRANCH_B_CLOSED_DUST_CORRESPONDENCE_ADVERSARIAL_OPEN",
+  "passed": 14,
+  "provenance": {
+    "primary_sha256": "8039f37711c1cb3d75ec51b977755366c55da8e8cdf8ff9af1f2d8e0a83f95a7",
+    "protocol_commit": "89ef33c"
+  },
+  "tests": 15
+}
