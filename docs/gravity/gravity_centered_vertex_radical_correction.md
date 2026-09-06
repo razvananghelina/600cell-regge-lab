@@ -26,3 +26,11 @@ and require an added nonzero rational corruption to remain nonzero.
 Do not alter the global zero helper, F, K, the sign bounds, data, or any
 numerical gate. Commit the corrected source before execution. The final
 direct-path corroboration remains required regardless of this correction.
+
+Pre-implementation refinement: the second-derivative diagnostic also
+contains `(v^2+3)*(3*v^2+8)` and the square of the first quartic in
+unfactored form. The same conversion will therefore factor each polynomial
+base of a rational half-integer power and split it ONLY if every resulting
+factor has provable strict positivity. Check equality of the factored
+polynomial to the original base before each conversion and retain the
+conversion ledger. No sign-undecidable or nonpositive factor is split.
