@@ -233,6 +233,15 @@ purple node is the only active calculation.
 
 ## Current decision path
 
+**2026-09-06 review preflight:** before further raw-wave root classification,
+the active `P-WAVES` interpretation audit checks whether its branch-B
+background can represent closed Einstein--dust cosmology at all. The
+[prospective protocol](gravity/gravity_600cell_branch_b_dust_correspondence_protocol.md)
+fixes intrinsic volume, both published mass conventions, and a
+clock-independent necessary bound. This is a change of research priority,
+not a new hard dependency for computing a temporal matrix. The pending
+sector-zero replication has not been executed or accepted.
+
 The only active route is `P-WAVES`.  The earlier coarse gate,
 `P-CONSTRAINT-QUOTIENT`, is now a bounded no-go: all accepted first/second
 pre-Legendre systems are regular by strict margins, and two independent
