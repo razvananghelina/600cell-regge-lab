@@ -101,6 +101,16 @@ records.
 
 ## Active-route consequence
 
+The prescribed-dust initial-metric control adds two solid edges:
+`F-CARRIER` supplies the barycentric rank/edge incidence and reference
+lengths, without which neither the fixed per-vertex masses nor the local
+constraint sums are defined; `F-ACTION` supplies their source normalization
+and full Lorentzian equations. The registry now has 46 hard edges.
+Its outgoing edges to P-WAVES and P-REFINEMENT-CONSTRAINT are dotted:
+one corrected initial seed does not construct propagating modes, canonical
+cross-level data or a conserved refinement matter map. This is not a new
+chronological prerequisite for the independent flat-wave control.
+
 The dust-worldline dictionary adds one hard edge, `F-ACTION` to
 `CTRL-DUST-WORLDLINES`: it needs the existing action to define the compared
 vertex prescription. Its arrow to P-WAVES is dotted. A known flat-wave

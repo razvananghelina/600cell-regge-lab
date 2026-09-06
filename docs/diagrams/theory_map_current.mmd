@@ -41,7 +41,7 @@ flowchart TB
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
         NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
         NV["P-CENTERED-VERTEX-DUST<br/>temporal refinement alone fails"]
-        N7["P-WAVES<br/>ACTIVE: prescribed-matter background gate"]
+        N7["P-WAVES<br/>ACTIVE: physical initial data / matter transport"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -56,6 +56,7 @@ flowchart TB
         C7["CTRL-FLAT-REGGE<br/>Einstein calibration passed; finite roots open"]
         C8["CTRL-MIDPOINT-OBSTRUCTION<br/>fixed-state obstruction is not a refinement norm"]
         C9["CTRL-CENTERED-SMALL-STEP<br/>positive local geometric successor"]
+        C10["CTRL-PRESCRIBED-DUST-METRIC<br/>fixed masses: corrected initial metric"]
     end
 
     subgraph SCALE["Scale and downstream physics"]
@@ -112,6 +113,10 @@ flowchart TB
     C8 -. initial-data interpretation .-> N7
     C8 -. scalar is not a refinement norm .-> N6R
     C9 -. candidate background, not free dust .-> N7
+    F0 --> C10
+    F1 --> C10
+    C10 -. initial compatibility, not evolution .-> N7
+    C10 -. corrected single-level seed .-> N6R
     C9 --> NV
     C6 --> NV
     NV -. bounded matter interpretation failure .-> N7
@@ -158,5 +163,5 @@ flowchart TB
     class H6,H8,N6R,N8,D0,CL,S3,L3 open;
     class S2,L7 blocked;
     class N7,L4 active;
-    class C1,C2,C4,C5,C6,C7,C8,C9,L5,L8,L9 control;
+    class C1,C2,C4,C5,C6,C7,C8,C9,C10,L5,L8,L9 control;
     class C3,L6 pattern;

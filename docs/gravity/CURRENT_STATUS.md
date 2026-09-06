@@ -10,6 +10,17 @@ alone.
 
 ## Active route
 
+**Latest accepted numerical seed:**
+[prescribed-dust initial metric](gravity_prescribed_dust_initial_geometry_result.md),
+primary `27/27` at `0854796`, independent complete 4D action `62/62` at
+`b3277ee`. All eight frozen seed/precision solves find the same candidate;
+six edge changes range from -0.542% to +0.892%, with masses fixed beforehand.
+P1 density is exactly rank-uniform within the congruent-chamber ansatz.
+The independent route checks all internal equations for two schedules and
+two supplied durations. This is numerical constraint compatibility, not
+formal uniqueness, a selected conformal ansatz, full evolution or free fall.
+The complete protocol/source/artifact chain is in the note. Do not rerun.
+
 **Latest completed physical result:**
 [temporal refinement alone fails](gravity_vertex_temporal_residual_result.md),
 primary `77/77` at `02c65da`, independent `34/34` at `a5d423c`.
@@ -34,16 +45,16 @@ The separate coupled proof and original-action solver agree in all 40
 cases. A local positive successor inherits momentum and mass; the first h
 is external resolution. This is not full-edge or particle stationarity.
 
-**Next actual physical task:** gate the prescribed-matter initial-data
-problem on the refined carrier. Test whether the local constraints can be
-solved for admissible spatial edge corrections while the masses are fixed
-prospectively, rather than changing the masses to support the frozen
-geometry. Do not require both fixed mass and an independently fixed radius
-without checking constraint compatibility. This is not yet a solved
-background or a cure for moving-particle equations. Coherent spatial/weak
-matter and free-source motion remain open; do not silently switch to
-central dust or build large wave matrices on assumed free dust. Flat
-finite-frequency calibration is independently pending.
+**Next actual physical task:** gate the physical initial-state dictionary
+and conservative spatial matter transport for the corrected seed. The
+initial metric is now available, but a static internal fill is not a
+repeatable history. Derive the canonical and particle data before a new
+evolution attempt; do not import the old scalar midpoint dictionary onto
+the six-edge refined geometry. Fix what mass profile is transported and
+what is compared between levels before solving another refined metric.
+Coherent spatial/weak matter and free-source motion remain open. Do not
+silently switch to central dust or build large wave matrices on assumed
+free dust. Flat finite-frequency calibration is independently pending.
 P-WAVES is the only active route. No full suite, PDF or live subprocess.
 
 ### Previous review state (superseded next-task instructions)

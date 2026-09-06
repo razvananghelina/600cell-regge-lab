@@ -20,6 +20,8 @@
     "PATTERN_CONTROL"
   ],
   "dependency_edges": [
+    {"source": "F-CARRIER", "target": "CTRL-PRESCRIBED-DUST-METRIC", "provides": "the source face poset whose barycentric subdivision fixes all rank and edge incidences and the reference nested-face lengths", "target_undefined_without": "the prescribed per-vertex masses, conformal edge variables and individual local constraint sums would have no declared carrier"},
+    {"source": "F-ACTION", "target": "CTRL-PRESCRIBED-DUST-METRIC", "provides": "the fixed Regge-plus-vertex-source normalization and complete Lorentzian action for the direct local-equation check", "target_undefined_without": "the physical source-normalized initial equations and their 4D internal-stationarity interpretation would be undefined"},
     {"source": "CTRL-CENTERED-SMALL-STEP", "target": "P-CENTERED-VERTEX-DUST", "provides": "the centered successor, its inherited geometry and exact initial slope derivative", "target_undefined_without": "the specific small-step particle path and its slope change would not be defined"},
     {"source": "CTRL-DUST-WORLDLINES", "target": "P-CENTERED-VERTEX-DUST", "provides": "the allowed one-sided crossing cone and exact necessary vertex proper-time criterion", "target_undefined_without": "the physically permitted variation and the test of this candidate's free-particle interpretation would be absent"},
     {"source": "F-ACTION", "target": "CTRL-DUST-WORLDLINES", "provides": "the unchanged vertex-worldline matter action and homogeneous gravitational cells used in the two-prescription dictionary", "target_undefined_without": "the comparison would lack its fixed source action, proper struts and mass normalization"},
@@ -404,6 +406,36 @@
         "coupled blowup positive duration",
         "divided difference reverse branch",
         "adaptive energy momentum variational integrator"
+      ]
+    },
+    {
+      "id": "CTRL-PRESCRIBED-DUST-METRIC",
+      "title": "Prescribed uniform P1 dust and corrected refined initial metric",
+      "branch": "controls",
+      "status": "DERIVED",
+      "route_state": "METHOD_CONTROL",
+      "claim": "A numerical four-factor conformal initial metric supports fixed positive rank masses M/4 on the barycentric carrier. All four seed solves agree at 80/120 digits; the unchanged complete 4D action independently corroborates all internal vertical and cross equations for two schedules and two supplied durations.",
+      "scope": "DERIVED NUMERICAL initial-constraint and fixed-boundary static-fill compatibility in a disclosed STRUCTURAL conformal family, not an interval existence/global uniqueness theorem, selected ansatz, evolving background, exact free fall or physical wave.",
+      "hypotheses": [
+        "abstract barycentric K0=sd(K600) with congruent rank-ordered tetrahedra; the corrected metric need not remain the projected round-sphere chordal metric",
+        "fixed M=1 in supplied units and vertex masses M/(4*N_r); barycentric P1 dual volumes",
+        "l_rs=lbar_rs*((psi_r+psi_s)/2)^2 with positive psi and admissible positive tetrahedral Gram matrix",
+        "unchanged zero-Lambda Regge-plus-vertex-dust action with fixed product boundaries",
+        "prospective 80/120-digit root gates and independent 4D checks at tau=1/100,1/200 for orders 0123 and 3210"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_prescribed_dust_initial_geometry_result.md",
+        "docs/gravity/gravity_prescribed_dust_initial_geometry_protocol.md",
+        "reproducible/gravity_prescribed_dust_initial_geometry.json",
+        "reproducible/gravity_prescribed_dust_initial_geometry_adversarial.json"
+      ],
+      "depends_on": ["F-CARRIER", "F-ACTION"],
+      "search_terms": [
+        "prescribed dust initial metric",
+        "fixed mass unknown refined geometry",
+        "vertex conformal initial constraint solve",
+        "uniform P1 density congruent chambers",
+        "rank mass curvature corrected initial data"
       ]
     },
     {
@@ -1088,7 +1120,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "The temporal-only matter repair is now a corroborated bounded no-go. Gate the prescribed-matter refined initial-data problem: fix conserved masses prospectively and test solving local constraints for admissible spatial metric corrections rather than masses that support frozen geometry. Check what state and radius are legitimately fixed across levels. This would supply initial compatibility, not free-particle evolution or waves. Spatial/weak matter and a justified moving-source action remain open. Flat finite-frequency calibration stays independently pending. No old root census or large wave matrices on assumed free dust."
+      "next_test": "The prescribed-dust initial metric is numerically corroborated, but supplies only fixed-boundary internal compatibility. Gate its physical canonical/particle initial data and a conservative spatial mass-transfer dictionary before another metric solve or evolution attempt. Do not import the old scalar midpoint data onto six refined edge types, infer a repeatable history from a static fill, or equate prescribed vertex masses with freely moving matter. Spatial/weak limits and a justified moving-source action remain open. Flat finite-frequency calibration stays independently pending. No old root census or large wave matrices on assumed free dust."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",

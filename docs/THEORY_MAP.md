@@ -86,7 +86,7 @@ flowchart TB
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
         NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
         NV["P-CENTERED-VERTEX-DUST<br/>temporal refinement alone fails"]
-        N7["P-WAVES<br/>ACTIVE: prescribed-matter background gate"]
+        N7["P-WAVES<br/>ACTIVE: physical initial data / matter transport"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -100,6 +100,7 @@ flowchart TB
         C7["CTRL-FLAT-REGGE<br/>Einstein calibration passed; finite roots open"]
         C8["CTRL-MIDPOINT-OBSTRUCTION<br/>fixed-state obstruction is not a refinement norm"]
         C9["CTRL-CENTERED-SMALL-STEP<br/>positive local geometric successor"]
+        C10["CTRL-PRESCRIBED-DUST-METRIC<br/>fixed masses: corrected initial metric"]
     end
 
     subgraph SCALE["Scale and downstream physics"]
@@ -155,6 +156,10 @@ flowchart TB
     C8 -. initial-data interpretation .-> N7
     C8 -. scalar is not a refinement norm .-> N6R
     C9 -. candidate background, not free dust .-> N7
+    F0 --> C10
+    F1 --> C10
+    C10 -. initial compatibility, not evolution .-> N7
+    C10 -. corrected single-level seed .-> N6R
     C9 --> NV
     C6 --> NV
     NV -. bounded matter interpretation failure .-> N7
@@ -187,7 +192,7 @@ flowchart TB
     class H6,H8,N6R,N8,D0,CL,S3 open;
     class S2 blocked;
     class N7 active;
-    class C1,C2,C4,C5,C6,C7,C8,C9 control;
+    class C1,C2,C4,C5,C6,C7,C8,C9,C10 control;
     class C3 pattern;
 ```
 
@@ -224,6 +229,7 @@ purple node is the only active calculation.
 | `CTRL-FLAT-REGGE` | DERIVED | METHOD_CONTROL | External flat Regge control reproduces the full leading Einstein symbol and two tensor polarizations, while separating a curvature-carrying accidental null from gauge. Finite-spacing dispersion and 600-cell waves remain open | [calibration and limits](gravity/gravity_flat_regge_wave_control_result.md) |
 | `CTRL-MIDPOINT-OBSTRUCTION` | DERIVED | METHOD_CONTROL | The exact leading-state obstruction is universal for the scalar midpoint class; its deficit-square form is not a unique 600-cell fingerprint or a refinement norm | [tangent theorem and momentum offset](gravity/gravity_midpoint_obstruction_result.md) |
 | `CTRL-CENTERED-SMALL-STEP` | DERIVED | METHOD_CONTROL | Centered data admit a local positive successor preserving mass/momentum; exact free vertex dust fails the separate test | [two proofs and limits](gravity/gravity_centered_small_step_result.md) |
+| `CTRL-PRESCRIBED-DUST-METRIC` | DERIVED | METHOD_CONTROL | A disclosed conformal metric family supports the fixed P1 dust masses numerically; direct 4D action corroborates internal stationarity, not a finite history or free matter | [corrected initial metric](gravity/gravity_prescribed_dust_initial_geometry_result.md) |
 | `R-FRIEDMANN` | PATTERN | PATTERN_CONTROL | Three refinement levels approach the homogeneous Friedmann acceleration; no convergence theorem | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONSTRAINT-QUOTIENT` | DERIVED | BOUNDED_NO_GO | The regular two-slab map has open pre/post images and no exact local quotient selected by coarse Legendre degeneracy | [bounded no-go](gravity/gravity_600cell_finite_height_constraint_quotient_result.md) |
@@ -234,7 +240,7 @@ purple node is the only active calculation.
 | `P-H3-JACOBI-INTERTWINING` | DERIVED | BOUNDED_NO_GO | Complete simultaneous diagonalization of the current recurrence by intrinsic `H_3` is false; the two independent routes have 24 common resolved-mixing cells | [intertwining result](gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md) |
 | `P-FULL-QEP-NONEXPANSION` | DERIVED | BOUNDED_NO_GO | The direct quadratic-polynomial route resolves roots outside `|z|=23/20` in all 28 mandatory cells; universal frozen strong nonexpansion is false | [full-QEP result](gravity/gravity_600cell_current_full_qep_replication_result.md) |
 | `P-CENTERED-VERTEX-DUST` | DERIVED | BOUNDED_NO_GO | The small concave-sector centered successor fails the free-particle criterion and its signed variation per unit time stays nonzero; temporal refinement alone cannot repair it | [finite-step test](gravity/gravity_centered_vertex_test_result.md); [temporal limit](gravity/gravity_vertex_temporal_residual_result.md) |
-| `P-WAVES` | OPEN | ACTIVE_GATE | Temporal-only matter repair fails. Next gate: prescribed-matter initial geometry; no physical 600-cell spatial `k` or polarizations | [bounded temporal result](gravity/gravity_vertex_temporal_residual_result.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | A prescribed-matter initial metric is now available; its canonical/particle data and conservative spatial matching remain open. No physical 600-cell spatial `k` or polarizations | [new seed and limits](gravity/gravity_prescribed_dust_initial_geometry_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -253,9 +259,20 @@ requires a controlled spatial/weak continuum interpretation or independently jus
 matter completion, not moving particles to a preferred location after
 seeing the failure. The signed inward variation per unit time tends to a
 strictly negative nonzero limit: temporal refinement alone is now closed.
-Next, gate solving initial geometry for prescribed conserved masses instead
-of selecting masses to support the frozen refined geometry. No new large
+The prescribed-matter initial solve now passes, but does not itself
+restore free particle motion. No new large
 Hessian or old root census is authorized by this interpretation gate.
+
+`CTRL-PRESCRIBED-DUST-METRIC` passes primary `27/27` and full-4D-action
+corroboration `62/62`. Four frozen seeds at two precisions find the same
+positive metric supporting fixed rank masses M/4. P1 density stays
+uniform throughout the declared congruent-chamber family. The conformal
+ansatz is STRUCTURAL, not selected, and no formal interval or uniqueness
+theorem is claimed. Its solid inputs supply the carrier and action; its
+outgoing arrows to waves and refinement are only method/seed controls.
+Next derive physical canonical/particle data and conservative spatial
+mass transport. Do not mistake a static internal fill for an evolving
+closed cosmology or repeat the completed small solve.
 
 `CTRL-CENTERED-SMALL-STEP` passes primary `79/79` and independent `77/77`.
 Its declared center data do not retune the old fixed-boundary problem. The

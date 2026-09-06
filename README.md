@@ -10,6 +10,15 @@ evidence.
 
 ## Current result
 
+**Prescribed-matter initial geometry:** fixed positive dust masses can be
+supported by a nearby corrected metric on the barycentric 600-cell
+carrier. A disclosed four-factor conformal solve passes `27/27`; an
+independent evaluation of the unchanged complete 4D action passes `62/62`.
+The largest edge correction is below 0.9%, with no mass retuning. This is
+numerical initial-constraint/internal-fill compatibility, not a selected
+physical metric, finite-time evolution or free-fall theorem. See the
+[candidate, controls and limits](docs/gravity/gravity_prescribed_dust_initial_geometry_result.md).
+
 **Temporal-limit result:** making the tick smaller does not repair the
 centered family's free-vertex-particle interpretation on the fixed spatial
 600-cell. The inward particle-action variation per unit time tends to a
