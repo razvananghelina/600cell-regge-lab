@@ -35,8 +35,36 @@ def main():
     energy = 1440*eps/s.sqrt(v*v+4)
     K = 10*s.sqrt(v*v+4)-(v*v+3)*s.sqrt(3*v*v+8)*eps
     fpp = -1440*K/((v*v+4)**s.Rational(3, 2)*(v*v+3)*s.sqrt(3*v*v+8))
-    check("Regge energy formula follows by exact differentiation", zero(f-v*s.diff(f, v)-energy))
-    check("Regge concavity formula follows by exact second differentiation", zero(s.diff(f, v, 2)-fpp))
+    radical_ledger = {}
+
+    def positive_radical_normal_form(expression):
+        expression = s.simplify(expression)
+        replacements = {}
+        for power in expression.atoms(s.Pow):
+            if not (power.exp.is_Rational and power.exp.q == 2 and power.base.is_polynomial(v)):
+                continue
+            factors = s.factor(power.base)
+            if factors.is_Mul and all(term.is_positive is True for term in factors.args):
+                identity = s.expand(factors-power.base) == 0
+                if not identity:
+                    raise ValueError("factorization changed a polynomial")
+                replacements[power] = s.Mul(*(term**power.exp for term in factors.args))
+                radical_ledger[str(power.base)] = {"factors": str(factors),
+                    "all_strictly_positive": True, "polynomial_identity": identity}
+        return expression.xreplace(replacements)
+
+    energy_difference = f-v*s.diff(f, v)-energy
+    concavity_difference = s.diff(f, v, 2)-fpp
+    check("Regge energy formula follows by exact differentiation",
+          zero(positive_radical_normal_form(energy_difference)))
+    check("Regge concavity formula follows by exact second differentiation",
+          zero(positive_radical_normal_form(concavity_difference)))
+    check("every scoped radical conversion has an exact polynomial and positive-factor certificate",
+          bool(radical_ledger) and all(item["all_strictly_positive"] and item["polynomial_identity"]
+                                     for item in radical_ledger.values()))
+    check("positive radical normalization rejects a nonzero rational corruption",
+          not zero(positive_radical_normal_form(energy_difference)+s.Rational(1, 1000000)))
+    REPORT["positive_radical_ledger"] = radical_ledger
     arg = (x+2)/(2*(x+3))
     check("for nonnegative squared slope the acos argument lies from one third to below one half",
           zero(arg-s.Rational(1, 3)-x/(6*(x+3)))
