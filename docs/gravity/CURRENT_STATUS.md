@@ -10,6 +10,15 @@ alone.
 
 ## Active route
 
+**Latest physical interpretation result:** the
+[centered vertex-particle test](gravity_centered_vertex_test_result.md)
+is a **DERIVED BOUNDED NO-GO**, exact primary `24/24` at `230a33f`,
+direct-path independent `20/20` at `296550c`. For every |v|<=1 and
+sufficiently small positive h, the new family has decreasing slope and
+fails the allowed inward particle variation. All 40 inherited cases and
+320 path evaluations agree. This does NOT invalidate the original reduced
+graph-pinned source solution or rule out a spatial/weak continuum limit.
+
 **Latest accepted conditional result:** the
 [centered small-step family](gravity_centered_small_step_result.md) passes
 primary `79/79` at `92b54e6` and independent `77/77` at `7117621`.
@@ -17,11 +26,16 @@ The separate coupled proof and original-action solver agree in all 40
 cases. A local positive successor inherits momentum and mass; the first h
 is external resolution. This is not full-edge or particle stationarity.
 
-**Next actual physical task:** apply the existing cell-confined vertex
-criterion q_next>=q_previous to this family. The slope derivative
-E/(B*F'') suggests a concave-sector failure. Freeze that audit before new
-calculation. Do not assume reduced stationarity implies free dust. Full
-internal stationarity and GR/refinement correspondence remain separate.
+**Next actual physical task:** gate and preregister the continuum-normalized
+particle residual under temporal refinement at fixed center data. Use the
+actual center time separation, not just a shrinking raw corner residual.
+Distinguish a finite-grid failure from a persistent temporal-limit defect.
+No new roots are needed for the leading theorem. If temporal refinement
+does not remove it, coherent spatial refinement or a justified matter
+completion is required. Do not silently switch to central dust or build
+large wave matrices on an assumed free-dust background. Full internal
+stationarity and GR correspondence remain separate. Flat finite-frequency
+calibration is independently pending, not blocked by this matter test.
 P-WAVES is the only active route. No full suite, PDF or live subprocess.
 
 ### Previous review state (superseded next-task instructions)

@@ -15,7 +15,7 @@ which merely motivated, preceded, obstructed or calibrated another route is
 represented as a dotted control edge or omitted from `depends_on`.
 
 The complete machine-readable answer is the `dependency_edges` array in
-[`theory_map.json`](theory_map.json).  Every one of its `42` records now
+[`theory_map.json`](theory_map.json).  Every one of its `44` records now
 contains both:
 
 - `provides`: the object supplied by the source;
@@ -28,6 +28,12 @@ that a sentence is scientifically correct, but it prevents an unexamined
 edge or a bare chronology edge from entering the machine graph.
 
 ## Corrections found by the audit
+
+`P-CENTERED-VERTEX-DUST` has two hard inputs: the actual centered successor
+and slope derivative from CTRL-CENTERED-SMALL-STEP, and the permitted
+particle cone/criterion from CTRL-DUST-WORLDLINES. Without either, this
+specific candidate's free-particle decision is undefined. Its connection
+to P-WAVES is only a dotted obstruction. These two edges raise 42 to 44.
 
 `CTRL-CENTERED-SMALL-STEP` is also a general-F local theorem with a
 separately verified 600-cell specialization. It supplies a candidate, not

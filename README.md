@@ -10,13 +10,21 @@ evidence.
 
 ## Current result
 
+**Physical interpretation check:** the small-step family below fails the
+necessary local free-vertex-particle test. An exact sign theorem (`24/24`)
+and independent contained Minkowski paths (`20/20`) agree. Its reduced
+geometric evolution exists, but graph-pinned source paths cannot thereby
+be called exact freely falling particles. This is a bounded negative, not
+a no-go for Regge gravity or spatial refinement. See the
+[matter test and reopening conditions](docs/gravity/gravity_centered_vertex_test_result.md).
+
 **Latest conditional result:** centered geometric data admit a positive
 small second homogeneous slab with the same mass and inherited momentum.
 Two different local proofs and direct-action calculations agree (`79/79`
 primary, `77/77` independent). This is consistency with the same reduced
 action, not yet full gravity or free dust. The first duration is external
-resolution. Next: the existing one-sided vertex free-fall test, before
-larger wave matrices. See the [theorem and limits](docs/gravity/gravity_centered_small_step_result.md).
+resolution. The one-sided vertex free-fall test now fails as described
+above. See the [geometric theorem and limits](docs/gravity/gravity_centered_small_step_result.md).
 
 **Latest framing correction:** the old obstruction to arbitrarily small
 steps is not a unique feature of the 600-cell. An arbitrary-function

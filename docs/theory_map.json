@@ -20,6 +20,8 @@
     "PATTERN_CONTROL"
   ],
   "dependency_edges": [
+    {"source": "CTRL-CENTERED-SMALL-STEP", "target": "P-CENTERED-VERTEX-DUST", "provides": "the centered successor, its inherited geometry and exact initial slope derivative", "target_undefined_without": "the specific small-step particle path and its slope change would not be defined"},
+    {"source": "CTRL-DUST-WORLDLINES", "target": "P-CENTERED-VERTEX-DUST", "provides": "the allowed one-sided crossing cone and exact necessary vertex proper-time criterion", "target_undefined_without": "the physically permitted variation and the test of this candidate's free-particle interpretation would be absent"},
     {"source": "F-ACTION", "target": "CTRL-DUST-WORLDLINES", "provides": "the unchanged vertex-worldline matter action and homogeneous gravitational cells used in the two-prescription dictionary", "target_undefined_without": "the comparison would lack its fixed source action, proper struts and mass normalization"},
     {"source": "F-ACTION", "target": "H-DUST-CORRESPONDENCE", "provides": "the conserved worldline mass and fixed cellular action defining the audited dust branch", "target_undefined_without": "the mass entering the continuum comparison would have no fixed dynamical identification"},
     {"source": "H-INVARIANT-REGION", "target": "H-DUST-CORRESPONDENCE", "provides": "the all-state domain and its continuing branch history for the global correspondence statement", "target_undefined_without": "the whole-domain and every-future-step claim would lack its certified set of evolving states"},
@@ -1011,6 +1013,35 @@
       "reopen_condition": "A different on-shell background, a derived physical gauge-invariant or tensor observable carrier, the nonautonomous product over later slabs, or a controlled refinement limit. Repeating the frozen companion or contour census does not reopen it."
     },
     {
+      "id": "P-CENTERED-VERTEX-DUST",
+      "title": "Centered successor versus free vertex particles",
+      "branch": "physics-gates",
+      "status": "DERIVED",
+      "route_state": "BOUNDED_NO_GO",
+      "claim": "The positive small centered successor in a positive-energy concave sector fails the necessary cell-confined vertex proper-time criterion. Direct contained Minkowski paths corroborate the sign theorem in every inherited finite case.",
+      "scope": "Fixed homogeneous regular tetrahedral two-cell geometry, real C4 F, B>0, E(v)>0, F''(v)<0; the Regge corollary holds for every |v|<=1 at sufficiently small h. Test-particle crossings, not singular self-force, complete coupled source motion or spatial continuum limits.",
+      "hypotheses": [
+        "unchanged zero-Lambda positive vertex-source centered family and its local positive successor",
+        "identity gluing of the shared tetrahedron with a consistent future normal",
+        "fixed geometry and particle endpoints, free positive test mass with action minus proper time",
+        "inward crossing variations whose timelike segments stay in their corresponding cells"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_centered_vertex_test_result.md",
+        "reproducible/gravity_centered_vertex_test.json",
+        "reproducible/gravity_centered_vertex_test_adversarial.json"
+      ],
+      "depends_on": ["CTRL-CENTERED-SMALL-STEP", "CTRL-DUST-WORLDLINES"],
+      "search_terms": [
+        "centered successor vertex free fall",
+        "concave small step matter failure",
+        "inward particle proper time gain",
+        "graph pinned dust versus free particles"
+      ],
+      "kill_scope": "This centered concave-sector family cannot be interpreted as exact freely falling vertex test particles under the stated allowed crossings. The original reduced graph-pinned source solution remains valid.",
+      "reopen_condition": "A controlled continuum matter interpretation or independently justified matter variational completion with a new prospective test. A vanishing unnormalized corner error, source relocation chosen to pass, or an unrestricted claim about all Regge models does not reopen this exact finite-step interpretation."
+    },
+    {
       "id": "P-WAVES",
       "title": "Local gravitational modes and discrete wave operator",
       "branch": "physics-gates",
@@ -1050,7 +1081,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "CTRL-CENTERED-SMALL-STEP now supplies a corroborated local homogeneous family. First apply the existing one-sided vertex criterion q_next>=q_previous: the slope derivative E/(B*F'') suggests concave-sector failure. Freeze that audit before computing. Reduced stationarity does not imply full internal or particle stationarity. Flat finite-frequency calibration remains independently pending. Do not resume branch-B roots or infer a tick or spatial convergence from this scalar result. Physical 600-cell k, polarizations and speed remain open."
+      "next_test": "P-CENTERED-VERTEX-DUST now closes the exact free-particle reading of the centered concave family. Gate and preregister the continuum-normalized particle residual under temporal refinement at fixed center data and actual center-time separation; shrinking raw corner gains alone prove no convergence. If temporal refinement leaves a defect, coherent spatial refinement or independently justified free-matter completion is required. Do not silently relocate sources or build large wave matrices on assumed free dust. Flat finite-frequency calibration remains independently pending. No old root census; physical 600-cell k, polarizations and speed remain open."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",

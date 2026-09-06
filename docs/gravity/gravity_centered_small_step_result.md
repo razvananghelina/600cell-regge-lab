@@ -124,6 +124,12 @@ pending-acceptance field; this note records the subsequent corroboration.
 
 ## Prior art, physical limits, next test
 
+Subsequent correction: the proposed vertex test below has now been run and
+fails in the declared concave sector, with exact `24/24` and independent
+direct paths `20/20`. See the [bounded matter result](gravity_centered_vertex_test_result.md).
+This leaves the geometric theorem intact but closes its immediate
+interpretation as exact freely falling vertex particles.
+
 [Bahr--Dittrich](https://arxiv.org/pdf/0905.1670), section 8,
 (8.3)--(8.15), distinguishes midpoint and exact principal functions.
 Post-result searches for "adaptive time step", "energy conservation",
