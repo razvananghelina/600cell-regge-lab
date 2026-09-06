@@ -15,6 +15,7 @@ scripts = [
     "verify_theory_map.py",
     "verify_gravity_600cell_barycentric_product_slab.py",
     "verify_gravity_600cell_branch_b_dust_correspondence.py",
+    "verify_gravity_600cell_branch_b_dust_correspondence_adversarial.py",
     "verify_gravity_600cell_canonical_data_admissibility.py",
     "verify_gravity_600cell_canonical_data_carrier.py",
     "verify_gravity_600cell_canonical_data_projection.py",
