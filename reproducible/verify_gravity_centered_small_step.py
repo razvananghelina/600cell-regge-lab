@@ -107,14 +107,23 @@ def main():
     hjet = 2*(lower*s.diff(fj,q)-(B*f1+h*f0/2))/(fj-q*s.diff(fj,q))
     check("the implicit second slope has the declared derivative",
           zero((s.diff(D,q)*slope_rate+s.diff(D,h)).subs({q:v,h:0})))
-    check("the reconstructed second duration has derivative one",
-          zero((s.diff(hjet,h)+s.diff(hjet,q)*slope_rate).subs({q:v,h:0})-1))
+    height_prime = (s.diff(hjet,h)+s.diff(hjet,q)*slope_rate).subs({q:v,h:0})
+    check("the reconstructed second duration has derivative one",zero(height_prime-1))
     acceleration = s.symbols("acceleration",real=True)
     euler = v*s.diff(f(v),v)+B*s.diff(f(v),v,2)*acceleration-f(v)
     check("the action temporal limit gives the same center acceleration",
           zero(euler-(B*s.diff(f(v),v,2)*acceleration-e0)))
+    center_position = B+h*v/2+k*q/2
+    center_time = (h+k)/2
+    def path_derivative(expression):
+        return s.simplify((s.diff(expression,h)+s.diff(expression,k)*height_prime
+                           +s.diff(expression,q)*slope_rate).subs({h:0,k:0,q:v}))
+    position_prime, time_prime = path_derivative(center_position),path_derivative(center_time)
     check("center position and time separation have the correct first derivatives",
-          zero((v+v)/2-v) and zero((1+1)/2-1))
+          zero(position_prime-v) and zero(time_prime-1))
+    check("center derivative inputs remain exact and reject a nonzero corruption",
+          not position_prime.has(s.Float) and not time_prime.has(s.Float)
+          and not zero(time_prime-1+s.Rational(1,1000000)))
     quadratic = 1-q*q
     rq = s.expand(lower*quadratic-q*(-2*B*v+h*(1-v*v)/2)-B*(1+v*v))
     dq = s.cancel(rq/(q-v))
