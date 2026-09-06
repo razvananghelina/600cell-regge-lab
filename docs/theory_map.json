@@ -1018,28 +1018,35 @@
       "branch": "physics-gates",
       "status": "DERIVED",
       "route_state": "BOUNDED_NO_GO",
-      "claim": "The positive small centered successor in a positive-energy concave sector fails the necessary cell-confined vertex proper-time criterion. Direct contained Minkowski paths corroborate the sign theorem in every inherited finite case.",
+      "claim": "The positive small centered successor in a positive-energy concave sector fails the necessary cell-confined vertex proper-time criterion. The signed inward action variation per unit proper or normal time has a strictly negative nonzero limit, independently corroborated by covariant four-vectors and continuous particle variation; temporal refinement alone cannot repair the interpretation.",
       "scope": "Fixed homogeneous regular tetrahedral two-cell geometry, real C4 F, B>0, E(v)>0, F''(v)<0; the Regge corollary holds for every |v|<=1 at sufficiently small h. Test-particle crossings, not singular self-force, complete coupled source motion or spatial continuum limits.",
       "hypotheses": [
         "unchanged zero-Lambda positive vertex-source centered family and its local positive successor",
         "identity gluing of the shared tetrahedron with a consistent future normal",
         "fixed geometry and particle endpoints, free positive test mass with action minus proper time",
-        "inward crossing variations whose timelike segments stay in their corresponding cells"
+        "inward crossing variations whose timelike segments stay in their corresponding cells",
+        "fixed B,v,m and spatial carrier during temporal refinement; rates use actual segment-center separations and a unit inward displacement"
       ],
       "evidence": [
         "docs/gravity/gravity_centered_vertex_test_result.md",
         "reproducible/gravity_centered_vertex_test.json",
-        "reproducible/gravity_centered_vertex_test_adversarial.json"
+        "reproducible/gravity_centered_vertex_test_adversarial.json",
+        "docs/gravity/gravity_vertex_temporal_residual_result.md",
+        "reproducible/gravity_vertex_temporal_residual.json",
+        "reproducible/gravity_vertex_temporal_residual_adversarial.json"
       ],
       "depends_on": ["CTRL-CENTERED-SMALL-STEP", "CTRL-DUST-WORLDLINES"],
       "search_terms": [
         "centered successor vertex free fall",
         "concave small step matter failure",
         "inward particle proper time gain",
-        "graph pinned dust versus free particles"
+        "graph pinned dust versus free particles",
+        "temporal refinement normalized particle residual",
+        "signed inward action density continuum limit",
+        "covariant four vector rapidity control"
       ],
-      "kill_scope": "This centered concave-sector family cannot be interpreted as exact freely falling vertex test particles under the stated allowed crossings. The original reduced graph-pinned source solution remains valid.",
-      "reopen_condition": "A controlled continuum matter interpretation or independently justified matter variational completion with a new prospective test. A vanishing unnormalized corner error, source relocation chosen to pass, or an unrestricted claim about all Regge models does not reopen this exact finite-step interpretation."
+      "kill_scope": "This fixed-spatial-carrier centered concave-sector family cannot be interpreted as exact freely falling vertex test particles under the allowed crossings, and shrinking the temporal step alone leaves a nonzero signed variational density. The original reduced graph-pinned source solution remains valid.",
+      "reopen_condition": "A controlled spatial/weak matter limit or independently justified matter variational completion with a new prospective test. Shrinking the temporal step on this same fixed family, a vanishing raw corner gain, or relocating sources just to pass cannot reopen it. No unrestricted Regge or continuum no-go is claimed."
     },
     {
       "id": "P-WAVES",
@@ -1081,7 +1088,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "P-CENTERED-VERTEX-DUST now closes the exact free-particle reading of the centered concave family. Gate and preregister the continuum-normalized particle residual under temporal refinement at fixed center data and actual center-time separation; shrinking raw corner gains alone prove no convergence. If temporal refinement leaves a defect, coherent spatial refinement or independently justified free-matter completion is required. Do not silently relocate sources or build large wave matrices on assumed free dust. Flat finite-frequency calibration remains independently pending. No old root census; physical 600-cell k, polarizations and speed remain open."
+      "next_test": "The temporal-only matter repair is now a corroborated bounded no-go. Gate the prescribed-matter refined initial-data problem: fix conserved masses prospectively and test solving local constraints for admissible spatial metric corrections rather than masses that support frozen geometry. Check what state and radius are legitimately fixed across levels. This would supply initial compatibility, not free-particle evolution or waves. Spatial/weak matter and a justified moving-source action remain open. Flat finite-frequency calibration stays independently pending. No old root census or large wave matrices on assumed free dust."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",

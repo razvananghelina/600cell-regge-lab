@@ -10,6 +10,14 @@ evidence.
 
 ## Current result
 
+**Temporal-limit result:** making the tick smaller does not repair the
+centered family's free-vertex-particle interpretation on the fixed spatial
+600-cell. The inward particle-action variation per unit time tends to a
+nonzero negative limit. Primary `77/77` and mechanically independent
+`34/34` checks agree. This closes temporal refinement alone, not spatial
+refinement or a different justified matter construction. See the
+[limiting theorem and scope](docs/gravity/gravity_vertex_temporal_residual_result.md).
+
 **Physical interpretation check:** the small-step family below fails the
 necessary local free-vertex-particle test. An exact sign theorem (`24/24`)
 and independent contained Minkowski paths (`20/20`) agree. Its reduced

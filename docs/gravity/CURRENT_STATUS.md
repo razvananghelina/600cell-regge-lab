@@ -10,6 +10,14 @@ alone.
 
 ## Active route
 
+**Latest completed physical result:**
+[temporal refinement alone fails](gravity_vertex_temporal_residual_result.md),
+primary `77/77` at `02c65da`, independent `34/34` at `a5d423c`.
+The normalized allowed inward particle variation has a strictly negative
+nonzero limit for the fixed-carrier concave centered family. No new roots
+were solved. Do not rerun this completed test. This does not exclude a
+spatial/weak limit or an independently justified moving-matter action.
+
 **Latest physical interpretation result:** the
 [centered vertex-particle test](gravity_centered_vertex_test_result.md)
 is a **DERIVED BOUNDED NO-GO**, exact primary `24/24` at `230a33f`,
@@ -26,16 +34,16 @@ The separate coupled proof and original-action solver agree in all 40
 cases. A local positive successor inherits momentum and mass; the first h
 is external resolution. This is not full-edge or particle stationarity.
 
-**Next actual physical task:** gate and preregister the continuum-normalized
-particle residual under temporal refinement at fixed center data. Use the
-actual center time separation, not just a shrinking raw corner residual.
-Distinguish a finite-grid failure from a persistent temporal-limit defect.
-No new roots are needed for the leading theorem. If temporal refinement
-does not remove it, coherent spatial refinement or a justified matter
-completion is required. Do not silently switch to central dust or build
-large wave matrices on an assumed free-dust background. Full internal
-stationarity and GR correspondence remain separate. Flat finite-frequency
-calibration is independently pending, not blocked by this matter test.
+**Next actual physical task:** gate the prescribed-matter initial-data
+problem on the refined carrier. Test whether the local constraints can be
+solved for admissible spatial edge corrections while the masses are fixed
+prospectively, rather than changing the masses to support the frozen
+geometry. Do not require both fixed mass and an independently fixed radius
+without checking constraint compatibility. This is not yet a solved
+background or a cure for moving-particle equations. Coherent spatial/weak
+matter and free-source motion remain open; do not silently switch to
+central dust or build large wave matrices on assumed free dust. Flat
+finite-frequency calibration is independently pending.
 P-WAVES is the only active route. No full suite, PDF or live subprocess.
 
 ### Previous review state (superseded next-task instructions)

@@ -85,8 +85,8 @@ flowchart TB
         NC["P-INTRINSIC-CURVATURE-CARRIER<br/>only global scale removed: bounded no-go"]
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
         NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
-        NV["P-CENTERED-VERTEX-DUST<br/>centered path fails free-particle test"]
-        N7["P-WAVES<br/>ACTIVE: matter residual / continuum audit"]
+        NV["P-CENTERED-VERTEX-DUST<br/>temporal refinement alone fails"]
+        N7["P-WAVES<br/>ACTIVE: prescribed-matter background gate"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -233,8 +233,8 @@ purple node is the only active calculation.
 | `P-INTRINSIC-CURVATURE-CARRIER` | DERIVED | BOUNDED_NO_GO | The complete raw deficit response has exact rank 719 with only the global-scale kernel; the intrinsic Regge Hessian has rank 720, so neither selects a nontrivial local carrier | [intrinsic-curvature result](gravity/gravity_600cell_current_intrinsic_curvature_carrier_result.md) |
 | `P-H3-JACOBI-INTERTWINING` | DERIVED | BOUNDED_NO_GO | Complete simultaneous diagonalization of the current recurrence by intrinsic `H_3` is false; the two independent routes have 24 common resolved-mixing cells | [intertwining result](gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md) |
 | `P-FULL-QEP-NONEXPANSION` | DERIVED | BOUNDED_NO_GO | The direct quadratic-polynomial route resolves roots outside `|z|=23/20` in all 28 mandatory cells; universal frozen strong nonexpansion is false | [full-QEP result](gravity/gravity_600cell_current_full_qep_replication_result.md) |
-| `P-CENTERED-VERTEX-DUST` | DERIVED | BOUNDED_NO_GO | The small concave-sector centered successor fails a necessary local free-particle criterion; its original pinned-source geometry is not refuted | [exact sign and direct paths](gravity/gravity_centered_vertex_test_result.md) |
-| `P-WAVES` | OPEN | ACTIVE_GATE | Centered geometry exists but exact free vertex particles fail; continuum-normalized matter residual is next. No physical 600-cell spatial `k` or polarizations | [bounded matter test](gravity/gravity_centered_vertex_test_result.md) |
+| `P-CENTERED-VERTEX-DUST` | DERIVED | BOUNDED_NO_GO | The small concave-sector centered successor fails the free-particle criterion and its signed variation per unit time stays nonzero; temporal refinement alone cannot repair it | [finite-step test](gravity/gravity_centered_vertex_test_result.md); [temporal limit](gravity/gravity_vertex_temporal_residual_result.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | Temporal-only matter repair fails. Next gate: prescribed-matter initial geometry; no physical 600-cell spatial `k` or polarizations | [bounded temporal result](gravity/gravity_vertex_temporal_residual_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -244,14 +244,17 @@ purple node is the only active calculation.
 ## No-go ledger and reopening rules
 
 `P-CENTERED-VERTEX-DUST` is corroborated, exact `24/24` and direct-path
-`20/20`. In the centered |v|<=1 sector, sufficiently small positive
+`20/20`, now extended by normalized temporal-limit `77/77` and independent
+four-vector/continuous-variation `34/34`. In the centered |v|<=1 sector, sufficiently small positive
 successors have q_next<q_previous. Admissible inward paths improve proper
 time; they therefore fail even a necessary free-particle test. This is
 not a contradiction of the original graph-pinned source action. Reopening
-requires a controlled continuum interpretation or independently justified
+requires a controlled spatial/weak continuum interpretation or independently justified
 matter completion, not moving particles to a preferred location after
-seeing the failure. The next audit distinguishes a shrinking raw corner
-residual from a vanishing time-normalized matter equation. No new large
+seeing the failure. The signed inward variation per unit time tends to a
+strictly negative nonzero limit: temporal refinement alone is now closed.
+Next, gate solving initial geometry for prescribed conserved masses instead
+of selecting masses to support the frozen refined geometry. No new large
 Hessian or old root census is authorized by this interpretation gate.
 
 `CTRL-CENTERED-SMALL-STEP` passes primary `79/79` and independent `77/77`.
