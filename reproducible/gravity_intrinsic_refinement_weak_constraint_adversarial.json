@@ -1,0 +1,107 @@
+{
+  "protocol_commit": "9be4736",
+  "primary_artifact_commit": "90b2853",
+  "source_sha256": "79124872369b081e0375153478c1a85375813af1795ea92a57c0b26e590a9cf9",
+  "outcome": "WEAK_RESTRICTION_AND_FINE_OBSTRUCTION_CORROBORATED",
+  "checks": {
+    "known reference volume and all four hat integrals": true,
+    "factorial chain counts and integrals give four mass quarters": true,
+    "all coarse affine moments agree by independent integration": true,
+    "hinge-measure integrals give weights (1/4,1/2,1/4)": true,
+    "curvature equality holds for an arbitrary coarse affine hinge test": true,
+    "independent integrals imply weak-pass versus fine-fail rank residual": true,
+    "positive changed fine masses can preserve every coarse affine test": true,
+    "the affine-invisible redistribution fails the exact fine-center hat integral": true,
+    "recursive geometry has 24 children and all 50 fine edges": true,
+    "80 digits mirror 1: child volumes partition the known volume four": true,
+    "80 digits mirror 1: correct angle sums on all old hinge half-edges": true,
+    "80 digits mirror 1: correct angle sums on all parent-face interior edges": true,
+    "80 digits mirror 1: correct angle sums on all parent-interior edges": true,
+    "80 digits mirror 1: a corrupted child angle fails the unchanged star gate": true,
+    "80 digits mirror -1: child volumes partition the known volume four": true,
+    "80 digits mirror -1: correct angle sums on all old hinge half-edges": true,
+    "80 digits mirror -1: correct angle sums on all parent-face interior edges": true,
+    "80 digits mirror -1: correct angle sums on all parent-interior edges": true,
+    "80 digits mirror -1: a corrupted child angle fails the unchanged star gate": true,
+    "120 digits mirror 1: child volumes partition the known volume four": true,
+    "120 digits mirror 1: correct angle sums on all old hinge half-edges": true,
+    "120 digits mirror 1: correct angle sums on all parent-face interior edges": true,
+    "120 digits mirror 1: correct angle sums on all parent-interior edges": true,
+    "120 digits mirror 1: a corrupted child angle fails the unchanged star gate": true,
+    "120 digits mirror -1: child volumes partition the known volume four": true,
+    "120 digits mirror -1: correct angle sums on all old hinge half-edges": true,
+    "120 digits mirror -1: correct angle sums on all parent-face interior edges": true,
+    "120 digits mirror -1: correct angle sums on all parent-interior edges": true,
+    "120 digits mirror -1: a corrupted child angle fails the unchanged star gate": true,
+    "primary artifact is the committed 17-of-17 certificate": true,
+    "independent rank vectors corroborate the committed primary": true
+  },
+  "passed": 31,
+  "total": 31,
+  "geometry": [
+    {
+      "digits": 80,
+      "mirror": 1,
+      "edge_error_maxima": {
+        "2": "6.32531876593831393460914443076201140462597682942110453004665781506488657458e-81",
+        "3": "4.21687917729220928973942962050800760308398455294740302003110521004325771639e-81",
+        "4": "8.43375835458441857947885924101601520616796910589480604006221042008651543278e-81"
+      },
+      "volume_error": "4.21687917729220928973942962050800760308398455294740302003110521004325771639e-81"
+    },
+    {
+      "digits": 80,
+      "mirror": -1,
+      "edge_error_maxima": {
+        "2": "6.32531876593831393460914443076201140462597682942110453004665781506488657458e-81",
+        "3": "4.21687917729220928973942962050800760308398455294740302003110521004325771639e-81",
+        "4": "8.43375835458441857947885924101601520616796910589480604006221042008651543278e-81"
+      },
+      "volume_error": "4.21687917729220928973942962050800760308398455294740302003110521004325771639e-81"
+    },
+    {
+      "digits": 120,
+      "mirror": 1,
+      "edge_error_maxima": {
+        "2": "2.904443936136988704613522974964763885677664394036593149115822206008312261073264473647011675707760947681043156880666e-121",
+        "3": "0.0",
+        "4": "1.549036765939727309127212253314540739028087676819516346195105176537766539239074385945072893710805838763223017003022e-120"
+      },
+      "volume_error": "7.745183829698636545636061266572703695140438384097581730975525882688832696195371929725364468554029193816115085015109e-121"
+    },
+    {
+      "digits": 120,
+      "mirror": -1,
+      "edge_error_maxima": {
+        "2": "2.904443936136988704613522974964763885677664394036593149115822206008312261073264473647011675707760947681043156880666e-121",
+        "3": "0.0",
+        "4": "1.549036765939727309127212253314540739028087676819516346195105176537766539239074385945072893710805838763223017003022e-120"
+      },
+      "volume_error": "7.745183829698636545636061266572703695140438384097581730975525882688832696195371929725364468554029193816115085015109e-121"
+    }
+  ],
+  "normalized_rank_mass": [
+    "1/4",
+    "1/4",
+    "1/4",
+    "1/4"
+  ],
+  "normalized_rank_curvature": [
+    "1/2",
+    "1/2",
+    "0",
+    "0"
+  ],
+  "normalized_rank_residual": [
+    "1/4",
+    "1/4",
+    "-1/4",
+    "-1/4"
+  ],
+  "affine_invisible_mass_control": {
+    "center_change": "-1/1000",
+    "each_old_vertex_change": "1/4000",
+    "admissible_for_fixed_fine_P1_measure": false
+  },
+  "interpretation": "Standard hinge measure and P1 identities; no evolved solution or new physical law"
+}
