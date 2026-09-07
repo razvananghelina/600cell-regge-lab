@@ -55,10 +55,20 @@
     "declared gauge section is full and exactly obeys the four conditions": true,
     "exact full block congruence eliminates auxiliary equations": true,
     "exact reciprocal action identity": true,
+    "extracted complete wave factor has the calibrated long-wave speed": true,
     "frozen independently audited input hash": true,
     "frozen spatial point is inside the auxiliary and gauge charts": true,
     "hyperdiagonal is an action null but is not gauge": true,
     "known scalar recurrence has exactly its two unit-circle roots": true,
+    "off-shell real z=2 has no additional action null beyond the fixed five": true,
+    "root 0: gauge and accidental mode remain distinct": true,
+    "root 0: reconstructed modes satisfy all 15 original equations": true,
+    "root 0: two additional independent transverse curvature modes": true,
+    "root 0: unit-circle phase and mass contamination control": true,
+    "root 1: gauge and accidental mode remain distinct": true,
+    "root 1: reconstructed modes satisfy all 15 original equations": true,
+    "root 1: two additional independent transverse curvature modes": true,
+    "root 1: unit-circle phase and mass contamination control": true,
     "setting body diagonals to zero is not equation-based elimination": true,
     "transverse plus cross and trace are exact gauge-invariant observables": true
   },
@@ -414,7 +424,17 @@
       "-sqrt(3)/2"
     ]
   ],
-  "exception": "Traceback (most recent call last):\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/assumptions.py\", line 499, in getit\n    return self._assumptions[fact]\n           ~~~~~~~~~~~~~~~~~^^^^^^\nKeyError: 'zero'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/assumptions.py\", line 499, in getit\n    return self._assumptions[fact]\n           ~~~~~~~~~~~~~~~~~^^^^^^\nKeyError: 'extended_real'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/assumptions.py\", line 499, in getit\n    return self._assumptions[fact]\n           ~~~~~~~~~~~~~~~~~^^^^^^\nKeyError: 'complex'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/assumptions.py\", line 499, in getit\n    return self._assumptions[fact]\n           ~~~~~~~~~~~~~~~~~^^^^^^\nKeyError: 'zero'\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"/home/razvan/science/reproducible/verify_gravity_flat_regge_finite_frequency.py\", line 293, in <module>\n    raise SystemExit(main())\n                     ^^^^^^\n  File \"/home/razvan/science/reproducible/verify_gravity_flat_regge_finite_frequency.py\", line 234, in main\n    ranks = {\"H\": rank(Hr), \"K\": rank(Kr), \"Y\": rank(Yr), \"R\": rank(Rr),\n                                 ^^^^^^^^\n  File \"/home/razvan/science/reproducible/verify_gravity_flat_regge_finite_frequency.py\", line 77, in rank\n    return domain(clean(M)).rank()\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/polys/matrices/domainmatrix.py\", line 1250, in rank\n    rref, pivots = self.rref()\n                   ^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/polys/matrices/domainmatrix.py\", line 2228, in rref\n    return _dm_rref(self, method=method)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/polys/matrices/rref.py\", line 63, in _dm_rref\n    M_rref, pivots = _dm_rref_GJ(Mf)\n                     ^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/polys/matrices/rref.py\", line 187, in _dm_rref_GJ\n    return _dm_rref_GJ_sparse(M)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/polys/matrices/rref.py\", line 202, in _dm_rref_GJ_sparse\n    M_rref_d, pivots, _ = sdm_irref(M.rep)\n                          ^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/polys/matrices/sdm.py\", line 1720, in sdm_irref\n    if Aik:\n       ^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/polys/domains/expressiondomain.py\", line 143, in __bool__\n    return not f.ex.is_zero\n               ^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/assumptions.py\", line 503, in getit\n    return _ask(fact, self)\n           ^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/assumptions.py\", line 559, in _ask\n    fact_i_value = handler_i(obj)\n                   ^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/add.py\", line 699, in _eval_is_zero\n    if a.is_extended_real:\n       ^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/assumptions.py\", line 503, in getit\n    return _ask(fact, self)\n           ^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/assumptions.py\", line 559, in _ask\n    fact_i_value = handler_i(obj)\n                   ^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/mul.py\", line 1495, in _eval_is_extended_real\n    return self._eval_real_imag(True)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/mul.py\", line 1502, in _eval_real_imag\n    if (t.is_complex or t.is_infinite) is False and t.is_extended_real is False:\n        ^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/assumptions.py\", line 503, in getit\n    return _ask(fact, self)\n           ^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/assumptions.py\", line 559, in _ask\n    fact_i_value = handler_i(obj)\n                   ^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/power.py\", line 578, in _eval_is_complex\n    if all(a.is_complex for a in self.args) and self._eval_is_finite():\n                                                ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/power.py\", line 641, in _eval_is_finite\n    if self.base.is_zero:\n       ^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/assumptions.py\", line 503, in getit\n    return _ask(fact, self)\n           ^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/assumptions.py\", line 559, in _ask\n    fact_i_value = handler_i(obj)\n                   ^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/add.py\", line 768, in _eval_is_extended_positive\n    return super()._eval_is_extended_positive()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/expr.py\", line 935, in _eval_is_extended_positive\n    return self._eval_is_extended_positive_negative(positive=True)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/expr.py\", line 929, in _eval_is_extended_positive_negative\n    if minimal_polynomial(self).is_Symbol:\n       ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/polys/numberfields/minpoly.py\", line 703, in minimal_polynomial\n    result = _minpoly_compose(ex, x, domain)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/polys/numberfields/minpoly.py\", line 583, in _minpoly_compose\n    res = _minpoly_add(x, dom, *ex.args)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/polys/numberfields/minpoly.py\", line 374, in _minpoly_add\n    mp = _minpoly_op_algebraic_element(Add, p, px, x, dom, mp1=mp)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/polys/numberfields/minpoly.py\", line 253, in _minpoly_op_algebraic_element\n    mp2 = _minpoly_compose(ex2, y, dom)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/polys/numberfields/minpoly.py\", line 603, in _minpoly_compose\n    ex2 = neg1**expn1 * ex2**Rational(1, lcmdens)\n                        ~~~^^~~~~~~~~~~~~~~~~~~~~\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/expr.py\", line 268, in __pow__\n    return self._pow(other)\n           ^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/decorators.py\", line 248, in _func\n    return func(self, other)\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/decorators.py\", line 118, in binary_op_wrapper\n    return func(self, other)\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/expr.py\", line 264, in _pow\n    return Pow(self, other)\n           ^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/cache.py\", line 72, in wrapper\n    retval = cfunc(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/power.py\", line 225, in __new__\n    obj = base._eval_power(exp)\n          ^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/numbers.py\", line 2092, in _eval_power\n    dict = Integer(b_pos).factors(limit=2**15)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/core/numbers.py\", line 1708, in factors\n    return factorrat(self, limit=limit, use_trial=use_trial,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/ntheory/factor_.py\", line 1688, in factorrat\n    f = factorint(rat.p, limit=limit, use_trial=use_trial,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/ntheory/factor_.py\", line 1512, in factorint\n    if _check_termination(factors, n, limit, use_trial,\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/ntheory/factor_.py\", line 1088, in _check_termination\n    p = _perfect_power(n, next_p)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/razvan/science/.venv/lib/python3.12/site-packages/sympy/ntheory/factor_.py\", line 410, in _perfect_power\n    prime_iter = primerange(3, int(math.log(n, next_p)) + 2)\n                                   ^^^^^^^^^^^^^^^^^^^\n  File \"flint/types/fmpz.pyx\", line 108, in flint.types.fmpz.fmpz.__float__\nOverflowError: int too large to convert to float\n",
+  "dispersion": {
+    "Omega_over_k_limit": "1",
+    "Omega_series": "k - k**3/32 - k**5/2048 + O(k**6)",
+    "equation": "sin(arg(z)/2)^2 = sin(arg(w)/2)^2/4",
+    "frozen_group_speed": "0.917662935482",
+    "frozen_phase_speed": "0.972779332925",
+    "group_speed": "2*sqrt(2)*cos(k/2)/sqrt(cos(k) + 7)",
+    "interpretation": "supplied Minkowski units, not a selected fundamental speed or tick",
+    "k_domain": "0<k<=pi where recorded charts are valid",
+    "positive_Omega": "4*asin(sin(k/2)/2)"
+  },
   "expected_factor_comparison": {
     "det_R_divided_by_expected_squared": "-(w - 1)**8/(4096*w**4)",
     "disclosed_factor": "-w + 4*z - 6 + 4/z - 1/w"
@@ -452,7 +472,20 @@
     "det_FY": "4*(w - 1)**4"
   },
   "input_sha256": "b8f9e42e581c69a1b2fc99c9a65e7960ab543670af689ec084e8fc3285744d2d",
-  "passed": 14,
+  "lattice_factor_match": true,
+  "limitations": [
+    "independent corroboration required before acceptance",
+    "hyperdiagonal curvature-carrying quadratic null is not removed as gauge",
+    "no 600-cell wave, physical matter, nonlinear stability or absolute scale derived",
+    "zero spatial phase chart is excluded; small-k statement is a limit"
+  ],
+  "off_shell": {
+    "H_rank": 10,
+    "K_rank": 11,
+    "gauge_rank": 4,
+    "z": "2"
+  },
+  "passed": 24,
   "protocol_commit": "75486dd",
   "reduction": {
     "E": [
@@ -781,12 +814,199 @@
     ],
     "numerator_unit": "-1"
   },
+  "root_arithmetic_field": "QQ<9/10 - sqrt(19)*I/10 + I>",
+  "root_records": [
+    {
+      "W": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "-(1 - 2*I)*(3 + sqrt(19)*I + 8*I)/3125",
+          "0"
+        ],
+        [
+          "-23/3125 - 4*sqrt(19)/3125",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "-I*(1 - 2*I)*(2 + sqrt(19))/3125",
+          "0"
+        ],
+        [
+          "(1 - 2*I)*(3 + sqrt(19)*I + 8*I)/3125",
+          "0"
+        ],
+        [
+          "4*sqrt(19)/3125 + 23/3125",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "I*(1 - 2*I)*(2 + sqrt(19))/3125",
+          "0"
+        ],
+        [
+          "0",
+          "4*sqrt(19)/3125 + 23/3125"
+        ],
+        [
+          "0",
+          "(2 - I)*(190 + sqrt(19)*(35 + 6*I) + 57*I)/62500"
+        ],
+        [
+          "0",
+          "2*I*(1 - 2*I)*(4*sqrt(19) + 23)/15625"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "determinant_multiplicity": 2,
+      "ranks": {
+        "H": 8,
+        "K": 11,
+        "R": 4,
+        "Y": 4,
+        "all_null_basis": 7,
+        "curvature_mod_accidental": 2,
+        "gauge_plus_accidental": 5,
+        "new_modes": 2,
+        "transverse_observables": 2
+      },
+      "root": "9/10 - sqrt(19)*I/10",
+      "transverse_observables": [
+        [
+          "(625 - 1250*I)*(-3 - 8*I - sqrt(19)*I)/1953125",
+          "0"
+        ],
+        [
+          "0",
+          "2*sqrt(19)/3125 + 23/6250"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "unit_circle": true
+    },
+    {
+      "W": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "(1 - 2*I)*(3 - sqrt(19)*I + 8*I)/3125",
+          "0"
+        ],
+        [
+          "23/3125 - 4*sqrt(19)/3125",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "I*(1 - 2*I)*(2 - sqrt(19))/3125",
+          "0"
+        ],
+        [
+          "(1 - 2*I)*(-3 - 8*I + sqrt(19)*I)/3125",
+          "0"
+        ],
+        [
+          "-23/3125 + 4*sqrt(19)/3125",
+          "0"
+        ],
+        [
+          "0",
+          "0"
+        ],
+        [
+          "I*(-2 + sqrt(19))*(1 - 2*I)/3125",
+          "0"
+        ],
+        [
+          "0",
+          "-23/3125 + 4*sqrt(19)/3125"
+        ],
+        [
+          "0",
+          "(2 - I)*(-190 - 57*I + sqrt(19)*(35 + 6*I))/62500"
+        ],
+        [
+          "0",
+          "2*I*(-23 + 4*sqrt(19))*(1 - 2*I)/15625"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "determinant_multiplicity": 2,
+      "ranks": {
+        "H": 8,
+        "K": 11,
+        "R": 4,
+        "Y": 4,
+        "all_null_basis": 7,
+        "curvature_mod_accidental": 2,
+        "gauge_plus_accidental": 5,
+        "new_modes": 2,
+        "transverse_observables": 2
+      },
+      "root": "9/10 + sqrt(19)*I/10",
+      "transverse_observables": [
+        [
+          "(625 - 1250*I)*(3 - sqrt(19)*I + 8*I)/1953125",
+          "0"
+        ],
+        [
+          "0",
+          "-23/6250 + 2*sqrt(19)/3125"
+        ],
+        [
+          "0",
+          "0"
+        ]
+      ],
+      "unit_circle": true
+    }
+  ],
   "scalar_control_roots": [
     "3/5 - 4*I/5",
     "3/5 + 4*I/5"
   ],
   "scope": "flat vacuum, axial phases, supplied steps (1/2,1,1,1)",
-  "stage": "exception preserved",
-  "status": "OPEN_EXCEPTION",
-  "total": 14
+  "stage": "complete primary reduction",
+  "status": "PRIMARY_PASS_PENDING_CORROBORATION",
+  "total": 24
 }
