@@ -11,6 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 os.chdir(HERE)
 
 scripts = [
+    "verify_gravity_joint_current_legendre_adversarial.py",
     "verify_gravity_joint_current_legendre.py",
     "verify_gravity_material_canonical_boundary.py",
     "verify_gravity_material_canonical_boundary_adversarial.py",
@@ -355,6 +356,7 @@ if (
 
 DEFAULT_TIMEOUT = 300
 SCRIPT_TIMEOUTS = {
+    "verify_gravity_joint_current_legendre_adversarial.py": 7200,
     "verify_gravity_joint_current_legendre.py": 3600,
     "verify_gravity_600cell_current_unit_circle_census.py": 28800,
     "verify_gravity_600cell_current_unit_circle_unnormalized_sector0.py": 7200,
