@@ -14,6 +14,8 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 OUTPUT = HERE / "gravity_material_canonical_boundary_adversarial.json"
 FROZEN = {
+    "reproducible/gravity_material_canonical_boundary.json":
+        "26f3cee4f2516fc961087b696785f748f5789d2d9a23b81aed5589a84e779de9",
     "docs/gravity/gravity_material_canonical_boundary_protocol.md":
         "c6d15af1e9af888991604933ea61fa8bf28a1748e6eb0ea1d50160dcb25f7937",
     "reproducible/gravity_material_current_carrier.json":
@@ -21,7 +23,7 @@ FROZEN = {
 }
 R = s.Rational
 CHECKS = {}
-RECORD = {"protocol_commit": "41af098", "orders": []}
+RECORD = {"protocol_commit": "41af098", "primary_artifact_commit": "8493f80", "orders": []}
 
 
 def check(label, value):
@@ -59,10 +61,12 @@ def run_order(saved, primary):
     D = s.zeros(96, 300)
     temporal_normal = {}
     normal_match = True
+    stokes = True
     for ci, cell in enumerate(cells):
         V = s.Matrix.hstack(*(s.Matrix([1]+coord(v)) for v in cell))
         bary = V.inv()
         volume = abs(V.det())/24
+        first_moment = s.zeros(1, 4)
         for i in range(5):
             f = lookup[cell[:i]+cell[i+1:]]
             D[ci, f] = s.sign(V.det())*(-1)**i
@@ -70,6 +74,9 @@ def run_order(saved, primary):
             n_time = D[ci, f]*(-4*volume*bary[i, 4])
             normal_match &= f not in temporal_normal or temporal_normal[f] == n_time
             temporal_normal[f] = n_time
+            mean_time = sum(v[1] for v in facets[f])/R(4)
+            first_moment += mean_time*(-4*volume*bary[i, 1:])
+        stokes &= first_moment == s.Matrix([[0, 0, 0, volume]])
     graph = nx.Graph()
     graph.add_nodes_from(range(96))
     dual = nx.Graph()
@@ -90,6 +97,7 @@ def run_order(saved, primary):
     for f in saved["top"]:
         upper[component_of[stars[f][0]]].append(f)
     check(f"{tag}: independently computed temporal normals are single valued", normal_match)
+    check(f"{tag}: affine Stokes identity supplies static fixed-mass stationarity", stokes)
     check(f"{tag}: pure-time conservation gives 24 four-cell components",
           len(components) == 24 and all(len(c) == 4 for c in components))
     check(f"{tag}: every density component reaches exactly its corresponding bottom and top",
