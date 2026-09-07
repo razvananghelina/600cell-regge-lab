@@ -27,3 +27,13 @@ JSON encoder for symbolic integers (integer output) and other symbolic
 expressions (strings), including exception checkpoints. Commit these source
 corrections before the next execution. The failed checkpoint remains in
 the preceding Git commit.
+
+## Second execution, source e73833d
+
+All 14 reached assertions pass, including the repaired scalar control. The
+complete symbolic determinant and both exact temporal roots are saved.
+The execution then fails while calculating the first root's full curvature
+rank: SymPy's expression-domain row reduction enters number-field
+simplification and ends with `OverflowError: int too large to convert to
+float`. The traceback and intact determinant/root checkpoint are preserved
+in the JSON before diagnosis. No root-kernel verdict is accepted yet.
