@@ -103,6 +103,7 @@ flowchart TB
         C10["CTRL-PRESCRIBED-DUST-METRIC<br/>two internal 4D fills, not a history"]
         C11["CTRL-INTRINSIC-WEAK-REFINEMENT<br/>weak consistency, not fine stationarity"]
         C12["CTRL-MATERIAL-COARSE-DATA<br/>conserved mass; nonlinear spatial map"]
+        C13["CTRL-MATERIAL-FLOW-COMPLETION<br/>old source embedded; free-flow equations explicit"]
     end
 
     subgraph SCALE["Scale and downstream physics"]
@@ -166,6 +167,9 @@ flowchart TB
     C11 -. not an evolving background .-> N7
     C12 -. conditional data, not fine equations .-> N6R
     C12 -. material conservation is not free fall .-> N7
+    F1 --> C13
+    C12 --> C13
+    C13 -. matter equations, not a coupled history .-> N7
     C9 --> NV
     C6 --> NV
     NV -. bounded matter interpretation failure .-> N7
@@ -198,7 +202,7 @@ flowchart TB
     class H6,H8,N6R,N8,D0,CL,S3 open;
     class S2 blocked;
     class N7 active;
-    class C1,C2,C4,C5,C6,C7,C8,C9,C10,C11,C12 control;
+    class C1,C2,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13 control;
     class C3 pattern;
 ```
 
@@ -238,6 +242,7 @@ purple node is the only active calculation.
 | `CTRL-PRESCRIBED-DUST-METRIC` | DERIVED | METHOD_CONTROL | Fixed material weights admit initial metrics and internal 4D fills on K0 and its intrinsic subdivision. Fine full-action 66/66 and independent 85/85 agree; static-copy junctions remain nonstationary. No free matter or fine history | [fine 4D corroboration and limits](gravity/gravity_intrinsic_fine_product_action_result.md); [older K0](gravity/gravity_prescribed_dust_initial_geometry_result.md) |
 | `CTRL-INTRINSIC-WEAK-REFINEMENT` | DERIVED | METHOD_CONTROL | Intrinsic same-metric subdivision preserves all coarse P1 constraint tests, but not fine stationarity; weak consistency alone does not select dynamics | [exact dictionary and limits](gravity/gravity_intrinsic_refinement_weak_constraint_result.md) |
 | `CTRL-MATERIAL-COARSE-DATA` | DERIVED | METHOD_CONTROL | Material mass survives metric changes; marked-edge preservation needs a nonlinear lift. Five declared-family geometric parameters remain, not five physical modes | [conditional data and non-selection](gravity/gravity_material_coarse_data_result.md) |
+| `CTRL-MATERIAL-FLOW-COMPLETION` | DERIVED | METHOD_CONTROL | The old source is exactly a restricted volume-flow action; releasing paths adds regular facet momentum equations. 53/53 plus independent 68/68. Finite coupled flow and history are not solved | [extension and missing equations](gravity/gravity_material_prism_completion_result.md) |
 | `R-FRIEDMANN` | PATTERN | PATTERN_CONTROL | Three refinement levels approach the homogeneous Friedmann acceleration; no convergence theorem | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONSTRAINT-QUOTIENT` | DERIVED | BOUNDED_NO_GO | The regular two-slab map has open pre/post images and no exact local quotient selected by coarse Legendre degeneracy | [bounded no-go](gravity/gravity_600cell_finite_height_constraint_quotient_result.md) |
@@ -364,7 +369,19 @@ It is not a no-go for Regge gravity or physical waves.
 
 ## Current decision path
 
-**2026-09-07 current priority:** the fine spatial solve (`21/21`, `27/27`)
+**2026-09-07 current priority:** the material-flow extension is now exact
+and independently corroborated (`53/53`, `68/68`). It preserves the old
+source when flow is fixed, and supplies the regular material equations
+omitted by that restriction. A static-product norm bound preserves the
+fine interior candidate as a starting point, not as a glued history.
+The next finite problem must represent variable conserved matter and
+its boundary data; a facet-flux/Whitney current carrier is proposed, not
+validated or uniquely selected. Check its full variational meaning,
+timelikeness, nonzero mass class and possible irrotational restriction
+before a coupled successor solve. Do not repeat static fills or old
+evolution theorems. See the [new specification](gravity/gravity_material_prism_completion_result.md).
+
+**Completed fine-data stage:** the fine spatial solve (`21/21`, `27/27`)
 now has its own direct full-action (`66/66`) and mechanically independent
 product (`85/85`) certificate, not an assumed transfer from K0. All internal
 equations hold for the frozen cases; the full boundary seam is nonzero.

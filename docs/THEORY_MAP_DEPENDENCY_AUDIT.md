@@ -1,6 +1,6 @@
 # Hard-dependency audit
 
-Date: 2026-08-24; updated 2026-09-06.
+Date: 2026-08-24; updated 2026-09-07.
 
 ## Purpose
 
@@ -15,7 +15,7 @@ which merely motivated, preceded, obstructed or calibrated another route is
 represented as a dotted control edge or omitted from `depends_on`.
 
 The complete machine-readable answer is the `dependency_edges` array in
-[`theory_map.json`](theory_map.json).  Every one of its `46` records now
+[`theory_map.json`](theory_map.json).  Every one of its `48` records now
 contains both:
 
 - `provides`: the object supplied by the source;
@@ -101,11 +101,20 @@ records.
 
 ## Active-route consequence
 
+The material-flow completion adds two concrete inputs. F-ACTION supplies
+the old source and normalization whose extension is being claimed;
+CTRL-MATERIAL-COARSE-DATA supplies the fixed volume measure and P1 weights
+that must be preserved. Without these the equality to this specific source
+is undefined, even though a generic continuum fluid can be discussed.
+The registry therefore has 48 hard edges. The outgoing arrow to P-WAVES
+is dotted: an action specification is not a constructed physical background
+or a compulsory prerequisite for unrelated wave controls.
+
 The prescribed-dust initial-metric control adds two solid edges:
 `F-CARRIER` supplies the barycentric rank/edge incidence and reference
 lengths, without which neither the fixed per-vertex masses nor the local
 constraint sums are defined; `F-ACTION` supplies their source normalization
-and full Lorentzian equations. The registry now has 46 hard edges.
+and full Lorentzian equations. The registry had 46 hard edges at that stage.
 Its outgoing edges to P-WAVES and P-REFINEMENT-CONSTRAINT are dotted:
 one corrected initial seed does not construct propagating modes, canonical
 cross-level data or a conserved refinement matter map. This is not a new

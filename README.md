@@ -10,6 +10,16 @@ evidence.
 
 ## Current result
 
+**The missing matter equations are now explicit:** the existing P1-weighted
+strut source is exactly a volume-fluid proper-time action with the flow
+fixed to the reference mesh. Allowing flow to vary adds regular facet
+momentum matching; mass conservation alone did not impose it. Exact
+primary `53/53` and independent `68/68` agree. A flat moving control
+distinguishes mesh-following paths from actual free paths. This specifies
+a completion of the source, not a uniquely selected fluid model or a
+coupled evolving history. See the
+[identity, controls and finite-current next step](docs/gravity/gravity_material_prism_completion_result.md).
+
 **Fine 4D internal equations are now independently corroborated:** the
 62880-vertex corrected initial metric supports the unchanged prescribed
 material in both tested static-product schedules and durations. Primary

@@ -10,23 +10,21 @@ alone.
 
 ## Active route
 
-**In-flight material completion, NOT independently accepted:** prospective
-protocol `79a67cc`, registered primary `1de03be`, first output `53/53`
-preserved at `d0163ff`. Files: `gravity_material_prism_completion_protocol.md`
-and `reproducible/gravity_material_prism_completion.json`. On an ordered
-reference tetrahedral prism with unrestricted Lorentzian edge metric, the
-primary proves that the fixed-label volume-material action equals the old
-P1-weighted strut action exactly, not just statically. Allowing material
-paths adds regular tangential momentum matching at simplex facets. The
-declared flat expanding prism fails this matching for mesh-following
-volume fibres, whereas its inertial endpoint path has larger proper time.
-This is not a failure of literal vertex paths in that single flat slab,
-nor a coupled source solution or a uniquely selected fluid discretization.
-No primary rerun. No process is live. Next implement the already prescribed
-independent determinant-volume/affine-centroid material integral and
-physical Minkowski straight-line clipping audit, register and commit before
-execution, then consolidate only if corroborated. No new root or static
-refinement is authorized by this checkpoint.
+**Latest accepted material result:** the
+[material-prism completion](gravity_material_prism_completion_result.md)
+passes exact primary `53/53` at `d0163ff` and mechanically independent
+`68/68` at `7ffec3f`, both first runs. Protocol `79a67cc`, registered
+sources `1de03be` / `a5b0d6b`. The volume proper-time action restricted
+to mesh-following flow equals the old P1-weighted strut source for ALL
+admissible local edge geometry, not just static geometry. The independent
+determinant-volume/centroid integral and physical straight-line clipping
+agree. Releasing flow adds regular facet momentum equations. The frozen
+flat moving example fails them for reference volume fibres, but the actual
+straight path passes. This is not a failure of individual straight vertex
+struts or a uniquely selected matter theory. The analytic static-product
+proper-time bound makes the saved interior seed compatible with material
+variations at fixed endpoints, but leaves its geometric seam unchanged.
+The audit is CLOSED. No old science was rerun and no process is live.
 
 **Latest accepted fine 4D result:** the
 [fine static-product action audit](gravity_intrinsic_fine_product_action_result.md)
@@ -48,16 +46,25 @@ physically justified geometry-plus-matter history on the new carrier.
 The old branch-B correspondence and centered free-particle failures remain
 binding. This new fine interior fill does not override either negative.
 
-**Next actual task:** before a new expensive successor solve, specify the
-fine boundary/canonical data and a justified variational matter completion,
-identifying exactly what existing evolution machinery is reused and what
-new particle/current equations are required. Do not infer free fall from
-conserved P1 weights. Do not start another static level, old successor
-census, flat control or refinement tower. The real target remains physical
-background and propagation, not accumulating compatible static examples.
-Targeted governance: map `17/17` (43 routes, 46 hard edges), layout `7/7`,
-registry-only `289` unique entries. These are not full-suite counts.
-No full suite, PDF or external push.
+**Next actual task:** turn the specified continuum-label flow completion
+into a declared finite conserved-current problem for a joint successor.
+The concrete candidate is lowest-order Whitney 3-form / Raviart--Thomas
+facet fluxes on the existing 4D mesh, not an already selected model. The
+repository gate finds no prior dust-flux implementation; old Whitney
+cochain-copy constraints are a DIFFERENT operator problem. The literature
+gate has located Brown gr-qc/9304026 section 5.1 and Arnold--Falk--Winther
+0906.4325 sections 2.3.1 and 5. Do not import elliptic stability as nonlinear
+Lorentzian dust stability. Before computation, preregister the current
+action, old-source reduction, geometry/current derivatives, boundary data,
+nonzero mass cohomology class and timelike domain. Explicitly determine
+whether the chosen variations restrict to irrotational flow; a weak finite
+current equation is not automatically exact particle matching. Then use
+the existing canonical machinery for a coupled successor, not another
+static level or old branch census. No claim of a finite matter phase space
+or coupled history has yet been made. Targeted governance: map `17/17`
+(44 routes, 48 hard edges), layout `7/7`, registry-only `291` unique
+entries. These are not full-suite counts. No full suite, PDF or external
+push; prior counts below are historical.
 
 **Latest accepted spatial equation result:**
 [conserved-material fine initial metric](gravity_intrinsic_fine_initial_metric_result.md),

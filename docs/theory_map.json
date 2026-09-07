@@ -20,6 +20,8 @@
     "PATTERN_CONTROL"
   ],
   "dependency_edges": [
+    {"source": "F-ACTION", "target": "CTRL-MATERIAL-FLOW-COMPLETION", "provides": "the existing strut-source action and its fixed Regge normalization whose enlargement is being tested", "target_undefined_without": "the claimed exact restriction to the old source and its geometry derivatives would have no specified comparator"},
+    {"source": "CTRL-MATERIAL-COARSE-DATA", "target": "CTRL-MATERIAL-FLOW-COMPLETION", "provides": "the fixed reference material measure and its P1 nodal integrals, rather than indivisible vertex particles", "target_undefined_without": "the volume-material extension would lack the supplied measure and source weights that it must preserve"},
     {"source": "F-CARRIER", "target": "CTRL-PRESCRIBED-DUST-METRIC", "provides": "the source face poset whose barycentric subdivision fixes all rank and edge incidences and the reference nested-face lengths", "target_undefined_without": "the prescribed per-vertex masses, conformal edge variables and individual local constraint sums would have no declared carrier"},
     {"source": "F-ACTION", "target": "CTRL-PRESCRIBED-DUST-METRIC", "provides": "the fixed Regge-plus-vertex-source normalization and complete Lorentzian action for the direct local-equation check", "target_undefined_without": "the physical source-normalized initial equations and their 4D internal-stationarity interpretation would be undefined"},
     {"source": "CTRL-CENTERED-SMALL-STEP", "target": "P-CENTERED-VERTEX-DUST", "provides": "the centered successor, its inherited geometry and exact initial slope derivative", "target_undefined_without": "the specific small-step particle path and its slope change would not be defined"},
@@ -526,6 +528,38 @@
         "harmonic mean vertex factor cosh mismatch",
         "intrinsic subdivision 15 rank subset types",
         "coarse geometry data is not fine stationarity"
+      ]
+    },
+    {
+      "id": "CTRL-MATERIAL-FLOW-COMPLETION",
+      "title": "Material-flow extension and the equations omitted by fixed flow",
+      "branch": "controls",
+      "status": "DERIVED",
+      "route_state": "METHOD_CONTROL",
+      "claim": "On an ordered reference prism, the volume-material proper-time action at fixed reference flow equals the old P1-weighted strut source for all admissible edge geometry, including its fixed-flow geometric derivatives. Releasing flow adds regular tangential momentum matching. Exact primary 53/53 and independent determinant-integral/physical-line 68/68 agree. The reference volume flow can fail even in a flat moving prism while the same-endpoint straight flow passes.",
+      "scope": "Conditional action extension, not a uniquely selected fluid theory or a coupled evolving history. The static-product proper-time bound makes the old fine internal seed compatible with these material variations at fixed endpoints, but does not remove its geometric seam. Proposed finite flux variables and their irrotational/general-dust distinction remain untested.",
+      "hypotheses": [
+        "the existing Regge gravitational action and fixed 8*pi source normalization are retained",
+        "fixed reference volume-material measure with P1 nodal weights, not retuned physical density or a relocation of literal vertex particles",
+        "tetrahedron times unit reference interval with a compatible staircase, arbitrary 22 signed local edge squares, nondegenerate Lorentzian metric and positive proper vertical lengths",
+        "future timelike variable material flow, fixed material boundary data, regular nonnull crossed facets and a local flow interpretation before caustics",
+        "static-product corollary only: time-independent positive spatial metric, common positive duration and identical spatial material endpoints",
+        "flat controls only: duration 1/10, endpoint scales 1 and 101/100, barycentric centre, both opposite staircase orders"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_material_prism_completion_protocol.md",
+        "docs/gravity/gravity_material_prism_completion_result.md",
+        "reproducible/gravity_material_prism_completion.json",
+        "reproducible/gravity_material_prism_completion_adversarial.json"
+      ],
+      "depends_on": ["F-ACTION", "CTRL-MATERIAL-COARSE-DATA"],
+      "search_terms": [
+        "material prism flow completion",
+        "volume dust action exact strut restriction",
+        "barycentric fibre proper time lambda pivot",
+        "regular facet material momentum matching",
+        "fixed mesh flow not free fall",
+        "proposed conserved Whitney Raviart Thomas mass flux carrier"
       ]
     },
     {
@@ -1210,7 +1244,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "The fine full-action gate is closed at 66/66 plus independent 85/85: all internal equations and boundary covectors agree, but repeated static products do not glue. Before an expensive successor solve, explicitly reuse existing canonical evolution machinery and supply the missing fine canonical/extrinsic and physical particle/current equations and initial data. Existing homogeneous successors and old two-step tangents remain conditional results, not absent machinery. No new static level, mass redistribution, old root census, repeated flat control, automatic barycentric tower or wave matrices on assumed free dust."
+      "next_test": "The fine internal audit is closed at 66/66 plus 85/85 and the exact material-flow extension at 53/53 plus 68/68. Define and audit a finite conserved-current carrier and its matter/geometry action derivatives for a coupled successor; lowest-order facet fluxes are a proposed structural choice, not already selected physics. Preserve initial material flux and nonzero mass class, disclose whether the variations restrict to irrotational dust, and distinguish weak current equations from exact particle matching. Then reuse existing canonical machinery with material boundary data. No new static level, old successor census, source retuning, full suite or waves on an unvalidated background."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",
