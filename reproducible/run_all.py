@@ -159,6 +159,7 @@ scripts = [
     "verify_gravity_intrinsic_fine_initial_metric_adversarial.py",
     "verify_gravity_intrinsic_fine_product_action.py",
     "verify_gravity_intrinsic_fine_product_action_adversarial.py",
+    "verify_gravity_material_prism_completion.py",
     "verify_gravity_600cell_finite_height_asymptotic_map.py",
     "verify_gravity_600cell_finite_height_asymptotic_map_adversarial.py",
     "verify_gravity_600cell_finite_height_census.py",
