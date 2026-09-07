@@ -22,6 +22,7 @@ INPUT_SHA = "b8f9e42e581c69a1b2fc99c9a65e7960ab543670af689ec084e8fc3285744d2d"
 # the nonzero Laurent domain is enforced explicitly, not by that assumption.
 z, w = s.symbols("z w")
 Q = s.Rational
+EXACT_FIELD = s.QQ_I
 CHECKS = {}
 REPORT = {"status": "OPEN", "protocol_commit": "75486dd",
           "scope": "flat vacuum, axial phases, supplied steps (1/2,1,1,1)",
@@ -70,7 +71,10 @@ def star(M):
 
 
 def domain(M):
-    return DomainMatrix.from_Matrix(M, extension=True).to_field()
+    symbols = sorted(M.free_symbols, key=str)
+    field = s.QQ_I.frac_field(*symbols) if symbols else EXACT_FIELD
+    values = {x: field.from_sympy(x) for x in set(M)}
+    return DomainMatrix([[values[x] for x in row] for row in M.tolist()], M.shape, field)
 
 
 def rank(M):
@@ -92,6 +96,7 @@ def at(M, value, spatial):
 
 
 def main():
+    global EXACT_FIELD
     actual = sha256(INPUT.read_bytes()).hexdigest()
     check("frozen independently audited input hash", actual == INPUT_SHA)
     if actual != INPUT_SHA:
@@ -207,6 +212,10 @@ def main():
         "numerator_constant": str(coeff), "Laurent_units": units,
         "nonzero_factors": polynomials,
         "roots": [[str(r), m] for r, m in roots]}
+    # Derive the exact arithmetic field from ALL enumerated roots, not a
+    # target-selected root. Never fall back to heuristic expression ranks.
+    EXACT_FIELD = s.QQ.algebraic_field(s.I, *[r for r, m in roots])
+    REPORT["root_arithmetic_field"] = str(EXACT_FIELD)
     check("frozen spatial point is inside the auxiliary and gauge charts",
           chart.subs(w, spatial) != 0 and detaa.subs(w, spatial) != 0)
     check("all temporal numerator roots accounted for including multiplicities",
