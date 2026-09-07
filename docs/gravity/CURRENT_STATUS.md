@@ -10,6 +10,31 @@ alone.
 
 ## Active route
 
+**Latest accepted spatial equation result:**
+[conserved-material fine initial metric](gravity_intrinsic_fine_initial_metric_result.md),
+primary `21/21` at `ef2a7e4`, mechanically independent Cartesian/star
+`27/27` at `6f2ed7c`. Protocol `54bcfb3`, sources `9c8f2e1` / `068da67`.
+Kfine=sd(K0), not projected K1, has 62880 vertices. All 15 subset-type
+nodal constraints are solved at 80/120 digits with all material masses
+fixed; two predetermined seeds agree. All conformal factors were free.
+The old six coarse marked lengths are outputs and drift by at most 0.429%.
+This is DERIVED NUMERICAL in a STRUCTURAL family, not interval-certified
+existence, physical selection, refinement convergence, free matter or a
+4D history. There are 19 negative hinge-deficit types; none was excluded.
+Both scientific verifiers passed on their first executions and are stopped.
+Targeted governance: map `17/17` (43 routes, 46 hard edges), layout `7/7`,
+registry-only `287` unique entries. No full suite, PDF or external push.
+
+**Next actual task:** a prospective direct unchanged 4D action audit on
+the new fine metric, with complete internal incidence classes and all
+vertical/cross equations. The older K0 4D certificate does NOT transfer
+automatically. Then specify canonical/extrinsic data and particle/current
+equations for an actual finite history. A spatial EHR constraint potential
+is not the Lorentzian dust action. The new literature reminder about
+squashed simplices under repeated unrelaxed barycentric subdivision means
+that any later continuum tower needs shape-quality control, not automatic
+refinement. Do not rerun the completed initial solves or old controls.
+
 **Latest accepted data gate:**
 [conserved material and nonlinear coarse geometry](gravity_material_coarse_data_result.md),
 primary `17/17` at `6a9053d`, independent `16/16` at `67123b8`, with
@@ -21,16 +46,14 @@ the shortest distance. The declared conformal family retains five fine
 face/center parameters after old endpoint and coarse edge data are fixed.
 This is conditional kinematics, not selected physics or five wave modes.
 Both executions pass; no new root, global fine mesh or action solve.
-Current targeted governance: map `17/17` (43 routes, 46 hard edges), layout
+At that data checkpoint: map `17/17` (43 routes, 46 hard edges), layout
 `7/7`, registry-only `285` unique entries. This is not a full suite.
 
-**Next actual task:** preregister the full fine-equation problem and its
-boundary/bulk/material data. Decide whether coarse geometry is held fixed
-with constraint multipliers or is solved through an effective coarse
-equation. Do not turn a spatial conformal curvature potential into the
-Lorentzian dust action by naming it so. The 4D hinge-area precedent and
-source worldline/current equations require explicit treatment. Conservation
-does not repair free fall, and weak consistency does not imply fine
+The formerly open spatial equation problem from this checkpoint is now
+addressed above, allowing coarse geometry to change. It was not a fixed
+coarse-data multiplier problem. The 4D hinge-area precedent and source
+worldline/current equations still require explicit treatment. Conservation
+does not repair free fall, and weak consistency alone does not imply fine
 stationarity. Completed dictionary/flat controls must not be rerun.
 
 **Latest accepted finite-frequency control:**

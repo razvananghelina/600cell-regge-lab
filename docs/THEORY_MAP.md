@@ -100,7 +100,7 @@ flowchart TB
         C7["CTRL-FLAT-REGGE<br/>finite axial tensor waves calibrated"]
         C8["CTRL-MIDPOINT-OBSTRUCTION<br/>fixed-state obstruction is not a refinement norm"]
         C9["CTRL-CENTERED-SMALL-STEP<br/>positive local geometric successor"]
-        C10["CTRL-PRESCRIBED-DUST-METRIC<br/>fixed masses: corrected initial metric"]
+        C10["CTRL-PRESCRIBED-DUST-METRIC<br/>two initial levels, not a 4D history"]
         C11["CTRL-INTRINSIC-WEAK-REFINEMENT<br/>weak consistency, not fine stationarity"]
         C12["CTRL-MATERIAL-COARSE-DATA<br/>conserved mass; nonlinear spatial map"]
     end
@@ -235,7 +235,7 @@ purple node is the only active calculation.
 | `CTRL-FLAT-REGGE` | DERIVED | METHOD_CONTROL | External flat Regge control has the exact axial finite-spacing characteristic and two transverse curvature modes at the frozen phase; full-edge Smith and both chart exceptions agree. Accidental null and physical 600-cell waves remain open | [finite-frequency calibration and limits](gravity/gravity_flat_regge_finite_frequency_result.md) |
 | `CTRL-MIDPOINT-OBSTRUCTION` | DERIVED | METHOD_CONTROL | The exact leading-state obstruction is universal for the scalar midpoint class; its deficit-square form is not a unique 600-cell fingerprint or a refinement norm | [tangent theorem and momentum offset](gravity/gravity_midpoint_obstruction_result.md) |
 | `CTRL-CENTERED-SMALL-STEP` | DERIVED | METHOD_CONTROL | Centered data admit a local positive successor preserving mass/momentum; exact free vertex dust fails the separate test | [two proofs and limits](gravity/gravity_centered_small_step_result.md) |
-| `CTRL-PRESCRIBED-DUST-METRIC` | DERIVED | METHOD_CONTROL | A disclosed conformal metric family supports the fixed P1 dust masses numerically; direct 4D action corroborates internal stationarity, not a finite history or free matter | [corrected initial metric](gravity/gravity_prescribed_dust_initial_geometry_result.md) |
+| `CTRL-PRESCRIBED-DUST-METRIC` | DERIVED | METHOD_CONTROL | Fixed material weights admit initial metrics on K0 and its intrinsic subdivision. The new fine spatial solve passes 21/21 plus 27/27; only the older K0 has direct 4D corroboration. No free matter or finite history | [new fine initial metric](gravity/gravity_intrinsic_fine_initial_metric_result.md); [older K0](gravity/gravity_prescribed_dust_initial_geometry_result.md) |
 | `CTRL-INTRINSIC-WEAK-REFINEMENT` | DERIVED | METHOD_CONTROL | Intrinsic same-metric subdivision preserves all coarse P1 constraint tests, but not fine stationarity; weak consistency alone does not select dynamics | [exact dictionary and limits](gravity/gravity_intrinsic_refinement_weak_constraint_result.md) |
 | `CTRL-MATERIAL-COARSE-DATA` | DERIVED | METHOD_CONTROL | Material mass survives metric changes; marked-edge preservation needs a nonlinear lift. Five declared-family geometric parameters remain, not five physical modes | [conditional data and non-selection](gravity/gravity_material_coarse_data_result.md) |
 | `R-FRIEDMANN` | PATTERN | PATTERN_CONTROL | Three refinement levels approach the homogeneous Friedmann acceleration; no convergence theorem | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -248,7 +248,7 @@ purple node is the only active calculation.
 | `P-H3-JACOBI-INTERTWINING` | DERIVED | BOUNDED_NO_GO | Complete simultaneous diagonalization of the current recurrence by intrinsic `H_3` is false; the two independent routes have 24 common resolved-mixing cells | [intertwining result](gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md) |
 | `P-FULL-QEP-NONEXPANSION` | DERIVED | BOUNDED_NO_GO | The direct quadratic-polynomial route resolves roots outside `|z|=23/20` in all 28 mandatory cells; universal frozen strong nonexpansion is false | [full-QEP result](gravity/gravity_600cell_current_full_qep_replication_result.md) |
 | `P-CENTERED-VERTEX-DUST` | DERIVED | BOUNDED_NO_GO | The small concave-sector centered successor fails the free-particle criterion and its signed variation per unit time stays nonzero; temporal refinement alone cannot repair it | [finite-step test](gravity/gravity_centered_vertex_test_result.md); [temporal limit](gravity/gravity_vertex_temporal_residual_result.md) |
-| `P-WAVES` | OPEN | ACTIVE_GATE | Initial metric and intrinsic same-measure dictionary exist, not fine on-shell states or free matter. Coarse-data map / effective action and canonical data remain open; no physical 600-cell waves | [current dictionary and limits](gravity/gravity_intrinsic_refinement_weak_constraint_result.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | Initial spatial constraints are solved on the intrinsic fine level, not yet the full 4D or particle equations. Canonical data, free matter and physical 600-cell waves remain open | [fine state and remaining gate](gravity/gravity_intrinsic_fine_initial_metric_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -354,15 +354,17 @@ It is not a no-go for Regge gravity or physical waves.
 
 ## Current decision path
 
-**2026-09-07 current priority:** conditional material and nonlinear
-marked-edge data pass `17/17` plus `16/16`. The supplied material measure
-can survive metric relaxation; affine scalar interpolation does not preserve
-the chosen coarse length beyond first order. Those data leave fine variables
-undetermined. Preregister their actual equation problem, distinguishing fixed
-coarse data with multipliers from effective coarse equations. No spatial
-constraint potential may be silently substituted for the Lorentzian action.
-Free matter and a full 4D dictionary remain open. The flat finite-frequency
-control is complete; do not rerun it. The dated background/spectral review
+**2026-09-07 current priority:** the intrinsic fine spatial initial solve
+passes `21/21` plus independent `27/27`, with fixed material weights and
+all 15 subset equations satisfied. All conformal factors were free; old
+coarse lengths are measured outputs, not constraints or fitted targets.
+Next audit the actual full 4D internal equations on the new metric, then
+canonical/extrinsic data and the particle/current equations. A spatial
+constraint potential is not the Lorentzian action; the older K0 4D result
+does not transfer automatically. Repeated barycentric refinement also needs
+shape-quality control before any convergence claim. Free matter and physical
+waves remain open. The flat finite-frequency control is complete; do not
+rerun it. The dated background/spectral review
 below is historical; completed controls must not be restarted from its
 old next-step wording. See [CURRENT_STATUS](gravity/CURRENT_STATUS.md).
 

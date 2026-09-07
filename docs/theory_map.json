@@ -420,24 +420,30 @@
     },
     {
       "id": "CTRL-PRESCRIBED-DUST-METRIC",
-      "title": "Prescribed uniform P1 dust and corrected refined initial metric",
+      "title": "Prescribed material and corrected initial metrics on two levels",
       "branch": "controls",
       "status": "DERIVED",
       "route_state": "METHOD_CONTROL",
-      "claim": "A numerical four-factor conformal initial metric supports fixed positive rank masses M/4 on the barycentric carrier. All four seed solves agree at 80/120 digits; the unchanged complete 4D action independently corroborates all internal vertical and cross equations for two schedules and two supplied durations.",
-      "scope": "DERIVED NUMERICAL initial-constraint and fixed-boundary static-fill compatibility in a disclosed STRUCTURAL conformal family, not an interval existence/global uniqueness theorem, selected ansatz, evolving background, exact free fall or physical wave.",
+      "claim": "The older four-factor K0 initial metric has full 4D internal corroboration. Its intrinsic subdivision now admits a 15-factor metric supporting unchanged material P1 weights in every nodal spatial constraint: primary 21/21 and independent Cartesian/star 27/27, two seeds at 80/120 digits. Coarse marked lengths are outputs, drifting at most 0.429 percent; they are not fitted targets.",
+      "scope": "DERIVED NUMERICAL initial compatibility in two disclosed STRUCTURAL families. The NEW fine level has spatial constraints only; direct 4D corroboration belongs to the older K0. No interval existence, global uniqueness, selected ansatz, refinement convergence, finite history, free fall or physical wave is proved.",
       "hypotheses": [
         "abstract barycentric K0=sd(K600) with congruent rank-ordered tetrahedra; the corrected metric need not remain the projected round-sphere chordal metric",
         "fixed M=1 in supplied units and vertex masses M/(4*N_r); barycentric P1 dual volumes",
         "l_rs=lbar_rs*((psi_r+psi_s)/2)^2 with positive psi and admissible positive tetrahedral Gram matrix",
         "unchanged zero-Lambda Regge-plus-vertex-dust action with fixed product boundaries",
-        "prospective 80/120-digit root gates and independent 4D checks at tau=1/100,1/200 for orders 0123 and 3210"
+        "older K0: prospective 80/120-digit root gates and independent 4D checks at tau=1/100,1/200 for orders 0123 and 3210",
+        "new Kfine=sd(K0): corrected reference metric, M/345600 per material child, fixed P1 weights, comoving zero-extrinsic-curvature initial convention and endpoint-half K_v=8*pi*m_v",
+        "new fine family: all 15 subset u_S free in l_ST=lbar_ST*exp((u_S+u_T)/2); no fixed coarse-length constraints, multipliers, source retuning or assumed full 4D solution"
       ],
       "evidence": [
         "docs/gravity/gravity_prescribed_dust_initial_geometry_result.md",
         "docs/gravity/gravity_prescribed_dust_initial_geometry_protocol.md",
         "reproducible/gravity_prescribed_dust_initial_geometry.json",
-        "reproducible/gravity_prescribed_dust_initial_geometry_adversarial.json"
+        "reproducible/gravity_prescribed_dust_initial_geometry_adversarial.json",
+        "docs/gravity/gravity_intrinsic_fine_initial_metric_protocol.md",
+        "docs/gravity/gravity_intrinsic_fine_initial_metric_result.md",
+        "reproducible/gravity_intrinsic_fine_initial_metric.json",
+        "reproducible/gravity_intrinsic_fine_initial_metric_adversarial.json"
       ],
       "depends_on": ["F-CARRIER", "F-ACTION"],
       "search_terms": [
@@ -445,7 +451,10 @@
         "fixed mass unknown refined geometry",
         "vertex conformal initial constraint solve",
         "uniform P1 density congruent chambers",
-        "rank mass curvature corrected initial data"
+        "rank mass curvature corrected initial data",
+        "intrinsic fine 15 subset initial constraint solve",
+        "62880 vertex conserved material relaxed metric",
+        "fine scalar constraint not full Lorentzian action"
       ]
     },
     {
@@ -973,7 +982,7 @@
         "vertex displacement refinement carrier",
         "perfect action gauge restoration"
       ],
-      "next_test": "Specify a coarse-data map and conserved material measure before eliminating fine variables through their equations or solving a matched background. The intrinsic weak dictionary is not projected K1; identical-metric prolongation is not on shell. Retain generated effective terms and compare shared physical observables, without deleting fine residuals or fitting the old action. Canonical data and physical matter remain open."
+      "next_test": "A conserved-material metric relaxation now solves fine nodal spatial initial constraints, with old marked lengths as outputs rather than fixed targets. Audit the complete 4D action and source equations on this new intrinsic level before claiming a matched on-shell history. Control simplex shape quality before a refinement limit; preserve generated terms, canonical data and physical matter gates. Do not rerun the completed dictionary or new initial solve."
     },
     {
       "id": "P-EDGE-LINE-LAPLACIAN",
@@ -1192,7 +1201,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "Conditional material and nonlinear marked-edge data now exist, not a fine on-shell background or free matter. Preregister the actual fine equations, metric variables and boundary/bulk data; state whether coarse geometry is fixed with multipliers or solved by effective coarse equations. A spatial conformal constraint potential is not the Lorentzian dust action, and 4D hinge-area/source-current data remain separate questions. No mass redistribution, old root census, repeated flat control or wave matrices on assumed free dust."
+      "next_test": "The intrinsic fine initial solve is corroborated at 21/21 plus 27/27, with fixed material and freely solved conformal geometry; coarse lengths are outputs. Directly audit the unchanged full Lorentzian action and actual internal incidence classes on this new level before claiming 4D stationarity. Then specify finite-height canonical/extrinsic and particle/current data. No mass redistribution, old root census, repeated flat control, automatic barycentric tower or wave matrices on assumed free dust."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",

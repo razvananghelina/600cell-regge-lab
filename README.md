@@ -10,13 +10,22 @@ evidence.
 
 ## Current result
 
+**Fine initial equations now have a candidate solution:** with the material
+masses unchanged, a relaxed metric on the 62880-vertex intrinsic refinement
+satisfies all declared nodal spatial constraints. Primary `21/21` and an
+independent Cartesian/star audit `27/27` agree. Old marked lengths drift by
+at most 0.429%; they were outputs, not fitted targets. This is a disclosed
+conformal initial-data family, not yet a full 4D stationary background,
+free dust, refinement convergence or wave physics. See the
+[candidate and next 4D gate](docs/gravity/gravity_intrinsic_fine_initial_metric_result.md).
+
 **Refinement data are now explicit:** a supplied material measure keeps
 mass fixed while geometry changes; keeping physical density fixed would
 change the matter problem. The chosen coarse-edge lengths also require a
 nonlinear transfer, not scalar interpolation. Exact primary `17/17` and
 independent `16/16` checks agree, but leave fine geometric variables for
-the equations to determine. This is a conditional data dictionary, not a
-refined solution or freely falling matter. See the
+the equations to determine. The dictionary alone is not a refined solution
+or freely falling matter; the subsequent spatial solve is described above. See the
 [result and next equation gate](docs/gravity/gravity_material_coarse_data_result.md).
 
 **Prescribed-matter initial geometry:** fixed positive dust masses can be
