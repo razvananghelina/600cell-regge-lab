@@ -1,0 +1,385 @@
+{
+  "affine_material_weights": [
+    "M*(2*a0 + a1 + a2 + a3)/(5*(a0 + a1 + a2 + a3))",
+    "M*(a0 + 2*a1 + a2 + a3)/(5*(a0 + a1 + a2 + a3))",
+    "M*(a0 + a1 + 2*a2 + a3)/(5*(a0 + a1 + a2 + a3))",
+    "M*(a0 + a1 + a2 + 2*a3)/(5*(a0 + a1 + a2 + a3))"
+  ],
+  "checks": {
+    "0123/1/facet0: common metric and nonnull crossing facet": true,
+    "0123/1/facet0: crossing lies strictly inside the shared facet": true,
+    "0123/1/facet1: common metric and nonnull crossing facet": true,
+    "0123/1/facet1: crossing lies strictly inside the shared facet": true,
+    "0123/1/facet2: common metric and nonnull crossing facet": true,
+    "0123/1/facet2: crossing lies strictly inside the shared facet": true,
+    "0123/101/100/facet0: common metric and nonnull crossing facet": true,
+    "0123/101/100/facet0: crossing lies strictly inside the shared facet": true,
+    "0123/101/100/facet1: common metric and nonnull crossing facet": true,
+    "0123/101/100/facet1: crossing lies strictly inside the shared facet": true,
+    "0123/101/100/facet2: common metric and nonnull crossing facet": true,
+    "0123/101/100/facet2: crossing lies strictly inside the shared facet": true,
+    "0123/101/100: all four flat metrics nondegenerate and reference paths future timelike": true,
+    "0123/101/100: direct path variation equals all tangential momentum jumps": true,
+    "0123/101/100: frozen regular-matter stationarity classifier": true,
+    "0123/101/100: proper-time comparison is strict only in the moving control": true,
+    "0123/1: all four flat metrics nondegenerate and reference paths future timelike": true,
+    "0123/1: direct path variation equals all tangential momentum jumps": true,
+    "0123/1: frozen regular-matter stationarity classifier": true,
+    "0123/1: proper-time comparison is strict only in the moving control": true,
+    "0123: all 22 fixed-flow geometry derivatives agree": true,
+    "0123: all 22 independent signed edge coordinates are retained": true,
+    "0123: every symbolic material fibre has pivot duration lambda_i": true,
+    "0123: material path action equals old source for unrestricted geometry": true,
+    "0123: unrestricted edge metric has g_ss=-rho_pivot": true,
+    "3210/1/facet0: common metric and nonnull crossing facet": true,
+    "3210/1/facet0: crossing lies strictly inside the shared facet": true,
+    "3210/1/facet1: common metric and nonnull crossing facet": true,
+    "3210/1/facet1: crossing lies strictly inside the shared facet": true,
+    "3210/1/facet2: common metric and nonnull crossing facet": true,
+    "3210/1/facet2: crossing lies strictly inside the shared facet": true,
+    "3210/101/100/facet0: common metric and nonnull crossing facet": true,
+    "3210/101/100/facet0: crossing lies strictly inside the shared facet": true,
+    "3210/101/100/facet1: common metric and nonnull crossing facet": true,
+    "3210/101/100/facet1: crossing lies strictly inside the shared facet": true,
+    "3210/101/100/facet2: common metric and nonnull crossing facet": true,
+    "3210/101/100/facet2: crossing lies strictly inside the shared facet": true,
+    "3210/101/100: all four flat metrics nondegenerate and reference paths future timelike": true,
+    "3210/101/100: direct path variation equals all tangential momentum jumps": true,
+    "3210/101/100: frozen regular-matter stationarity classifier": true,
+    "3210/101/100: proper-time comparison is strict only in the moving control": true,
+    "3210/1: all four flat metrics nondegenerate and reference paths future timelike": true,
+    "3210/1: direct path variation equals all tangential momentum jumps": true,
+    "3210/1: frozen regular-matter stationarity classifier": true,
+    "3210/1: proper-time comparison is strict only in the moving control": true,
+    "3210: all 22 fixed-flow geometry derivatives agree": true,
+    "3210: all 22 independent signed edge coordinates are retained": true,
+    "3210: every symbolic material fibre has pivot duration lambda_i": true,
+    "3210: material path action equals old source for unrestricted geometry": true,
+    "3210: unrestricted edge metric has g_ss=-rho_pivot": true,
+    "exact affine material weights and total mass": true,
+    "forcing uniform weights on unequal material is rejected": true,
+    "uniform density gives M/4 without changing the supplied mass": true
+  },
+  "controls": [
+    {
+      "dilation": "1",
+      "facet_determinants": [
+        "99/100",
+        "49/50",
+        "97/100"
+      ],
+      "junctions": [
+        {
+          "reference_time": "1/4",
+          "tangent_jump": [
+            [
+              "0"
+            ],
+            [
+              "0"
+            ],
+            [
+              "0"
+            ]
+          ]
+        },
+        {
+          "reference_time": "1/2",
+          "tangent_jump": [
+            [
+              "0"
+            ],
+            [
+              "0"
+            ],
+            [
+              "0"
+            ]
+          ]
+        },
+        {
+          "reference_time": "3/4",
+          "tangent_jump": [
+            [
+              "0"
+            ],
+            [
+              "0"
+            ],
+            [
+              "0"
+            ]
+          ]
+        }
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "proper_time_gain": "0",
+      "reference_fibre_proper_time": "1/10",
+      "reference_flow_stationary": true,
+      "straight_endpoint_proper_time": "1/10"
+    },
+    {
+      "dilation": "101/100",
+      "facet_determinants": [
+        "10101/10000",
+        "102020201/100000000",
+        "1030302030301/1000000000000"
+      ],
+      "junctions": [
+        {
+          "reference_time": "1/4",
+          "tangent_jump": [
+            [
+              "0"
+            ],
+            [
+              "-sqrt(11)/33"
+            ],
+            [
+              "101*sqrt(11)/3300"
+            ]
+          ]
+        },
+        {
+          "reference_time": "1/2",
+          "tangent_jump": [
+            [
+              "-sqrt(11)/33"
+            ],
+            [
+              "101*sqrt(11)/3300"
+            ],
+            [
+              "0"
+            ]
+          ]
+        },
+        {
+          "reference_time": "3/4",
+          "tangent_jump": [
+            [
+              "sqrt(11)/3300 + 1/10"
+            ],
+            [
+              "1/10 - sqrt(11)/33"
+            ],
+            [
+              "1/10 - sqrt(11)/33"
+            ]
+          ]
+        }
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "proper_time_gain": "-9*sqrt(11)/400 - 1/40 + sqrt(1597)/400",
+      "reference_fibre_proper_time": "1/40 + 9*sqrt(11)/400",
+      "reference_flow_stationary": false,
+      "straight_endpoint_proper_time": "sqrt(1597)/400"
+    },
+    {
+      "dilation": "1",
+      "facet_determinants": [
+        "97/100",
+        "49/50",
+        "99/100"
+      ],
+      "junctions": [
+        {
+          "reference_time": "1/4",
+          "tangent_jump": [
+            [
+              "0"
+            ],
+            [
+              "0"
+            ],
+            [
+              "0"
+            ]
+          ]
+        },
+        {
+          "reference_time": "1/2",
+          "tangent_jump": [
+            [
+              "0"
+            ],
+            [
+              "0"
+            ],
+            [
+              "0"
+            ]
+          ]
+        },
+        {
+          "reference_time": "3/4",
+          "tangent_jump": [
+            [
+              "0"
+            ],
+            [
+              "0"
+            ],
+            [
+              "0"
+            ]
+          ]
+        }
+      ],
+      "order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "proper_time_gain": "0",
+      "reference_fibre_proper_time": "1/10",
+      "reference_flow_stationary": true,
+      "straight_endpoint_proper_time": "1/10"
+    },
+    {
+      "dilation": "101/100",
+      "facet_determinants": [
+        "97/100",
+        "499849/500000",
+        "10301979699/10000000000"
+      ],
+      "junctions": [
+        {
+          "reference_time": "1/4",
+          "tangent_jump": [
+            [
+              "1/10 - 2*sqrt(11)/33"
+            ],
+            [
+              "1/10 - sqrt(11)/33"
+            ],
+            [
+              "1/10 - sqrt(11)/33"
+            ]
+          ]
+        },
+        {
+          "reference_time": "1/2",
+          "tangent_jump": [
+            [
+              "101*sqrt(11)/3300"
+            ],
+            [
+              "-sqrt(11)/33"
+            ],
+            [
+              "0"
+            ]
+          ]
+        },
+        {
+          "reference_time": "3/4",
+          "tangent_jump": [
+            [
+              "0"
+            ],
+            [
+              "101*sqrt(11)/3300"
+            ],
+            [
+              "-sqrt(11)/33"
+            ]
+          ]
+        }
+      ],
+      "order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "proper_time_gain": "-9*sqrt(11)/400 - 1/40 + sqrt(1597)/400",
+      "reference_fibre_proper_time": "1/40 + 9*sqrt(11)/400",
+      "reference_flow_stationary": false,
+      "straight_endpoint_proper_time": "sqrt(1597)/400"
+    }
+  ],
+  "orders": [
+    {
+      "g_ss": [
+        "-rho0",
+        "-rho1",
+        "-rho2",
+        "-rho3"
+      ],
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference_intervals": [
+        [
+          "x1 + x2 + x3",
+          "1"
+        ],
+        [
+          "x2 + x3",
+          "x1 + x2 + x3"
+        ],
+        [
+          "x3",
+          "x2 + x3"
+        ],
+        [
+          "0",
+          "x3"
+        ]
+      ],
+      "restricted_action_divided_by_8pi": "-M*(2*a0*sqrt(rho0) + a0*sqrt(rho1) + a0*sqrt(rho2) + a0*sqrt(rho3) + a1*sqrt(rho0) + 2*a1*sqrt(rho1) + a1*sqrt(rho2) + a1*sqrt(rho3) + a2*sqrt(rho0) + a2*sqrt(rho1) + 2*a2*sqrt(rho2) + a2*sqrt(rho3) + a3*sqrt(rho0) + a3*sqrt(rho1) + a3*sqrt(rho2) + 2*a3*sqrt(rho3))/(5*(a0 + a1 + a2 + a3))"
+    },
+    {
+      "g_ss": [
+        "-rho3",
+        "-rho2",
+        "-rho1",
+        "-rho0"
+      ],
+      "order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "reference_intervals": [
+        [
+          "1 - x3",
+          "1"
+        ],
+        [
+          "-x2 - x3 + 1",
+          "1 - x3"
+        ],
+        [
+          "-x1 - x2 - x3 + 1",
+          "-x2 - x3 + 1"
+        ],
+        [
+          "0",
+          "-x1 - x2 - x3 + 1"
+        ]
+      ],
+      "restricted_action_divided_by_8pi": "-M*(2*a0*sqrt(rho0) + a0*sqrt(rho1) + a0*sqrt(rho2) + a0*sqrt(rho3) + a1*sqrt(rho0) + 2*a1*sqrt(rho1) + a1*sqrt(rho2) + a1*sqrt(rho3) + a2*sqrt(rho0) + a2*sqrt(rho1) + 2*a2*sqrt(rho2) + a2*sqrt(rho3) + a3*sqrt(rho0) + a3*sqrt(rho1) + a3*sqrt(rho2) + 2*a3*sqrt(rho3))/(5*(a0 + a1 + a2 + a3))"
+    }
+  ],
+  "passed": 53,
+  "protocol_commit": "79a67cc",
+  "scope": "Exact restricted material action and regular facet equations; explicit flat controls, not a coupled Regge-fluid solution, unique completion or new physics.",
+  "total": 53
+}
