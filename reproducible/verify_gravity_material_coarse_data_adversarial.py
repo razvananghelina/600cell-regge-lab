@@ -117,8 +117,20 @@ def main():
           changed and min(margins["zero"]) > 0 and min(margins["positive"]) > 0
           and all(factors[f] == 1 for f in subsets if len(f) <= 2))
     free_types = [f for f in subsets if len(f) >= 3]
+    all_factors = {f: s.Symbol("X_"+"".join(map(str, f)), positive=True) for f in subsets}
+    full_coarse = s.Matrix([all_factors[(p, q)]*(all_factors[(p,)]+all_factors[(q,)])/2
+                           for p, q in pairs])
+    new_factors = [all_factors[f] for f in subsets if len(f) >= 2]
+    free_factors = [all_factors[f] for f in free_types]
+    reference_factors = {x: 1 for x in all_factors.values()}
+    fine_squared = s.Matrix([
+        (bary[f]-bary[g]).dot(bary[f]-bary[g])*all_factors[f]**2*all_factors[g]**2
+        for f in subsets for g in subsets if set(f) < set(g)])
     check("five remaining positive factor coordinates are not selected by edge constraints",
-          len(free_types) == 5 and not any(equations.has(s.Symbol(str(f))) for f in free_types))
+          len(free_types) == 5
+          and full_coarse.jacobian(free_factors) == s.zeros(6, 5)
+          and full_coarse.jacobian(new_factors).subs(reference_factors).rank() == 6
+          and fine_squared.jacobian(free_factors).subs(reference_factors).rank() == 5)
 
     # Different free-fall falsifier: fixed endpoints, direct proper time.
     # x_eps(t)=1/4+(1-eps)*(t^2-1)/4 on [-1,1] has |velocity|<=1/2
