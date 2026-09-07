@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-09-06",
+  "updated": "2026-09-07",
   "authority": "docs/THEORY_MAP.md",
   "active_gate": "P-WAVES",
   "status_labels": [
@@ -439,6 +439,37 @@
       ]
     },
     {
+      "id": "CTRL-INTRINSIC-WEAK-REFINEMENT",
+      "title": "Same-metric refinement preserves weak constraints, not fine stationarity",
+      "branch": "controls",
+      "status": "DERIVED",
+      "route_state": "METHOD_CONTROL",
+      "claim": "Exact intrinsic barycentric subdivision preserves P1 mass and endpoint-half Regge curvature under transpose restriction to every old P1 test. With positive mass and old global balance, new-rank residual totals are (1/4,1/4,-1/4,-1/4) in units 8*pi*M, so the unchanged metric is not a fine solution. Exact primary 17/17 and independent integral/dihedral audit 31/31 agree.",
+      "scope": "Closed nondegenerate piecewise-flat tetrahedral carrier, intrinsic metric-preserving subdivision, unchanged parent-constant density and the declared time-symmetric spatial constraint. Not projected K1, a new Lorentzian solution, free matter, a clock or physical waves.",
+      "hypotheses": [
+        "identical piecewise-flat metric subdivided without radial projection or relaxation",
+        "nonnegative supplied parent-tetrahedron density with positive total mass and exact P1 hat quadrature",
+        "K_v=half the incident l*epsilon sum and C_v=K_v-8*pi*m_v",
+        "coarse test inclusion by affine barycentric evaluation; P transpose is functional restriction, not a phase-space quotient"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_intrinsic_refinement_weak_constraint_protocol.md",
+        "docs/gravity/gravity_intrinsic_refinement_weak_constraint_result.md",
+        "reproducible/gravity_intrinsic_refinement_weak_constraint.json",
+        "reproducible/gravity_intrinsic_refinement_weak_constraint_adversarial.json"
+      ],
+      "depends_on": [],
+      "search_terms": [
+        "intrinsic barycentric refinement weak constraint",
+        "conservative P1 mass restriction",
+        "hinge curvature measure subdivision",
+        "same metric refinement fine stationarity obstruction",
+        "Galerkin transpose constraint restriction"
+      ],
+      "kill_scope": "An exactly unchanged intrinsic piecewise-flat metric with positive volume-density P1 masses cannot solve every new nodal spatial constraint. Coarse weak balance also cannot uniquely select fine masses outside prescribed-measure quadrature.",
+      "reopen_condition": "Allow fine geometric relaxation with prescribed coarse data, derive an improved action or justified matter prescription, or establish a weak convergence criterion. Do not discard fine equations solely because their coarse projection vanishes."
+    },
+    {
       "id": "H-INFINITE-LIMIT",
       "title": "Convergence and infinite-duration history",
       "branch": "homogeneous",
@@ -870,7 +901,7 @@
       "branch": "physics-gates",
       "status": "OPEN",
       "route_state": "OPEN_GATE",
-      "claim": "The complete canonical K600-to-K0-to-K1 tangential configuration chain now exists, but no level-matched on-shell finite-height family or conserved-matter normalization shows convergence toward an exact constraint kernel.",
+      "claim": "The projected configuration chain exists. Separately, intrinsic same-metric subdivision has an exact P1 mass/weak-constraint dictionary, but fails fine stationarity. Neither supplies a level-matched on-shell finite-height family or convergence toward an exact constraint kernel.",
       "scope": "The accepted three-level spatial tangential chain followed by matched finite-height actions and matter normalization; configuration alignment alone is not constraint restoration and transports neither normal/lapse nor momentum directions.",
       "hypotheses": [
         "F-ACTION",
@@ -901,7 +932,7 @@
         "vertex displacement refinement carrier",
         "perfect action gauge restoration"
       ],
-      "next_test": "Derive and preregister a level-matched on-shell background, physical initial-data dictionary and conserved-matter normalization across K600, K0 and K1. CTRL-MIDPOINT-OBSTRUCTION shows why the old scalar deficit-square formula is not a refinement norm. Resolve the finite-level static mass mismatch without fitting before any Hessian or constraint-scaling comparison."
+      "next_test": "Specify a coarse-data map and conserved material measure before eliminating fine variables through their equations or solving a matched background. The intrinsic weak dictionary is not projected K1; identical-metric prolongation is not on shell. Retain generated effective terms and compare shared physical observables, without deleting fine residuals or fitting the old action. Canonical data and physical matter remain open."
     },
     {
       "id": "P-EDGE-LINE-LAPLACIAN",
@@ -1120,7 +1151,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "The prescribed-dust initial metric is numerically corroborated, but supplies only fixed-boundary internal compatibility. Gate its physical canonical/particle initial data and a conservative spatial mass-transfer dictionary before another metric solve or evolution attempt. Do not import the old scalar midpoint data onto six refined edge types, infer a repeatable history from a static fill, or equate prescribed vertex masses with freely moving matter. Spatial/weak limits and a justified moving-source action remain open. Flat finite-frequency calibration stays independently pending. No old root census or large wave matrices on assumed free dust."
+      "next_test": "The corrected seed and an intrinsic same-measure weak dictionary exist, but not a fine on-shell background or evolving free matter. Define coarse geometry and conserved material data before an improved-action or matched-background calculation; derive canonical/particle data rather than reuse scalar midpoint formulas. Weak consistency cannot replace fine stationarity or uniquely select dynamics. Flat finite-frequency calibration remains independently pending. No old root census or wave matrices on assumed free dust."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",

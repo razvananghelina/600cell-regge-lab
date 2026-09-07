@@ -1,6 +1,6 @@
 # Current gravity status
 
-Updated: 2026-09-06
+Updated: 2026-09-07
 
 This is the authoritative resume bookmark for the active gravity route.  Read
 `CLAUDE.md`, `docs/THEORY_MAP.md`, this file, `git status --short`, and the
@@ -9,6 +9,26 @@ acceptance from an uncommitted artifact, a dimension match, or a modular rank
 alone.
 
 ## Active route
+
+**Latest accepted dictionary control:**
+[intrinsic weak-constraint restriction](gravity_intrinsic_refinement_weak_constraint_result.md),
+exact primary `17/17` at `90b2853`, independent integral and all-edge
+dihedral audit `31/31` at `3ef39e1`. Protocol `9be4736`, sources
+`8108d06` / `b007c37`. Same-metric intrinsic subdivision preserves the
+material measure and every coarse P1 constraint test exactly. It does NOT
+satisfy all new fine equations: normalized new-rank residual totals are
+(+1/4,+1/4,-1/4,-1/4). This is a theorem for the declared spatial operator,
+not a solved refined Lorentzian history or the old projected K1 carrier.
+An affine-invisible positive mass redistribution also shows why weak
+consistency alone cannot select laws or matter. No old scientific verifier
+was rerun; do not rerun these completed controls. The self-reference
+discussion now has a precise but limited consistency test, not new physics.
+
+Current targeted governance: map `17/17` (42 routes, 46 hard edges), layout
+`7/7`, actual registry-only guard `281` unique. These are not full-suite
+counts. The earlier 279-entry consolidation below belongs to the previous
+seed checkpoint. Scientific sources/artifacts were committed before this
+map/status consolidation, with no discrepancy or live process remaining.
 
 **Latest accepted numerical seed:**
 [prescribed-dust initial metric](gravity_prescribed_dust_initial_geometry_result.md),
@@ -50,17 +70,18 @@ The separate coupled proof and original-action solver agree in all 40
 cases. A local positive successor inherits momentum and mass; the first h
 is external resolution. This is not full-edge or particle stationarity.
 
-**Next actual physical task:** gate the physical initial-state dictionary
-and conservative spatial matter transport for the corrected seed. The
-initial metric is now available, but a static internal fill is not a
-repeatable history. Derive the canonical and particle data before a new
-evolution attempt; do not import the old scalar midpoint dictionary onto
-the six-edge refined geometry. Fix what mass profile is transported and
-what is compared between levels before solving another refined metric.
-Coherent spatial/weak matter and free-source motion remain open. Do not
-silently switch to central dust or build large wave matrices on assumed
-free dust. Flat finite-frequency calibration is independently pending.
-P-WAVES is the only active route. No full suite, PDF or live subprocess.
+**Next actual physical task:** gate a coarse geometric-data map and conserved
+MATERIAL data for fine-variable elimination / an improved action before
+another solve. Fixed density on the unchanged metric is not automatically
+conserved mass during metric relaxation; specify the latter prospectively.
+The intrinsic weak dictionary is available, not a fine on-shell state.
+Derive canonical/particle data before evolution, retain generated effective
+terms rather than fit the old action, and do not discard fine equations
+because their coarse projection is zero. No scalar midpoint import onto
+six-edge refined geometry, silent central-dust switch or wave matrices on
+assumed free dust. Coherent spatial/weak matter and free-source motion remain
+open. Flat finite-frequency calibration is independently pending. P-WAVES
+is the only active route. No full suite, PDF or live subprocess.
 
 ### Previous review state (superseded next-task instructions)
 

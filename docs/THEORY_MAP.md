@@ -1,6 +1,6 @@
 # Authoritative theory map
 
-Updated: 2026-09-06
+Updated: 2026-09-07
 
 This is the navigation and duplication-control map for the active public
 600-cell Regge programme.  It is not a promotional summary.  Every route has
@@ -86,7 +86,7 @@ flowchart TB
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
         NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
         NV["P-CENTERED-VERTEX-DUST<br/>temporal refinement alone fails"]
-        N7["P-WAVES<br/>ACTIVE: physical initial data / matter transport"]
+        N7["P-WAVES<br/>ACTIVE: matched data / physical matter"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -101,6 +101,7 @@ flowchart TB
         C8["CTRL-MIDPOINT-OBSTRUCTION<br/>fixed-state obstruction is not a refinement norm"]
         C9["CTRL-CENTERED-SMALL-STEP<br/>positive local geometric successor"]
         C10["CTRL-PRESCRIBED-DUST-METRIC<br/>fixed masses: corrected initial metric"]
+        C11["CTRL-INTRINSIC-WEAK-REFINEMENT<br/>weak consistency, not fine stationarity"]
     end
 
     subgraph SCALE["Scale and downstream physics"]
@@ -160,6 +161,8 @@ flowchart TB
     F1 --> C10
     C10 -. initial compatibility, not evolution .-> N7
     C10 -. corrected single-level seed .-> N6R
+    C11 -. same-measure dictionary / fine obstruction .-> N6R
+    C11 -. not an evolving background .-> N7
     C9 --> NV
     C6 --> NV
     NV -. bounded matter interpretation failure .-> N7
@@ -192,7 +195,7 @@ flowchart TB
     class H6,H8,N6R,N8,D0,CL,S3 open;
     class S2 blocked;
     class N7 active;
-    class C1,C2,C4,C5,C6,C7,C8,C9,C10 control;
+    class C1,C2,C4,C5,C6,C7,C8,C9,C10,C11 control;
     class C3 pattern;
 ```
 
@@ -230,17 +233,18 @@ purple node is the only active calculation.
 | `CTRL-MIDPOINT-OBSTRUCTION` | DERIVED | METHOD_CONTROL | The exact leading-state obstruction is universal for the scalar midpoint class; its deficit-square form is not a unique 600-cell fingerprint or a refinement norm | [tangent theorem and momentum offset](gravity/gravity_midpoint_obstruction_result.md) |
 | `CTRL-CENTERED-SMALL-STEP` | DERIVED | METHOD_CONTROL | Centered data admit a local positive successor preserving mass/momentum; exact free vertex dust fails the separate test | [two proofs and limits](gravity/gravity_centered_small_step_result.md) |
 | `CTRL-PRESCRIBED-DUST-METRIC` | DERIVED | METHOD_CONTROL | A disclosed conformal metric family supports the fixed P1 dust masses numerically; direct 4D action corroborates internal stationarity, not a finite history or free matter | [corrected initial metric](gravity/gravity_prescribed_dust_initial_geometry_result.md) |
+| `CTRL-INTRINSIC-WEAK-REFINEMENT` | DERIVED | METHOD_CONTROL | Intrinsic same-metric subdivision preserves all coarse P1 constraint tests, but not fine stationarity; weak consistency alone does not select dynamics | [exact dictionary and limits](gravity/gravity_intrinsic_refinement_weak_constraint_result.md) |
 | `R-FRIEDMANN` | PATTERN | PATTERN_CONTROL | Three refinement levels approach the homogeneous Friedmann acceleration; no convergence theorem | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONSTRAINT-QUOTIENT` | DERIVED | BOUNDED_NO_GO | The regular two-slab map has open pre/post images and no exact local quotient selected by coarse Legendre degeneracy | [bounded no-go](gravity/gravity_600cell_finite_height_constraint_quotient_result.md) |
-| `P-REFINEMENT-CONSTRAINT` | OPEN | OPEN_GATE | The three-level tangential carrier is canonical; a level-matched on-shell action and matter normalization remain open before any constraint-scaling test | [complete chain](gravity/gravity_600cell_complete_nested_displacement_result.md) |
+| `P-REFINEMENT-CONSTRAINT` | OPEN | OPEN_GATE | Projected tangential alignment and a separate intrinsic weak dictionary exist; fine on-shell states and effective dynamics remain open | [weak dictionary](gravity/gravity_intrinsic_refinement_weak_constraint_result.md) |
 | `P-EDGE-LINE-LAPLACIAN` | DERIVED | BOUNDED_NO_GO | The ordinary edge line-Laplacian is exactly flat on the 600-dimensional unsigned incidence complement and is not uniquely selected as physical stiffness | [exact comparator no-go](gravity/gravity_600cell_edge_line_laplacian_result.md) |
 | `P-ACTION-SHAPE-RECURRENCE` | DERIVED | BOUNDED_NO_GO | The literal `H_M`-orthogonal conformal/shape split is not dynamically invariant; an oblique replication resolves mixing in 32/56 complete cells | [shape-recurrence no-go](gravity/gravity_600cell_finite_height_shape_recurrence_result.md) |
 | `P-INTRINSIC-CURVATURE-CARRIER` | DERIVED | BOUNDED_NO_GO | The complete raw deficit response has exact rank 719 with only the global-scale kernel; the intrinsic Regge Hessian has rank 720, so neither selects a nontrivial local carrier | [intrinsic-curvature result](gravity/gravity_600cell_current_intrinsic_curvature_carrier_result.md) |
 | `P-H3-JACOBI-INTERTWINING` | DERIVED | BOUNDED_NO_GO | Complete simultaneous diagonalization of the current recurrence by intrinsic `H_3` is false; the two independent routes have 24 common resolved-mixing cells | [intertwining result](gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md) |
 | `P-FULL-QEP-NONEXPANSION` | DERIVED | BOUNDED_NO_GO | The direct quadratic-polynomial route resolves roots outside `|z|=23/20` in all 28 mandatory cells; universal frozen strong nonexpansion is false | [full-QEP result](gravity/gravity_600cell_current_full_qep_replication_result.md) |
 | `P-CENTERED-VERTEX-DUST` | DERIVED | BOUNDED_NO_GO | The small concave-sector centered successor fails the free-particle criterion and its signed variation per unit time stays nonzero; temporal refinement alone cannot repair it | [finite-step test](gravity/gravity_centered_vertex_test_result.md); [temporal limit](gravity/gravity_vertex_temporal_residual_result.md) |
-| `P-WAVES` | OPEN | ACTIVE_GATE | A prescribed-matter initial metric is now available; its canonical/particle data and conservative spatial matching remain open. No physical 600-cell spatial `k` or polarizations | [new seed and limits](gravity/gravity_prescribed_dust_initial_geometry_result.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | Initial metric and intrinsic same-measure dictionary exist, not fine on-shell states or free matter. Coarse-data map / effective action and canonical data remain open; no physical 600-cell waves | [current dictionary and limits](gravity/gravity_intrinsic_refinement_weak_constraint_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -248,6 +252,18 @@ purple node is the only active calculation.
 | `P-MATTER-SM` | OPEN | OPEN_GATE | Matter construction is an independent open branch, not an output of gravity refinement; no particles, masses, gauge algebra or Standard-Model sector are derived | [repository scope](../README.md) |
 
 ## No-go ledger and reopening rules
+
+`CTRL-INTRINSIC-WEAK-REFINEMENT` passes exact `17/17` and independent
+integral/dihedral `31/31`. Intrinsic subdivision of an unchanged metric
+preserves mass and curvature under every coarse P1 test, but the fine
+equations have nonzero residuals on new face/tetrahedron centers with
+positive volume-density mass. This closes only same-metric strong
+prolongation, not refinement. Reopen with fine geometric relaxation,
+an independently justified effective action/matter prescription, or a
+controlled weak limit. Coarse projection is not permission to omit a fine
+equation. See the [proof and dictionary](gravity/gravity_intrinsic_refinement_weak_constraint_result.md).
+This generic control needs neither the old projected chain nor a solved
+600-cell root; its arrows are methodological, not chronological dependencies.
 
 `P-CENTERED-VERTEX-DUST` is corroborated, exact `24/24` and direct-path
 `20/20`, now extended by normalized temporal-limit `77/77` and independent
@@ -270,8 +286,9 @@ uniform throughout the declared congruent-chamber family. The conformal
 ansatz is STRUCTURAL, not selected, and no formal interval or uniqueness
 theorem is claimed. Its solid inputs supply the carrier and action; its
 outgoing arrows to waves and refinement are only method/seed controls.
-Next derive physical canonical/particle data and conservative spatial
-mass transport. Do not mistake a static internal fill for an evolving
+Physical canonical/particle data and on-shell refinement remain open;
+the intrinsic control above now supplies a bounded spatial mass dictionary.
+Do not mistake a static internal fill for an evolving
 closed cosmology or repeat the completed small solve.
 
 `CTRL-CENTERED-SMALL-STEP` passes primary `79/79` and independent `77/77`.
@@ -331,6 +348,16 @@ It is not a no-go for Regge gravity or physical waves.
 | `P-FULL-QEP-NONEXPANSION` | Every root of every mandatory frozen current recurrence cell lies inside `|z|<23/20` | A different on-shell background, physical gauge-invariant/tensor observable carrier, later-slab nonautonomous product or controlled refinement limit; repeating this frozen census does not reopen it |
 
 ## Current decision path
+
+**2026-09-07 current priority:** the exact intrinsic dictionary passes
+`17/17` plus `31/31`. Before another fine solve, specify what coarse
+geometry and conserved MATERIAL data the fine problem represents. Derive
+fine-variable elimination or a matched on-shell state rather than assuming
+metric-preserving subdivision solves new equations. This is not yet an
+effective action or a physical matter evolution. The flat finite-frequency
+control is independently pending. The dated background/spectral review
+below is historical; completed controls must not be restarted from its
+old next-step wording. See [CURRENT_STATUS](gravity/CURRENT_STATUS.md).
 
 **2026-09-06 physical correction:** the [correspondence audit](gravity/gravity_600cell_branch_b_dust_correspondence_result.md)
 passed its primary `15/15` and independent `16/16` checks. Branch B fails
