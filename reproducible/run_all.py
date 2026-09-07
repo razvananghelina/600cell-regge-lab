@@ -12,6 +12,7 @@ os.chdir(HERE)
 
 scripts = [
     "verify_gravity_material_current_carrier.py",
+    "verify_gravity_material_current_carrier_adversarial.py",
     "verify_documentation_layout.py",
     "verify_theory_map.py",
     "verify_gravity_600cell_barycentric_product_slab.py",
