@@ -186,7 +186,8 @@ def test(comb, dilation, kind, primary):
     primary_grad = s.Matrix([s.sympify(v) for v in p["reduced_gradient"]]) if comb["C"].cols else s.zeros(0, 1)
     expected = (comb["W"].T*primary_grad).applyfunc(s.expand)
     check(f"{tag}: physical barycentric-volume reconstruction and strict future domain", reconstruction and future)
-    check(f"{tag}: independently integrated signed flux equals primary data", list(map(str, (flux[i] for i in range(len(comb["facets"])))) == p["flux"])
+    check(f"{tag}: independently integrated signed flux equals primary data",
+          [str(flux[i]) for i in range(len(comb["facets"]))] == p["flux"])
     check(f"{tag}: physical action equals reference action", s.expand(sum(actions)-s.sympify(p["action_over_8pi"])) == 0)
     check(f"{tag}: every cycle derivative agrees after exact basis transport", (grad-expected).applyfunc(s.expand) == s.zeros(grad.rows, 1))
     nonzero = [i for i, v in enumerate(grad) if v != 0]
