@@ -61,6 +61,7 @@ flowchart TB
         C12["CTRL-MATERIAL-COARSE-DATA<br/>conserved mass; nonlinear spatial map"]
         C13["CTRL-MATERIAL-FLOW-COMPLETION<br/>old source embedded; free-flow equations explicit"]
         C14["CTRL-MATERIAL-CURRENT-CARRIER<br/>global lift; local matter boundary regularity"]
+        C15["CTRL-JOINT-CANONICAL<br/>coupled local numerical regularity; history open"]
     end
 
     subgraph SCALE["Scale and downstream physics"]
@@ -130,6 +131,9 @@ flowchart TB
     C13 -. matter equations, not a coupled history .-> N7
     C13 --> C14
     C14 -. finite matter, not joint evolution .-> N7
+    C10 --> C15
+    C14 --> C15
+    C15 -. local inverse, not a history .-> N7
     C9 --> NV
     C6 --> NV
     NV -. bounded matter interpretation failure .-> N7
@@ -176,5 +180,5 @@ flowchart TB
     class H6,H8,N6R,N8,D0,CL,S3,L3 open;
     class S2,L7 blocked;
     class N7,L4 active;
-    class C1,C2,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,L5,L8,L9 control;
+    class C1,C2,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15,L5,L8,L9 control;
     class C3,L6 pattern;

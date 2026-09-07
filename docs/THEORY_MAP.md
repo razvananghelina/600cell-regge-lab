@@ -105,6 +105,7 @@ flowchart TB
         C12["CTRL-MATERIAL-COARSE-DATA<br/>conserved mass; nonlinear spatial map"]
         C13["CTRL-MATERIAL-FLOW-COMPLETION<br/>old source embedded; free-flow equations explicit"]
         C14["CTRL-MATERIAL-CURRENT-CARRIER<br/>global lift; local matter boundary regularity"]
+        C15["CTRL-JOINT-CANONICAL<br/>coupled local numerical regularity; history open"]
     end
 
     subgraph SCALE["Scale and downstream physics"]
@@ -173,6 +174,9 @@ flowchart TB
     C13 -. matter equations, not a coupled history .-> N7
     C13 --> C14
     C14 -. finite matter, not joint evolution .-> N7
+    C10 --> C15
+    C14 --> C15
+    C15 -. local inverse, not a history .-> N7
     C9 --> NV
     C6 --> NV
     NV -. bounded matter interpretation failure .-> N7
@@ -205,7 +209,7 @@ flowchart TB
     class H6,H8,N6R,N8,D0,CL,S3 open;
     class S2 blocked;
     class N7 active;
-    class C1,C2,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14 control;
+    class C1,C2,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14,C15 control;
     class C3 pattern;
 ```
 
@@ -247,6 +251,7 @@ purple node is the only active calculation.
 | `CTRL-MATERIAL-COARSE-DATA` | DERIVED | METHOD_CONTROL | Material mass survives metric changes; marked-edge preservation needs a nonlinear lift. Five declared-family geometric parameters remain, not five physical modes | [conditional data and non-selection](gravity/gravity_material_coarse_data_result.md) |
 | `CTRL-MATERIAL-FLOW-COMPLETION` | DERIVED | METHOD_CONTROL | The old source is exactly a restricted volume-flow action; releasing paths adds regular facet momentum equations. 53/53 plus independent 68/68. Finite coupled flow and history are not solved | [extension and missing equations](gravity/gravity_material_prism_completion_result.md) |
 | `CTRL-MATERIAL-CURRENT-CARRIER` | DERIVED | METHOD_CONTROL | Calibrated currents now admit global reflection gluing and local elimination of 85 internal variables; the 23-mass boundary Legendre block is regular on prescribed near-static geometry. Exact 33/33 plus independent 30/30; joint regularity is not proved | [boundary theorem and limits](gravity/gravity_material_canonical_boundary_result.md); [original calibration](gravity/gravity_material_current_carrier_result.md) |
+| `CTRL-JOINT-CANONICAL` | DERIVED | METHOD_CONTROL | NUMERICAL LOCAL: the full coupled derivative is regular at the saved fine static seed in both orders, primary 28/28 and independent 13/13. Not an interval certificate or a positive-height history | [complete joint derivative and limits](gravity/gravity_joint_current_legendre_result.md) |
 | `R-FRIEDMANN` | PATTERN | PATTERN_CONTROL | Three refinement levels approach the homogeneous Friedmann acceleration; no convergence theorem | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONSTRAINT-QUOTIENT` | DERIVED | BOUNDED_NO_GO | The regular two-slab map has open pre/post images and no exact local quotient selected by coarse Legendre degeneracy | [bounded no-go](gravity/gravity_600cell_finite_height_constraint_quotient_result.md) |
@@ -257,7 +262,7 @@ purple node is the only active calculation.
 | `P-H3-JACOBI-INTERTWINING` | DERIVED | BOUNDED_NO_GO | Complete simultaneous diagonalization of the current recurrence by intrinsic `H_3` is false; the two independent routes have 24 common resolved-mixing cells | [intertwining result](gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md) |
 | `P-FULL-QEP-NONEXPANSION` | DERIVED | BOUNDED_NO_GO | The direct quadratic-polynomial route resolves roots outside `|z|=23/20` in all 28 mandatory cells; universal frozen strong nonexpansion is false | [full-QEP result](gravity/gravity_600cell_current_full_qep_replication_result.md) |
 | `P-CENTERED-VERTEX-DUST` | DERIVED | BOUNDED_NO_GO | The small concave-sector centered successor fails the free-particle criterion and its signed variation per unit time stays nonzero; temporal refinement alone cannot repair it | [finite-step test](gravity/gravity_centered_vertex_test_result.md); [temporal limit](gravity/gravity_vertex_temporal_residual_result.md) |
-| `P-WAVES` | OPEN | ACTIVE_GATE | Fine internal geometry, global reflection-sector matter and local matter canonical reduction exist. The full coupled successor and physical waves remain open; matter regularity is not joint regularity | [explicit joint system and limits](gravity/gravity_material_canonical_boundary_result.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | Joint local numerical regularity is corroborated. A nonlinear positive-height geometry-matter history and physical waves remain open; local invertibility is not outgoing-state extendibility | [joint derivative and next history gate](gravity/gravity_joint_current_legendre_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |

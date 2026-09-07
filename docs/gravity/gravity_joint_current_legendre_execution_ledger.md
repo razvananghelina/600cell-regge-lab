@@ -40,3 +40,16 @@ four-flux inversion, not the primary affine-vertex formula. Frozen
 boundary lifts are allowed shared data; primary Hessians/angle derivatives
 are not imported. The primary artifact is read only for final comparison.
 Freeze the registered independent source before its first execution.
+
+## Independent completion
+
+Source `ca22366` was committed before the first independent run. Session
+99848 completed with exit 0, **13/13**, artifact/checkpoint at `8e2ec28`.
+Worst-entry full-Hessian discrepancy is below 8.91e-54 in both orders;
+the full Schur matrices and inverse checks agree. Both sessions are
+terminal. No primary science was rerun. See the
+[consolidated numerical-local result](gravity_joint_current_legendre_result.md).
+
+Consolidation governance only: map **17/17** (46 routes, 51 hard edges),
+layout **7/7**, registry-only coverage and duplicate guard **297 unique**.
+No scientific rerun, full suite or PDF.

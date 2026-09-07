@@ -15,7 +15,7 @@ which merely motivated, preceded, obstructed or calibrated another route is
 represented as a dotted control edge or omitted from `depends_on`.
 
 The complete machine-readable answer is the `dependency_edges` array in
-[`theory_map.json`](theory_map.json).  Every one of its `49` records now
+[`theory_map.json`](theory_map.json).  Every one of its `51` records now
 contains both:
 
 - `provides`: the object supplied by the source;
@@ -28,6 +28,16 @@ that a sentence is scientifically correct, but it prevents an unexamined
 edge or a bare chronology edge from entering the machine graph.
 
 ## Corrections found by the audit
+
+`CTRL-JOINT-CANONICAL` has two concrete inputs: the saved fine static
+geometric point from CTRL-PRESCRIBED-DUST-METRIC, and the full current
+basis/action/boundary pair from CTRL-MATERIAL-CURRENT-CARRIER. Without the
+first, this pointwise derivative has no specified geometric evaluation
+point; without the second, its material and mixed blocks are undefined.
+Its connection to P-WAVES is dotted, because local regularity on this
+particular model is not a universal wave prerequisite or a solved history.
+The map now has 46 routes and 51 hard edges. Earlier counts below are
+historical checkpoints.
 
 `CTRL-MATERIAL-CURRENT-CARRIER` has one hard input from the material-flow
 completion: the action and old-source/flat artificial-flow comparator being

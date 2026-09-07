@@ -10,6 +10,14 @@ evidence.
 
 ## Current result
 
+**The joint geometry-matter derivative is now numerically regular:** the
+full 296-coordinate Hessian and all mixed terms agree between analytic
+`28/28` and independent first-gradient `13/13` audits. Both product orders
+have a resolved local canonical inverse after stationary current reduction.
+This is **DERIVED NUMERICAL LOCAL** at the saved static seed, not a new
+nonlinear history, interval certificate, physical tick or empirical result.
+See the [joint result and successor limitation](docs/gravity/gravity_joint_current_legendre_result.md).
+
 **Local matter boundary regularity is now corroborated:** near a positive
 static product, with geometry and both boundary mass distributions given,
 the 85 internal current variables have a locally unique stationary solution.

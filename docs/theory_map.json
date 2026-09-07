@@ -20,6 +20,8 @@
     "PATTERN_CONTROL"
   ],
   "dependency_edges": [
+    {"source": "CTRL-PRESCRIBED-DUST-METRIC", "target": "CTRL-JOINT-CANONICAL", "provides": "the saved fine spatial root and its static-product geometric edge values at which the complete coupled derivative is evaluated", "target_undefined_without": "this pointwise numerical Legendre test would lack its declared geometric evaluation point"},
+    {"source": "CTRL-MATERIAL-CURRENT-CARRIER", "target": "CTRL-JOINT-CANONICAL", "provides": "the full reflection-sector closed-current coordinates, volume action, boundary lifts and mass conjugate convention", "target_undefined_without": "the current and mixed blocks of the coupled canonical derivative would not be defined"},
     {"source": "CTRL-MATERIAL-FLOW-COMPLETION", "target": "CTRL-MATERIAL-CURRENT-CARRIER", "provides": "the specified volume-material action, old-source restriction and artificial-flow comparator being discretized", "target_undefined_without": "the audit would lack its declared matter functional and the reference-flow failure whose finite sensitivity is tested"},
     {"source": "F-ACTION", "target": "CTRL-MATERIAL-FLOW-COMPLETION", "provides": "the existing strut-source action and its fixed Regge normalization whose enlargement is being tested", "target_undefined_without": "the claimed exact restriction to the old source and its geometry derivatives would have no specified comparator"},
     {"source": "CTRL-MATERIAL-COARSE-DATA", "target": "CTRL-MATERIAL-FLOW-COMPLETION", "provides": "the fixed reference material measure and its P1 nodal integrals, rather than indivisible vertex particles", "target_undefined_without": "the volume-material extension would lack the supplied measure and source weights that it must preserve"},
@@ -597,7 +599,33 @@
       ],
       "depends_on": ["CTRL-MATERIAL-FLOW-COMPLETION"],
       "search_terms": ["finite conserved material current", "Whitney 3 form Raviart Thomas RT0 dust", "facet mass flux cycle space 85 108", "irrotational potential dust finite action", "zero variation vacuous stationarity", "dual graph physical Piola current audit", "material canonical boundary reduction 131 223 138", "temporal normal graph static matter Hessian", "H4 reflection vector density orientation character", "Brown mass potential boundary Legendre"],
-      "next_test": "Use the actual 223-equation joint geometry-current system or its complete 138-equation matter reduction to examine coupled regularity and a positive-height successor on the saved fine seed. Do not repeat the known static sign-flip homotopy collapsing tau at lambda=1/2, or infer a general no-go from that branch. Retain every mixed term, incoming mass conjugate and timelike inequality. No new static level or old controls."
+      "next_test": "The separate CTRL-JOINT-CANONICAL now corroborates full local numerical regularity. Use its actual 223-equation system for a nonlinear positive-height history, without repeating the known static tau-collapse homotopy or deleting mixed terms. No new static level or old controls."
+    },
+    {
+      "id": "CTRL-JOINT-CANONICAL",
+      "title": "Full coupled geometry-current local numerical regularity",
+      "branch": "controls",
+      "status": "DERIVED",
+      "route_state": "METHOD_CONTROL",
+      "claim": "DERIVED NUMERICAL LOCAL: all 296-coordinate joint Hessian entries agree between analytic 28/28 and independent first-gradient finite-difference 13/13 audits. The complete 85-current Schur reduction has a numerically regular 138-dimensional canonical derivative in both orders, implying the 223-dimensional unreduced counterpart is regular at the same static point.",
+      "scope": "Pointwise operational numerical corroboration, not interval-certified root/invertibility, physical DOF count, nonlinear successor or waves. Static incoming-image regularity does not imply extendibility of its outgoing data. Potential dust and the carrier remain structural choices.",
+      "hypotheses": [
+        "saved 120-digit fine spatial seed, no new root, common externally declared tau=0.001 and global M=1",
+        "both opposite 96-cell product orders and the full H4 reflection-sector closed RT0 potential current with its fixed 8*pi action",
+        "all 165 logarithmic geometric and 131 linear current coordinates, including every mixed term and the logarithmic Hessian gradient term",
+        "positive static spatial metric, future-timelike current j=6*e_time and the existing nondegenerate Lorentzian signed-angle branch",
+        "analytic assembly at 60/90 digits, independent first-gradient Richardson at 90 digits, every-entry comparisons and the preregistered stored-matrix inverse-residual diagnostic"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_joint_current_legendre_protocol.md",
+        "docs/gravity/gravity_joint_current_legendre_execution_ledger.md",
+        "docs/gravity/gravity_joint_current_legendre_result.md",
+        "reproducible/gravity_joint_current_legendre.json",
+        "reproducible/gravity_joint_current_legendre_adversarial.json"
+      ],
+      "depends_on": ["CTRL-PRESCRIBED-DUST-METRIC", "CTRL-MATERIAL-CURRENT-CARRIER"],
+      "search_terms": ["joint geometry current Legendre derivative", "coupled Regge fluid Hessian 296 223 138", "material Schur mixed terms", "static canonical regularity not successor extendibility", "independent first gradient local scatter Hessian"],
+      "next_test": "Construct a nonlinear positive-height on-shell history with all material/geometric junction equations and inherited momenta. Declare physical boundary/center data prospectively; no source reset, fitted target momentum, hidden fixed lapse, old static sign-flip homotopy or another Hessian census."
     },
     {
       "id": "H-INFINITE-LIMIT",
@@ -1281,7 +1309,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "The matter boundary reduction is corroborated at 33/33 plus independent 30/30: global reflection lift, fixed-M canonical pairs and local matter elimination are explicit. Use the full joint 223-equation system (138 after stationary current elimination) to examine coupled regularity and admissible positive-height evolution on the saved fine seed. Matter regularity is not joint regularity. Retain mixed terms, nonzero mass class, potential-dust scope and timelike inequalities. Do not repeat the known static tau-collapse homotopy, old controls, static refinement or successor censuses; no full suite or waves on an unvalidated background."
+      "next_test": "CTRL-JOINT-CANONICAL now corroborates full local numerical regularity, 28/28 plus independent 13/13. Next is a nonlinear positive-height geometry-current history with inherited momenta and every interface equation, not another derivative census. Declare boundary/center data without fitting; preserve mass, potential-dust scope and the timelike domain. The known static sign-flip tau collapse is not a new successor test. No full suite, old controls, static refinement or waves on an unvalidated history."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",

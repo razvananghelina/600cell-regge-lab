@@ -10,13 +10,16 @@ alone.
 
 ## Active route
 
-**In-flight, NOT accepted:** joint Regge-current Legendre derivative,
-protocol/source `058b000`. Primary first execution (session 17039) completed
-with exit 0, **28/28**, artifact/checkpoint preserved at `b3aea55`. Both
-138-by-138 stored canonical matrices have resolved inverse diagnostics.
-This is provisional pending the mechanically independent full derivative
-audit; no nonlinear successor or new physical clock has been computed.
-See [execution and independent plan](gravity_joint_current_legendre_execution_ledger.md).
+**Latest accepted joint result:**
+[coupled canonical regularity](gravity_joint_current_legendre_result.md),
+**DERIVED NUMERICAL LOCAL**. Primary **28/28** at `b3aea55`, independent
+first-gradient finite-difference **13/13** at `8e2ec28`; protocol/source
+`058b000`, independent scope/source `ff2442f` / `ca22366`. Both first runs
+are terminal (sessions 17039 / 99848). Every full 296D Hessian entry agrees
+below 8.91e-54; all mixed terms survive current elimination. Both 138D
+stored canonical matrices resolve an inverse, hence the full 223D system
+is numerically regular at this seed. Not interval-certified existence,
+physical DOF counts or a nonlinear successor.
 
 **Latest accepted boundary result:** the
 [material canonical reduction](gravity_material_canonical_boundary_result.md)
@@ -90,8 +93,8 @@ binding. This new fine interior fill does not override either negative.
 
 **Next actual task:** use the full JOINT geometry-current successor on the
 accepted fine seed, with 223 equations or the complete 138-equation matter
-reduction. Examine coupled Legendre regularity, incoming-state
-admissibility and a positive-height successor; do not substitute another
+reduction. Coupled local numerical regularity is now corroborated. Examine
+incoming-state admissibility and a nonlinear positive-height history; do not substitute another
 finite-current control, static refinement or old successor census.
 Keep incoming mass AND its conjugate potential, all geometric and mixed
 current terms, the nonzero mass class and strict future timelikeness.
@@ -104,8 +107,8 @@ another nonstatic branch. No source retuning or silently fixed duration.
 Brown's matter law and canonical machinery are inputs, not discoveries.
 No coupled history, waves, c, G or physical tick is derived.
 
-Targeted consolidation governance passes map 17/17 (45 routes, 49 hard
-edges), layout 7/7 and the registry-only guard with 295 unique entries.
+Targeted consolidation governance passes map 17/17 (46 routes, 51 hard
+edges), layout 7/7 and the registry-only guard with 297 unique entries.
 No scientific verifier ran in this governance check. These are not
 full-suite counts. No full suite, PDF or external push; lower counts
 are historical.
