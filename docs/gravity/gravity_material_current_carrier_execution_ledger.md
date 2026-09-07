@@ -19,3 +19,9 @@ condition, expected outcome or tolerance is changed. This is not a
 scientific disagreement and is not counted as a passing run. The corrected
 source must be committed before execution; subsequent outcomes will be
 appended below before consolidated acceptance.
+
+Corrected source `bc8b6d5` completed 112/112. Artifact `ec2be04` was
+committed before interpretation. The independent cycle basis and physical
+current reconstruction agree with all primary fluxes, actions and
+transported reduced derivatives. No primary rerun, scientific tolerance
+change, full-suite run or live process remains.

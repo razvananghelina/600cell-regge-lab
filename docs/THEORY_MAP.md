@@ -104,6 +104,7 @@ flowchart TB
         C11["CTRL-INTRINSIC-WEAK-REFINEMENT<br/>weak consistency, not fine stationarity"]
         C12["CTRL-MATERIAL-COARSE-DATA<br/>conserved mass; nonlinear spatial map"]
         C13["CTRL-MATERIAL-FLOW-COMPLETION<br/>old source embedded; free-flow equations explicit"]
+        C14["CTRL-MATERIAL-CURRENT-CARRIER<br/>85 allowed flux variations; flat controls pass"]
     end
 
     subgraph SCALE["Scale and downstream physics"]
@@ -170,6 +171,8 @@ flowchart TB
     F1 --> C13
     C12 --> C13
     C13 -. matter equations, not a coupled history .-> N7
+    C13 --> C14
+    C14 -. finite matter, not joint evolution .-> N7
     C9 --> NV
     C6 --> NV
     NV -. bounded matter interpretation failure .-> N7
@@ -202,7 +205,7 @@ flowchart TB
     class H6,H8,N6R,N8,D0,CL,S3 open;
     class S2 blocked;
     class N7 active;
-    class C1,C2,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13 control;
+    class C1,C2,C4,C5,C6,C7,C8,C9,C10,C11,C12,C13,C14 control;
     class C3 pattern;
 ```
 
@@ -243,6 +246,7 @@ purple node is the only active calculation.
 | `CTRL-INTRINSIC-WEAK-REFINEMENT` | DERIVED | METHOD_CONTROL | Intrinsic same-metric subdivision preserves all coarse P1 constraint tests, but not fine stationarity; weak consistency alone does not select dynamics | [exact dictionary and limits](gravity/gravity_intrinsic_refinement_weak_constraint_result.md) |
 | `CTRL-MATERIAL-COARSE-DATA` | DERIVED | METHOD_CONTROL | Material mass survives metric changes; marked-edge preservation needs a nonlinear lift. Five declared-family geometric parameters remain, not five physical modes | [conditional data and non-selection](gravity/gravity_material_coarse_data_result.md) |
 | `CTRL-MATERIAL-FLOW-COMPLETION` | DERIVED | METHOD_CONTROL | The old source is exactly a restricted volume-flow action; releasing paths adds regular facet momentum equations. 53/53 plus independent 68/68. Finite coupled flow and history are not solved | [extension and missing equations](gravity/gravity_material_prism_completion_result.md) |
+| `CTRL-MATERIAL-CURRENT-CARRIER` | DERIVED | METHOD_CONTROL | The existing local prism has 85 fixed-boundary current variations; free flat currents pass and artificial reference flow fails. Primary 121/121 and independent 112/112. Unrefined zero-variation success is vacuous, not free fall | [finite matter equations and limits](gravity/gravity_material_current_carrier_result.md) |
 | `R-FRIEDMANN` | PATTERN | PATTERN_CONTROL | Three refinement levels approach the homogeneous Friedmann acceleration; no convergence theorem | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONSTRAINT-QUOTIENT` | DERIVED | BOUNDED_NO_GO | The regular two-slab map has open pre/post images and no exact local quotient selected by coarse Legendre degeneracy | [bounded no-go](gravity/gravity_600cell_finite_height_constraint_quotient_result.md) |
@@ -253,7 +257,7 @@ purple node is the only active calculation.
 | `P-H3-JACOBI-INTERTWINING` | DERIVED | BOUNDED_NO_GO | Complete simultaneous diagonalization of the current recurrence by intrinsic `H_3` is false; the two independent routes have 24 common resolved-mixing cells | [intertwining result](gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md) |
 | `P-FULL-QEP-NONEXPANSION` | DERIVED | BOUNDED_NO_GO | The direct quadratic-polynomial route resolves roots outside `|z|=23/20` in all 28 mandatory cells; universal frozen strong nonexpansion is false | [full-QEP result](gravity/gravity_600cell_current_full_qep_replication_result.md) |
 | `P-CENTERED-VERTEX-DUST` | DERIVED | BOUNDED_NO_GO | The small concave-sector centered successor fails the free-particle criterion and its signed variation per unit time stays nonzero; temporal refinement alone cannot repair it | [finite-step test](gravity/gravity_centered_vertex_test_result.md); [temporal limit](gravity/gravity_vertex_temporal_residual_result.md) |
-| `P-WAVES` | OPEN | ACTIVE_GATE | Fine spatial constraints and fixed-boundary internal 4D equations are corroborated. Junctions, physically justified matter and waves remain open. Existing old evolution results are retained, not restarted | [fine 4D state and remaining gate](gravity/gravity_intrinsic_fine_product_action_result.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | Fine internal geometry and a calibrated finite potential-dust carrier exist. Global material gluing, canonical boundary data, joint evolution and waves remain open. Existing evolution machinery is retained | [finite carrier and joint successor gate](gravity/gravity_material_current_carrier_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |

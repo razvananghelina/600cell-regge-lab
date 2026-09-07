@@ -10,6 +10,22 @@ alone.
 
 ## Active route
 
+**Latest accepted finite matter result:** the
+[conserved-current carrier](gravity_material_current_carrier_result.md)
+passes exact primary `121/121` at `10f1a20` and independent physical-coordinate
+/ dual-cycle `112/112` at `ec2be04`. Protocol `549ce32`, primary source
+`d6b0be1`, independent initial source `18d39a0`, syntax-only correction
+`bc8b6d5`; its initial parse failure is preserved at `991fc79`. The primary
+was not rerun. On the existing local 96-cell subdivided prism, 85 conserved
+current variations remain with all boundary flux fixed; releasing the
+top adds 23 fixed-total redistributions, giving 108. Known flat constant
+currents pass and moving mesh-following flow fails for both orders. All
+reduced derivatives agree after exact basis transport. The unrefined
+four-cell product has zero fixed-boundary variations and passes vacuously.
+This is a local RT0 potential-dust carrier, not exact free-path equivalence,
+general vortical dust, global H4 flow or a joint geometry-material history.
+Both executions are terminal; no live process or unpreserved output remains.
+
 **Latest accepted material result:** the
 [material-prism completion](gravity_material_prism_completion_result.md)
 passes exact primary `53/53` at `d0163ff` and mechanically independent
@@ -46,25 +62,27 @@ physically justified geometry-plus-matter history on the new carrier.
 The old branch-B correspondence and centered free-particle failures remain
 binding. This new fine interior fill does not override either negative.
 
-**Next actual task:** turn the specified continuum-label flow completion
-into a declared finite conserved-current problem for a joint successor.
-The concrete candidate is lowest-order Whitney 3-form / Raviart--Thomas
-facet fluxes on the existing 4D mesh, not an already selected model. The
-repository gate finds no prior dust-flux implementation; old Whitney
-cochain-copy constraints are a DIFFERENT operator problem. The literature
-gate has located Brown gr-qc/9304026 section 5.1 and Arnold--Falk--Winther
-0906.4325 sections 2.3.1 and 5. Do not import elliptic stability as nonlinear
-Lorentzian dust stability. Before computation, preregister the current
-action, old-source reduction, geometry/current derivatives, boundary data,
-nonzero mass cohomology class and timelike domain. Explicitly determine
-whether the chosen variations restrict to irrotational flow; a weak finite
-current equation is not automatically exact particle matching. Then use
-the existing canonical machinery for a coupled successor, not another
-static level or old branch census. No claim of a finite matter phase space
-or coupled history has yet been made. Targeted governance: map `17/17`
-(44 routes, 48 hard edges), layout `7/7`, registry-only `291` unique
-entries. These are not full-suite counts. No full suite, PDF or external
-push; prior counts below are historical.
+**Next actual task:** derive the finite matter boundary canonical data and
+oriented chamber gluing, then form the JOINT geometry-current successor
+on the accepted fine seed. No new flat-control run, static refinement or
+old successor census. The local carrier and its action derivatives are
+now audited, but its global H4 lift and material phase space are not.
+If reflecting one old chamber, justify zero normal lateral current and
+the orientation signs; do not group ordinary oriented 3-form coefficients
+under reflections without the vector-density transformation rule.
+Keep incoming mass distribution AND its conjugate potential / flow data;
+releasing upper mass without them adds natural boundary equations, not an
+automatic physical initial-value problem. Preserve the nonzero total mass
+class and the disclosed irrotational restriction, use all retained
+geometry/current and junction equations, and safeguard strict future
+timelikeness. Brown (2.8a) and the already known canonical machinery are
+inputs, not discoveries. Mixed/nonconforming elliptic equivalences found
+in the literature are only possible method leads, not Lorentzian dust
+theorems. No coupled history, waves, c, G or physical tick is derived.
+Targeted governance passes map `17/17` (45 routes, 49 hard edges), layout
+`7/7` and the actual registry-only guard with `293` unique entries. These
+are not full-suite counts. No full suite, PDF or external push; prior
+counts below are historical.
 
 **Latest accepted spatial equation result:**
 [conserved-material fine initial metric](gravity_intrinsic_fine_initial_metric_result.md),

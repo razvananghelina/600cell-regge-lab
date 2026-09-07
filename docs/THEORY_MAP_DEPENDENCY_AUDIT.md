@@ -15,7 +15,7 @@ which merely motivated, preceded, obstructed or calibrated another route is
 represented as a dotted control edge or omitted from `depends_on`.
 
 The complete machine-readable answer is the `dependency_edges` array in
-[`theory_map.json`](theory_map.json).  Every one of its `48` records now
+[`theory_map.json`](theory_map.json).  Every one of its `49` records now
 contains both:
 
 - `provides`: the object supplied by the source;
@@ -28,6 +28,13 @@ that a sentence is scientifically correct, but it prevents an unexamined
 edge or a bare chronology edge from entering the machine graph.
 
 ## Corrections found by the audit
+
+`CTRL-MATERIAL-CURRENT-CARRIER` has one hard input from the material-flow
+completion: the action and old-source/flat artificial-flow comparator being
+discretized. Its local mesh is specified directly; accepting the old fine
+geometric equations is not required to define this matter test. The new
+edge raises 48 to 49. Its connection to P-WAVES is dotted: this calibrated
+finite matter choice is not a prerequisite of every possible wave route.
 
 `P-CENTERED-VERTEX-DUST` has two hard inputs: the actual centered successor
 and slope derivative from CTRL-CENTERED-SMALL-STEP, and the permitted
@@ -106,7 +113,7 @@ the old source and normalization whose extension is being claimed;
 CTRL-MATERIAL-COARSE-DATA supplies the fixed volume measure and P1 weights
 that must be preserved. Without these the equality to this specific source
 is undefined, even though a generic continuum fluid can be discussed.
-The registry therefore has 48 hard edges. The outgoing arrow to P-WAVES
+At that completion the registry had 48 hard edges. The outgoing arrow to P-WAVES
 is dotted: an action specification is not a constructed physical background
 or a compulsory prerequisite for unrelated wave controls.
 

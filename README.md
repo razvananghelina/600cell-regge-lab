@@ -10,6 +10,16 @@ evidence.
 
 ## Current result
 
+**Finite material equations are now nonvacuous:** on the existing local
+subdivided prism, 85 conserved-current variations remain with boundary
+flux fixed. The equations accept known freely moving flat currents and
+reject artificial mesh-following flow. Exact primary `121/121` and an
+independent physical-coordinate / dual-cycle audit `112/112` agree.
+The unrefined prism has zero such variations and would pass vacuously.
+This is a calibrated finite potential-dust carrier, not yet a coupled
+gravity-matter history or uniquely selected physics. See the
+[result, scope and next joint boundary problem](docs/gravity/gravity_material_current_carrier_result.md).
+
 **The missing matter equations are now explicit:** the existing P1-weighted
 strut source is exactly a volume-fluid proper-time action with the flow
 fixed to the reference mesh. Allowing flow to vary adds regular facet

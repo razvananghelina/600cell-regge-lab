@@ -20,6 +20,7 @@
     "PATTERN_CONTROL"
   ],
   "dependency_edges": [
+    {"source": "CTRL-MATERIAL-FLOW-COMPLETION", "target": "CTRL-MATERIAL-CURRENT-CARRIER", "provides": "the specified volume-material action, old-source restriction and artificial-flow comparator being discretized", "target_undefined_without": "the audit would lack its declared matter functional and the reference-flow failure whose finite sensitivity is tested"},
     {"source": "F-ACTION", "target": "CTRL-MATERIAL-FLOW-COMPLETION", "provides": "the existing strut-source action and its fixed Regge normalization whose enlargement is being tested", "target_undefined_without": "the claimed exact restriction to the old source and its geometry derivatives would have no specified comparator"},
     {"source": "CTRL-MATERIAL-COARSE-DATA", "target": "CTRL-MATERIAL-FLOW-COMPLETION", "provides": "the fixed reference material measure and its P1 nodal integrals, rather than indivisible vertex particles", "target_undefined_without": "the volume-material extension would lack the supplied measure and source weights that it must preserve"},
     {"source": "F-CARRIER", "target": "CTRL-PRESCRIBED-DUST-METRIC", "provides": "the source face poset whose barycentric subdivision fixes all rank and edge incidences and the reference nested-face lengths", "target_undefined_without": "the prescribed per-vertex masses, conformal edge variables and individual local constraint sums would have no declared carrier"},
@@ -537,7 +538,7 @@
       "status": "DERIVED",
       "route_state": "METHOD_CONTROL",
       "claim": "On an ordered reference prism, the volume-material proper-time action at fixed reference flow equals the old P1-weighted strut source for all admissible edge geometry, including its fixed-flow geometric derivatives. Releasing flow adds regular tangential momentum matching. Exact primary 53/53 and independent determinant-integral/physical-line 68/68 agree. The reference volume flow can fail even in a flat moving prism while the same-endpoint straight flow passes.",
-      "scope": "Conditional action extension, not a uniquely selected fluid theory or a coupled evolving history. The static-product proper-time bound makes the old fine internal seed compatible with these material variations at fixed endpoints, but does not remove its geometric seam. Proposed finite flux variables and their irrotational/general-dust distinction remain untested.",
+      "scope": "Conditional action extension, not a uniquely selected fluid theory or a coupled evolving history. The static-product proper-time bound makes the old fine internal seed compatible with these material variations at fixed endpoints, but does not remove its geometric seam. The separate CTRL-MATERIAL-CURRENT-CARRIER now supplies a tested local potential-dust discretization, not general vortical matter or global gluing.",
       "hypotheses": [
         "the existing Regge gravitational action and fixed 8*pi source normalization are retained",
         "fixed reference volume-material measure with P1 nodal weights, not retuned physical density or a relocation of literal vertex particles",
@@ -561,6 +562,34 @@
         "fixed mesh flow not free fall",
         "proposed conserved Whitney Raviart Thomas mass flux carrier"
       ]
+    },
+    {
+      "id": "CTRL-MATERIAL-CURRENT-CARRIER",
+      "title": "Finite conserved currents and nonvacuous weak matter equations",
+      "branch": "controls",
+      "status": "DERIVED",
+      "route_state": "METHOD_CONTROL",
+      "claim": "The existing local 96-cell subdivided prism has 85 fixed-boundary current variations and 108 with top flux released, including 23 fixed-total redistributions. Primary 121/121 and independent dual-cycle/physical-coordinate 112/112 agree exactly on all transported derivatives. Known constant Minkowski currents pass; expanding mesh-following flow fails in both orders. The four-cell prism has zero fixed-boundary variations and passes vacuously.",
+      "scope": "Conditional local RT0 potential-dust carrier and calibrated weak-equation sensitivity. Not global H4 current gluing, general vortical dust, exact particle matching, coupled Regge-fluid evolution, refinement convergence or selected physics. The single-prism vacuity closes only that validation argument with all boundary flux fixed.",
+      "hypotheses": [
+        "single reference material tetrahedron 0,e1,e2,e3 times a unit reference interval, with either four staircase cells or the existing 24-child spatial subdivision giving 96 cells",
+        "both opposite compatible staircase orders, signed facet-integral fluxes and exact D3 closure",
+        "lowest-order Whitney 3-form / Raviart-Thomas vector-density space, constant per cell after closure",
+        "nondegenerate Lorentzian metrics and strictly future timelike currents; fixed reference measure with parent mass one and existing 8*pi normalization",
+        "all boundary flux fixed for stationarity controls; bottom/lateral fixed with top released only for the separate redistribution count",
+        "flat calibration duration 1/10, top dilations 1 and 101/100, reference density 6 and physical constant current (1/10,0,0,1), each with its own boundary flux",
+        "potential-flow variation without advected labels is a structural restriction; global nonzero mass class is required but not constructed by this local audit"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_material_current_carrier_protocol.md",
+        "docs/gravity/gravity_material_current_carrier_execution_ledger.md",
+        "docs/gravity/gravity_material_current_carrier_result.md",
+        "reproducible/gravity_material_current_carrier.json",
+        "reproducible/gravity_material_current_carrier_adversarial.json"
+      ],
+      "depends_on": ["CTRL-MATERIAL-FLOW-COMPLETION"],
+      "search_terms": ["finite conserved material current", "Whitney 3 form Raviart Thomas RT0 dust", "facet mass flux cycle space 85 108", "irrotational potential dust finite action", "zero variation vacuous stationarity", "dual graph physical Piola current audit"],
+      "next_test": "Derive the oriented global chamber lift and material boundary potential/flux pair, then form and solve the joint fine geometry-current successor using the accepted seed and existing canonical machinery. Preserve mass and timelike constraints; no source retuning, old flat control rerun or new static level."
     },
     {
       "id": "H-INFINITE-LIMIT",
@@ -1244,7 +1273,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "The fine internal audit is closed at 66/66 plus 85/85 and the exact material-flow extension at 53/53 plus 68/68. Define and audit a finite conserved-current carrier and its matter/geometry action derivatives for a coupled successor; lowest-order facet fluxes are a proposed structural choice, not already selected physics. Preserve initial material flux and nonzero mass class, disclose whether the variations restrict to irrotational dust, and distinguish weak current equations from exact particle matching. Then reuse existing canonical machinery with material boundary data. No new static level, old successor census, source retuning, full suite or waves on an unvalidated background."
+      "next_test": "The finite current carrier is closed at 121/121 plus 112/112: local matter variations are nonvacuous and detect artificial flow. Derive its oriented global chamber lift and incoming boundary potential/flux data, then solve geometry and material together on the accepted fine seed with the existing canonical machinery. Preserve nonzero mass class, the disclosed potential-dust restriction and future-timelike cone. Weak stationarity is not already exact free fall. No old controls, static refinement, successor census, source retuning, full suite or waves on an unvalidated background."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",
