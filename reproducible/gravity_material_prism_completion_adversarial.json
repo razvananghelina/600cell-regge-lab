@@ -1,0 +1,447 @@
+{
+  "checks": {
+    "0123/1/crossing0: broken path is continuous with future unit velocities": true,
+    "0123/1/crossing0: physical unit normalization": true,
+    "0123/1/crossing1: broken path is continuous with future unit velocities": true,
+    "0123/1/crossing1: physical unit normalization": true,
+    "0123/1/crossing2: broken path is continuous with future unit velocities": true,
+    "0123/1/crossing2: physical unit normalization": true,
+    "0123/101/100/crossing0: broken path is continuous with future unit velocities": true,
+    "0123/101/100/crossing0: physical unit normalization": true,
+    "0123/101/100/crossing1: broken path is continuous with future unit velocities": true,
+    "0123/101/100/crossing1: physical unit normalization": true,
+    "0123/101/100/crossing2: broken path is continuous with future unit velocities": true,
+    "0123/101/100/crossing2: physical unit normalization": true,
+    "0123/101/100: all broken-path defects agree with the strict reverse-triangle criterion": true,
+    "0123/101/100: clipped reference and straight paths cover the full interval": true,
+    "0123/101/100: clipped straight proper time saturates the endpoint bound": true,
+    "0123/101/100: independent proper-time values agree exactly with primary": true,
+    "0123/101/100: physical four-vectors reproduce every saved reference-chart covector": true,
+    "0123/101/100: the frozen nonstationary control has strictly improvable proper time": true,
+    "0123/101/100: the straight path satisfies ALL regular momentum matchings": true,
+    "0123/1: all broken-path defects agree with the strict reverse-triangle criterion": true,
+    "0123/1: clipped reference and straight paths cover the full interval": true,
+    "0123/1: clipped straight proper time saturates the endpoint bound": true,
+    "0123/1: independent proper-time values agree exactly with primary": true,
+    "0123/1: physical four-vectors reproduce every saved reference-chart covector": true,
+    "0123/1: the frozen nonstationary control has strictly improvable proper time": true,
+    "0123/1: the straight path satisfies ALL regular momentum matchings": true,
+    "0123: centroid material coefficients reproduce all affine weights": true,
+    "0123: determinant volumes tile the reference prism": true,
+    "0123: duplicated edge IS the reference time vector": true,
+    "0123: independent integral agrees with every primary coefficient": true,
+    "0123: uniform material coefficients and total mass are exact": true,
+    "0123: wrong uniform redistribution is refuted for unequal material": true,
+    "101/100: staircase order does not change the actual straight endpoint path's proper time": true,
+    "1: staircase order does not change the actual straight endpoint path's proper time": true,
+    "3210/1/crossing0: broken path is continuous with future unit velocities": true,
+    "3210/1/crossing0: physical unit normalization": true,
+    "3210/1/crossing1: broken path is continuous with future unit velocities": true,
+    "3210/1/crossing1: physical unit normalization": true,
+    "3210/1/crossing2: broken path is continuous with future unit velocities": true,
+    "3210/1/crossing2: physical unit normalization": true,
+    "3210/101/100/crossing0: broken path is continuous with future unit velocities": true,
+    "3210/101/100/crossing0: physical unit normalization": true,
+    "3210/101/100/crossing1: broken path is continuous with future unit velocities": true,
+    "3210/101/100/crossing1: physical unit normalization": true,
+    "3210/101/100/crossing2: broken path is continuous with future unit velocities": true,
+    "3210/101/100/crossing2: physical unit normalization": true,
+    "3210/101/100: all broken-path defects agree with the strict reverse-triangle criterion": true,
+    "3210/101/100: clipped reference and straight paths cover the full interval": true,
+    "3210/101/100: clipped straight proper time saturates the endpoint bound": true,
+    "3210/101/100: independent proper-time values agree exactly with primary": true,
+    "3210/101/100: physical four-vectors reproduce every saved reference-chart covector": true,
+    "3210/101/100: the frozen nonstationary control has strictly improvable proper time": true,
+    "3210/101/100: the straight path satisfies ALL regular momentum matchings": true,
+    "3210/1: all broken-path defects agree with the strict reverse-triangle criterion": true,
+    "3210/1: clipped reference and straight paths cover the full interval": true,
+    "3210/1: clipped straight proper time saturates the endpoint bound": true,
+    "3210/1: independent proper-time values agree exactly with primary": true,
+    "3210/1: physical four-vectors reproduce every saved reference-chart covector": true,
+    "3210/1: the frozen nonstationary control has strictly improvable proper time": true,
+    "3210/1: the straight path satisfies ALL regular momentum matchings": true,
+    "3210: centroid material coefficients reproduce all affine weights": true,
+    "3210: determinant volumes tile the reference prism": true,
+    "3210: duplicated edge IS the reference time vector": true,
+    "3210: independent integral agrees with every primary coefficient": true,
+    "3210: uniform material coefficients and total mass are exact": true,
+    "3210: wrong uniform redistribution is refuted for unequal material": true,
+    "preserved protocol and primary artifact hashes": true,
+    "primary was completed and preserved before this audit": true
+  },
+  "controls": [
+    {
+      "dilation": "1",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "physical_straight_clip_intervals": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ],
+        [
+          "3/4",
+          "1"
+        ]
+      ],
+      "proper_time_gain": "0",
+      "reference_clip_intervals": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ],
+        [
+          "3/4",
+          "1"
+        ]
+      ],
+      "reference_fibre_proper_time": "1/10",
+      "straight_endpoint_proper_time": "1/10",
+      "tangential_jumps": [
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ]
+        ]
+      ]
+    },
+    {
+      "dilation": "101/100",
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "physical_straight_clip_intervals": [
+        [
+          "0",
+          "100/403"
+        ],
+        [
+          "100/403",
+          "100/201"
+        ],
+        [
+          "100/201",
+          "300/401"
+        ],
+        [
+          "300/401",
+          "1"
+        ]
+      ],
+      "proper_time_gain": "-9*sqrt(11)/400 - 1/40 + sqrt(1597)/400",
+      "reference_clip_intervals": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ],
+        [
+          "3/4",
+          "1"
+        ]
+      ],
+      "reference_fibre_proper_time": "1/40 + 9*sqrt(11)/400",
+      "straight_endpoint_proper_time": "sqrt(1597)/400",
+      "tangential_jumps": [
+        [
+          [
+            "0"
+          ],
+          [
+            "-sqrt(11)/33"
+          ],
+          [
+            "101*sqrt(11)/3300"
+          ]
+        ],
+        [
+          [
+            "-sqrt(11)/33"
+          ],
+          [
+            "101*sqrt(11)/3300"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "sqrt(11)/3300 + 1/10"
+          ],
+          [
+            "1/10 - sqrt(11)/33"
+          ],
+          [
+            "1/10 - sqrt(11)/33"
+          ]
+        ]
+      ]
+    },
+    {
+      "dilation": "1",
+      "order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "physical_straight_clip_intervals": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ],
+        [
+          "3/4",
+          "1"
+        ]
+      ],
+      "proper_time_gain": "0",
+      "reference_clip_intervals": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ],
+        [
+          "3/4",
+          "1"
+        ]
+      ],
+      "reference_fibre_proper_time": "1/10",
+      "straight_endpoint_proper_time": "1/10",
+      "tangential_jumps": [
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ]
+        ]
+      ]
+    },
+    {
+      "dilation": "101/100",
+      "order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "physical_straight_clip_intervals": [
+        [
+          "0",
+          "100/403"
+        ],
+        [
+          "100/403",
+          "100/201"
+        ],
+        [
+          "100/201",
+          "300/401"
+        ],
+        [
+          "300/401",
+          "1"
+        ]
+      ],
+      "proper_time_gain": "-9*sqrt(11)/400 - 1/40 + sqrt(1597)/400",
+      "reference_clip_intervals": [
+        [
+          "0",
+          "1/4"
+        ],
+        [
+          "1/4",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "3/4"
+        ],
+        [
+          "3/4",
+          "1"
+        ]
+      ],
+      "reference_fibre_proper_time": "1/40 + 9*sqrt(11)/400",
+      "straight_endpoint_proper_time": "sqrt(1597)/400",
+      "tangential_jumps": [
+        [
+          [
+            "1/10 - 2*sqrt(11)/33"
+          ],
+          [
+            "1/10 - sqrt(11)/33"
+          ],
+          [
+            "1/10 - sqrt(11)/33"
+          ]
+        ],
+        [
+          [
+            "101*sqrt(11)/3300"
+          ],
+          [
+            "-sqrt(11)/33"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "0"
+          ],
+          [
+            "101*sqrt(11)/3300"
+          ],
+          [
+            "-sqrt(11)/33"
+          ]
+        ]
+      ]
+    }
+  ],
+  "input_hashes": {
+    "docs/gravity/gravity_material_prism_completion_protocol.md": "578ce5231e0c44068537a701b47be79f6233bd8238b5ca7c287faf2c66b0d12c",
+    "reproducible/gravity_material_prism_completion.json": "5af9086d19da7fc0177d7b262277353d26ecd7a3e9cab19114d1383b6a266947"
+  },
+  "material": [
+    {
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "reference_volume": "1/6",
+      "weights": {
+        "0": "M*(2*a0 + a1 + a2 + a3)/(5*(a0 + a1 + a2 + a3))",
+        "1": "M*(a0 + 2*a1 + a2 + a3)/(5*(a0 + a1 + a2 + a3))",
+        "2": "M*(a0 + a1 + 2*a2 + a3)/(5*(a0 + a1 + a2 + a3))",
+        "3": "M*(a0 + a1 + a2 + 2*a3)/(5*(a0 + a1 + a2 + a3))"
+      }
+    },
+    {
+      "order": [
+        3,
+        2,
+        1,
+        0
+      ],
+      "reference_volume": "1/6",
+      "weights": {
+        "0": "M*(2*a0 + a1 + a2 + a3)/(5*(a0 + a1 + a2 + a3))",
+        "1": "M*(a0 + 2*a1 + a2 + a3)/(5*(a0 + a1 + a2 + a3))",
+        "2": "M*(a0 + a1 + 2*a2 + a3)/(5*(a0 + a1 + a2 + a3))",
+        "3": "M*(a0 + a1 + a2 + 2*a3)/(5*(a0 + a1 + a2 + a3))"
+      }
+    }
+  ],
+  "passed": 68,
+  "primary_artifact_commit": "d0163ff",
+  "protocol_commit": "79a67cc",
+  "scope": "Exact material integral and regular free-path matching controls; no full Regge-fluid history, finite matter truncation, unique completion or physical tick.",
+  "total": 68
+}
