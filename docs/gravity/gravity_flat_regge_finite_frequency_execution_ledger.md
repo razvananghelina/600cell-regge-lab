@@ -58,3 +58,20 @@ quotients, the off-shell check and the supplied-unit dispersion limit.
 No tolerance, polynomial factor, phase, or mode-selection criterion was
 changed. The complete artifact is committed before the independent source
 fd2af6a is first executed and reads it for comparison.
+
+## Independent execution, source fd2af6a
+
+**22/22 PASS.** Full-edge Smith invariants, independently reconstructed
+original kernels, the second gauge chart at both physical roots, and raw
+stencil residuals at 80/120 digits corroborate the primary. No primary
+Schur matrix or primary mode vector was imported.
+
+The recorded second-chart determinant has two exceptional points:
+z=1 (multiplicity three) and z=1/w (multiplicity one). Thus the protocol's
+phrase "when z!=1" was insufficient to describe this chart. Its z=1
+exception was checked explicitly; its other exception was recorded but
+not yet directly evaluated in the original matrix. Preserve this output,
+then close that small coverage gap with a focused exception-only run,
+without repeating the completed Smith or kernel calculations. The main
+z-independent chart remains valid for every nonzero temporal phase at
+the frozen w.
