@@ -9,6 +9,7 @@ separate ledger. See the committed protocol and execution ledger.
 from hashlib import sha256
 import json
 from pathlib import Path
+import sys
 import traceback
 
 import mpmath as mp
@@ -102,6 +103,57 @@ def numerical_residual(stencil, root, basis, digits):
             for i in range(15):
                 B[i, j] /= norm
         return mp.nstr(max(abs(x) for x in H*B), 15)
+
+
+def audit_chart_exceptions(H, Y):
+    """Check EVERY chart zero, not just the anticipated z=1 exception."""
+    fixed = [0, 2, 4, 8]
+    F2 = s.eye(14).extract(fixed, range(14))
+    T2 = s.eye(14).extract(range(14), [i for i in range(14) if i not in fixed])
+    polynomial = s.fraction(s.cancel(det(F2*Y[:14, :])))[0]
+    exceptions = s.roots(polynomial, z)
+    check("exception census exhausts the entire second-chart polynomial",
+          sum(exceptions.values()) == s.degree(polynomial, z)
+          and all(point != 0 for point in exceptions))
+    T1 = s.zeros(14, 10)
+    for j, b in enumerate([1, 4, 5, 8, 9, 12, 7, 11, 13, 14]):
+        T1[b-1, j] = 1
+    T1[2, 0] = w0
+    R1 = clean(adjoint(T1)*H[:14, :14]*T1)
+    R2 = clean(T2.T*H[:14, :14]*T2)
+    records = []
+    for i, (point, power) in enumerate(exceptions.items()):
+        Hr, Yr = at(H, point), at(Y, point)
+        known = Yr.row_join(s.eye(15)[:, 14])
+        hrank, goodrank, badrank = rank(Hr), rank(at(R1, point)), rank(at(R2, point))
+        check(f"chart exception {i}: original kernel contains only the four gauge and fixed accidental modes",
+              hrank == 10 and rank(Yr) == 4 and rank(known) == 5 and zero(Hr*known))
+        check(f"chart exception {i}: good chart is invertible while the bad chart is singular",
+              goodrank == 10 and badrank < 10)
+        records.append({"point": str(point), "chart_multiplicity": power,
+                        "H_rank": hrank, "good_chart_rank": goodrank, "bad_chart_rank": badrank})
+    REPORT["complete_chart_exceptions"] = records
+
+
+def exceptions_only():
+    """Focused coverage completion; no repeated Smith or physical-root work."""
+    global OUTPUT
+    OUTPUT = HERE / "gravity_flat_regge_chart_exceptions.json"
+    REPORT["method"] = "focused complete second-chart exception census from original stencil"
+    check("exception-only audit uses the frozen audited input", sha256(INPUT.read_bytes()).hexdigest() == INPUT_SHA)
+    model = json.loads(INPUT.read_text())["models"]["lorentzian"]
+    H = s.zeros(15)
+    for i, j, shift, coefficient in model["H_stencil"]:
+        H[i-1, j-1] += s.sympify(coefficient)*z**shift[0]*w0**shift[1]
+    weights = list(map(s.sympify, model["weights"]))
+    Y = s.Matrix([[2*weights[mu]*((b >> mu) & 1)
+                   *(z**(b & 1)*w0**((b >> 1) & 1)-1)
+                   for mu in range(4)] for b in range(1, 16)])
+    audit_chart_exceptions(clean(H), Y)
+    REPORT["status"] = "EXCEPTION_AUDIT_PASS" if all(CHECKS.values()) else "OPEN_FAILURE"
+    save("all chart exceptions checked without rerunning the completed main audit")
+    print(f"{sum(CHECKS.values())}/{len(CHECKS)} PASS; {REPORT['status']}", flush=True)
+    return 0 if all(CHECKS.values()) else 1
 
 
 def main():
@@ -218,6 +270,7 @@ def main():
     check("second-chart z=1 zero is a chart failure not an extra full-action root",
           chart2.subs(z, 1) == 0 and rank(at(H, 1)) == 10 and rank(at(Y, 1)) == 4
           and rank(at(full, 1)) == 10)
+    audit_chart_exceptions(H, Y)
     save("second gauge chart and exceptional-phase audit")
     records = []
     for number, (root, multiplicity) in enumerate(roots.items()):
@@ -271,7 +324,7 @@ def main():
 
 if __name__ == "__main__":
     try:
-        raise SystemExit(main())
+        raise SystemExit(exceptions_only() if "--chart-exceptions-only" in sys.argv else main())
     except Exception:
         REPORT["status"] = "OPEN_EXCEPTION"
         REPORT["exception"] = traceback.format_exc()
