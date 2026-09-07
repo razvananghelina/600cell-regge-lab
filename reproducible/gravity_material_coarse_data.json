@@ -1,0 +1,230 @@
+{
+  "affine_log_lift_ratio": "cosh((u_a-u_b)/4)",
+  "checks": {
+    "affine scalar midpoint has the exact nonunit cosh length factor": true,
+    "all refined type masses are positive and sum to the supplied total": true,
+    "arbitrary parent material mass retains all four coarse affine moments": true,
+    "arbitrary positive child Jacobian cancels in all four material hat integrals": true,
+    "audited reference carrier metadata unchanged": true,
+    "closed reference incidence supplies the full 15-type subdivision census": true,
+    "constant endpoint scale passes while unequal endpoint scales reject the affine lift": true,
+    "each barycentric size carries one quarter despite 15 distinct types": true,
+    "fixed endpoints and six edge constraints leave five declared-family coordinates": true,
+    "fixed mass does not enforce free fall: inertial passes accelerated path fails": true,
+    "fixed rest mass and fixed physical density have different pressure variations": true,
+    "marked bent-path length is not endpoint geodesic distance": true,
+    "marked edge arclength fixes its midpoint factor algebraically": true,
+    "six edge constraints have an invertible midpoint Jacobian": true,
+    "subdivision Euler count is preserved without claiming topology from counts": true,
+    "total-mass-only renormalization is rejected as material conservation": true,
+    "uniform spatial scaling changes fixed-density mass but not material mass": true
+  },
+  "child_hat_integrals": [
+    "m/4",
+    "m/4",
+    "m/4",
+    "m/4"
+  ],
+  "coarse_arclength": "L*xm*(a + b)/2",
+  "exact_midpoint": "2*a*b/(a + b)",
+  "fine_f_vector": [
+    62880,
+    408480,
+    691200,
+    345600
+  ],
+  "fixed_mass_accelerated_EL_at_zero": "2*M*acc",
+  "input_sha256": "ab6209bc745b4c988b59b8c0416522dd2e4a434f17f4cfd596df817bb48ff02e",
+  "local_edge_types": 50,
+  "local_face_types": 15,
+  "passed": 17,
+  "pressure_at_fixed_density": "-rho",
+  "pressure_at_fixed_mass": "0",
+  "protocol_commit": "a7f0cea",
+  "remaining_face_types": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      0,
+      2,
+      3
+    ],
+    [
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      1,
+      2,
+      3
+    ]
+  ],
+  "scope": "conditional initial material/spatial data, no dynamics or fine solution",
+  "small_difference_ratio": "1 + delta**2/32 + delta**4/6144 + O(delta**6)",
+  "status": "PRIMARY_PASS_PENDING_CORROBORATION",
+  "total": 17,
+  "types": [
+    {
+      "face": [
+        0
+      ],
+      "local_parent_weight": "1/16",
+      "per_node_mass_over_total_M": "1/1920",
+      "population": 120,
+      "type_mass_over_M": "1/16"
+    },
+    {
+      "face": [
+        1
+      ],
+      "local_parent_weight": "1/16",
+      "per_node_mass_over_total_M": "1/11520",
+      "population": 720,
+      "type_mass_over_M": "1/16"
+    },
+    {
+      "face": [
+        2
+      ],
+      "local_parent_weight": "1/16",
+      "per_node_mass_over_total_M": "1/19200",
+      "population": 1200,
+      "type_mass_over_M": "1/16"
+    },
+    {
+      "face": [
+        3
+      ],
+      "local_parent_weight": "1/16",
+      "per_node_mass_over_total_M": "1/9600",
+      "population": 600,
+      "type_mass_over_M": "1/16"
+    },
+    {
+      "face": [
+        0,
+        1
+      ],
+      "local_parent_weight": "1/24",
+      "per_node_mass_over_total_M": "1/34560",
+      "population": 1440,
+      "type_mass_over_M": "1/24"
+    },
+    {
+      "face": [
+        0,
+        2
+      ],
+      "local_parent_weight": "1/24",
+      "per_node_mass_over_total_M": "1/86400",
+      "population": 3600,
+      "type_mass_over_M": "1/24"
+    },
+    {
+      "face": [
+        0,
+        3
+      ],
+      "local_parent_weight": "1/24",
+      "per_node_mass_over_total_M": "1/57600",
+      "population": 2400,
+      "type_mass_over_M": "1/24"
+    },
+    {
+      "face": [
+        1,
+        2
+      ],
+      "local_parent_weight": "1/24",
+      "per_node_mass_over_total_M": "1/86400",
+      "population": 3600,
+      "type_mass_over_M": "1/24"
+    },
+    {
+      "face": [
+        1,
+        3
+      ],
+      "local_parent_weight": "1/24",
+      "per_node_mass_over_total_M": "1/86400",
+      "population": 3600,
+      "type_mass_over_M": "1/24"
+    },
+    {
+      "face": [
+        2,
+        3
+      ],
+      "local_parent_weight": "1/24",
+      "per_node_mass_over_total_M": "1/57600",
+      "population": 2400,
+      "type_mass_over_M": "1/24"
+    },
+    {
+      "face": [
+        0,
+        1,
+        2
+      ],
+      "local_parent_weight": "1/16",
+      "per_node_mass_over_total_M": "1/115200",
+      "population": 7200,
+      "type_mass_over_M": "1/16"
+    },
+    {
+      "face": [
+        0,
+        1,
+        3
+      ],
+      "local_parent_weight": "1/16",
+      "per_node_mass_over_total_M": "1/115200",
+      "population": 7200,
+      "type_mass_over_M": "1/16"
+    },
+    {
+      "face": [
+        0,
+        2,
+        3
+      ],
+      "local_parent_weight": "1/16",
+      "per_node_mass_over_total_M": "1/115200",
+      "population": 7200,
+      "type_mass_over_M": "1/16"
+    },
+    {
+      "face": [
+        1,
+        2,
+        3
+      ],
+      "local_parent_weight": "1/16",
+      "per_node_mass_over_total_M": "1/115200",
+      "population": 7200,
+      "type_mass_over_M": "1/16"
+    },
+    {
+      "face": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "local_parent_weight": "1/4",
+      "per_node_mass_over_total_M": "1/57600",
+      "population": 14400,
+      "type_mass_over_M": "1/4"
+    }
+  ]
+}
