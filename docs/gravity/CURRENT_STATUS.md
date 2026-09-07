@@ -10,15 +10,36 @@ alone.
 
 ## Active route
 
-**In-flight, NOT independently accepted:** the fine 4D product/action
-primary has completed `66/66`, artifact commit `cb7365e`. Protocol
-`b6d09e8`, registered source `8d1cb23`. Both supplied durations and both
-opposite schedules at 80/120 digits pass all internal equations; the
-identical-copy boundary seam is nonzero. The full 165-coordinate gradients
-and all 340 hinge-type curvatures per case are saved. No process is live.
-Next execute the preregistered independent product-path incidence and
-Cartesian/Heron audit; do not rerun the primary. This is pending
-corroboration, not a new accepted physics gate or full evolving solution.
+**Latest accepted fine 4D result:** the
+[fine static-product action audit](gravity_intrinsic_fine_product_action_result.md)
+passes primary `66/66` at `cb7365e` and mechanically independent `85/85`
+at `711226d`. Protocol `b6d09e8`, registered sources `8d1cb23` / `9bd11d7`.
+All 165 gradients and 340 hinge curvatures per case agree at 80/120 digits
+for both supplied durations and both opposite schedules. Every internal
+equation holds with fixed material; the boundary seam remains nonzero.
+Changing positive durations alone cannot glue identical static geometry:
+its scale seam is `4*pi*M*(tau1+tau2)>0`. The independent first run had no
+failure; the primary was not rerun. Both artifacts are preserved. No
+process is live and this audit is CLOSED, not a new evolution/wave result.
+
+**Important correction after the user's duplication question:** we ALREADY
+have homogeneous successor theorems and the old 1440D two-step canonical
+linear response. They are retained within their original hypotheses; do
+not say that no evolution has ever been built. What is missing is a
+physically justified geometry-plus-matter history on the new carrier.
+The old branch-B correspondence and centered free-particle failures remain
+binding. This new fine interior fill does not override either negative.
+
+**Next actual task:** before a new expensive successor solve, specify the
+fine boundary/canonical data and a justified variational matter completion,
+identifying exactly what existing evolution machinery is reused and what
+new particle/current equations are required. Do not infer free fall from
+conserved P1 weights. Do not start another static level, old successor
+census, flat control or refinement tower. The real target remains physical
+background and propagation, not accumulating compatible static examples.
+Targeted governance: map `17/17` (43 routes, 46 hard edges), layout `7/7`,
+registry-only `289` unique entries. These are not full-suite counts.
+No full suite, PDF or external push.
 
 **Latest accepted spatial equation result:**
 [conserved-material fine initial metric](gravity_intrinsic_fine_initial_metric_result.md),
@@ -35,15 +56,12 @@ Both scientific verifiers passed on their first executions and are stopped.
 Targeted governance: map `17/17` (43 routes, 46 hard edges), layout `7/7`,
 registry-only `287` unique entries. No full suite, PDF or external push.
 
-**Next actual task:** a prospective direct unchanged 4D action audit on
-the new fine metric, with complete internal incidence classes and all
-vertical/cross equations. The older K0 4D certificate does NOT transfer
-automatically. Then specify canonical/extrinsic data and particle/current
-equations for an actual finite history. A spatial EHR constraint potential
-is not the Lorentzian dust action. The new literature reminder about
-squashed simplices under repeated unrelaxed barycentric subdivision means
-that any later continuum tower needs shape-quality control, not automatic
-refinement. Do not rerun the completed initial solves or old controls.
+**Spatial checkpoint follow-up:** its previously required direct fine 4D
+audit is now completed above, not imported from the older K0 certificate.
+A spatial EHR constraint potential is not the Lorentzian dust action.
+The literature reminder about squashed simplices under repeated unrelaxed
+barycentric subdivision still requires shape-quality control for any
+later continuum tower. Do not rerun the initial solves or old controls.
 
 **Latest accepted data gate:**
 [conserved material and nonlinear coarse geometry](gravity_material_coarse_data_result.md),
@@ -61,8 +79,8 @@ At that data checkpoint: map `17/17` (43 routes, 46 hard edges), layout
 
 The formerly open spatial equation problem from this checkpoint is now
 addressed above, allowing coarse geometry to change. It was not a fixed
-coarse-data multiplier problem. The 4D hinge-area precedent and source
-worldline/current equations still require explicit treatment. Conservation
+coarse-data multiplier problem. The fine 4D hinge-area audit is now complete
+at the top; source worldline/current equations still need treatment. Conservation
 does not repair free fall, and weak consistency alone does not imply fine
 stationarity. Completed dictionary/flat controls must not be rerun.
 

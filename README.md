@@ -10,14 +10,21 @@ evidence.
 
 ## Current result
 
-**Fine initial equations now have a candidate solution:** with the material
-masses unchanged, a relaxed metric on the 62880-vertex intrinsic refinement
-satisfies all declared nodal spatial constraints. Primary `21/21` and an
-independent Cartesian/star audit `27/27` agree. Old marked lengths drift by
-at most 0.429%; they were outputs, not fitted targets. This is a disclosed
-conformal initial-data family, not yet a full 4D stationary background,
-free dust, refinement convergence or wave physics. See the
-[candidate and next 4D gate](docs/gravity/gravity_intrinsic_fine_initial_metric_result.md).
+**Fine 4D internal equations are now independently corroborated:** the
+62880-vertex corrected initial metric supports the unchanged prescribed
+material in both tested static-product schedules and durations. Primary
+`66/66` and an independent product-path/Cartesian/Heron audit `85/85` agree
+on every internal equation and boundary derivative. Two copies do NOT glue
+on shell; changing positive durations alone cannot remove their junction
+residual. This is fixed-boundary compatibility, not free matter or a full
+evolving history. See the [result and exact limits](docs/gravity/gravity_intrinsic_fine_product_action_result.md).
+
+The underlying fine spatial solve passed `21/21` plus `27/27` with fixed
+masses and freely relaxed geometry; old marked lengths changed by at most
+0.429% as outputs, not fitted targets. Existing homogeneous successor
+theorems and the old two-step linear response remain valid within their
+own scopes. They are not being rediscovered, and they do not automatically
+transfer to this finer background or establish its matter dynamics.
 
 **Refinement data are now explicit:** a supplied material measure keeps
 mass fixed while geometry changes; keeping physical density fixed would
@@ -205,7 +212,7 @@ This is a **DERIVED BOUNDED NO-GO** for an exact local constraint quotient on
 the fixed coarse two-slab action. Weak but nonzero pseudo-constraint
 directions cannot be removed by a chosen threshold. Constraint restoration
 under coherent refinement remains independently open. The single active
-gate is `P-WAVES`, now at known-answer physical calibration; raw branch-B
+gate is `P-WAVES`, now at physical background and matter completion; raw branch-B
 unit-circle refinement is paused. See the authoritative
 [theory map](docs/THEORY_MAP.md).
 

@@ -2,6 +2,13 @@
 
 Date: 2026-09-07.
 
+Follow-up: the separately preregistered
+[fine 4D action audit](gravity_intrinsic_fine_product_action_result.md)
+now passes `66/66` plus independent `85/85`. It corroborates every internal
+product equation, not the nonstationary junction or freely moving matter.
+The spatial result below retains its original scope; its proposed 4D test
+has been completed and must not be rerun.
+
 ## Result and exact boundary
 
 **DERIVED NUMERICAL within a disclosed STRUCTURAL metric family:** the

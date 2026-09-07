@@ -424,8 +424,8 @@
       "branch": "controls",
       "status": "DERIVED",
       "route_state": "METHOD_CONTROL",
-      "claim": "The older four-factor K0 initial metric has full 4D internal corroboration. Its intrinsic subdivision now admits a 15-factor metric supporting unchanged material P1 weights in every nodal spatial constraint: primary 21/21 and independent Cartesian/star 27/27, two seeds at 80/120 digits. Coarse marked lengths are outputs, drifting at most 0.429 percent; they are not fitted targets.",
-      "scope": "DERIVED NUMERICAL initial compatibility in two disclosed STRUCTURAL families. The NEW fine level has spatial constraints only; direct 4D corroboration belongs to the older K0. No interval existence, global uniqueness, selected ansatz, refinement convergence, finite history, free fall or physical wave is proved.",
+      "claim": "Both the older four-factor K0 and its intrinsic 15-factor subdivision support the prescribed material in spatial and fixed-boundary internal 4D equations. Fine spatial 21/21 plus 27/27 is now corroborated by full-action 66/66 and independent product-path/Cartesian/Heron 85/85, comparing all 165 gradients and 340 hinge curvatures per frozen case. Coarse marked lengths are outputs, drifting at most 0.429 percent; no source retuning. Static-copy junctions remain nonstationary.",
+      "scope": "DERIVED NUMERICAL internal compatibility in two disclosed STRUCTURAL families, not an on-shell glued history. Fine checks cover two opposite schedules, two supplied durations and 80/120 digits. For the same static spatial metric and positive balanced material, the junction scale residual 4*pi*M*(tau1+tau2)>0 excludes repairing repetition through positive durations alone. No interval existence, global uniqueness, selected ansatz, refinement convergence, free fall or physical waves.",
       "hypotheses": [
         "abstract barycentric K0=sd(K600) with congruent rank-ordered tetrahedra; the corrected metric need not remain the projected round-sphere chordal metric",
         "fixed M=1 in supplied units and vertex masses M/(4*N_r); barycentric P1 dual volumes",
@@ -433,7 +433,9 @@
         "unchanged zero-Lambda Regge-plus-vertex-dust action with fixed product boundaries",
         "older K0: prospective 80/120-digit root gates and independent 4D checks at tau=1/100,1/200 for orders 0123 and 3210",
         "new Kfine=sd(K0): corrected reference metric, M/345600 per material child, fixed P1 weights, comoving zero-extrinsic-curvature initial convention and endpoint-half K_v=8*pi*m_v",
-        "new fine family: all 15 subset u_S free in l_ST=lbar_ST*exp((u_S+u_T)/2); no fixed coarse-length constraints, multipliers, source retuning or assumed full 4D solution"
+        "new fine family: all 15 subset u_S free in l_ST=lbar_ST*exp((u_S+u_T)/2); no fixed coarse-length constraints, multipliers or source retuning",
+        "fine product audit: both boundary metrics fixed equal, orders 1234 and 4321, supplied tau=1/1000 and 1/2000, original Lorentzian angle branches and boundary action",
+        "all 50 cross and 15 vertical type equations checked independently of the 100 retained boundary derivatives; no free particle or current variations included"
       ],
       "evidence": [
         "docs/gravity/gravity_prescribed_dust_initial_geometry_result.md",
@@ -443,7 +445,11 @@
         "docs/gravity/gravity_intrinsic_fine_initial_metric_protocol.md",
         "docs/gravity/gravity_intrinsic_fine_initial_metric_result.md",
         "reproducible/gravity_intrinsic_fine_initial_metric.json",
-        "reproducible/gravity_intrinsic_fine_initial_metric_adversarial.json"
+        "reproducible/gravity_intrinsic_fine_initial_metric_adversarial.json",
+        "docs/gravity/gravity_intrinsic_fine_product_action_protocol.md",
+        "docs/gravity/gravity_intrinsic_fine_product_action_result.md",
+        "reproducible/gravity_intrinsic_fine_product_action.json",
+        "reproducible/gravity_intrinsic_fine_product_action_adversarial.json"
       ],
       "depends_on": ["F-CARRIER", "F-ACTION"],
       "search_terms": [
@@ -454,7 +460,10 @@
         "rank mass curvature corrected initial data",
         "intrinsic fine 15 subset initial constraint solve",
         "62880 vertex conserved material relaxed metric",
-        "fine scalar constraint not full Lorentzian action"
+        "fine scalar constraint not full Lorentzian action",
+        "fine product 165 gradients 340 hinge curvatures",
+        "static product same geometry positive durations nonzero seam",
+        "maximal product paths Cartesian Heron independent audit"
       ]
     },
     {
@@ -982,7 +991,7 @@
         "vertex displacement refinement carrier",
         "perfect action gauge restoration"
       ],
-      "next_test": "A conserved-material metric relaxation now solves fine nodal spatial initial constraints, with old marked lengths as outputs rather than fixed targets. Audit the complete 4D action and source equations on this new intrinsic level before claiming a matched on-shell history. Control simplex shape quality before a refinement limit; preserve generated terms, canonical data and physical matter gates. Do not rerun the completed dictionary or new initial solve."
+      "next_test": "The intrinsic fine state now passes spatial and complete fixed-boundary internal 4D equations, with nonzero static-copy boundary seam. Supply physical canonical and particle/current data for a matched evolving history; this is not another static level or an old successor rerun. Control simplex shape quality before any refinement limit, preserve generated terms, and do not infer free fall from fixed material weights."
     },
     {
       "id": "P-EDGE-LINE-LAPLACIAN",
@@ -1201,7 +1210,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "The intrinsic fine initial solve is corroborated at 21/21 plus 27/27, with fixed material and freely solved conformal geometry; coarse lengths are outputs. Directly audit the unchanged full Lorentzian action and actual internal incidence classes on this new level before claiming 4D stationarity. Then specify finite-height canonical/extrinsic and particle/current data. No mass redistribution, old root census, repeated flat control, automatic barycentric tower or wave matrices on assumed free dust."
+      "next_test": "The fine full-action gate is closed at 66/66 plus independent 85/85: all internal equations and boundary covectors agree, but repeated static products do not glue. Before an expensive successor solve, explicitly reuse existing canonical evolution machinery and supply the missing fine canonical/extrinsic and physical particle/current equations and initial data. Existing homogeneous successors and old two-step tangents remain conditional results, not absent machinery. No new static level, mass redistribution, old root census, repeated flat control, automatic barycentric tower or wave matrices on assumed free dust."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",
