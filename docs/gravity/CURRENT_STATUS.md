@@ -12,15 +12,16 @@ alone.
 
 **In-flight, NOT accepted:** material canonical boundary reduction,
 protocol `41af098`, registered primary source `c485052`.
-The primary process was last confirmed live as session `75955`, PID
-`413626`; re-poll that handle before deciding whether it finished. The
-forward order has reported all checks passing; the reverse exact rational
-rank computation is still running. No output JSON has been preserved yet.
-The independent temporal-normal graph / dual-tree verifier is being
-prepared, not executed. Do not restart the primary because an observation
-window expired. No result from this mission is accepted until the artifact
-and independent audit are preserved. The current accepted checkpoint
-remains the finite carrier below.
+The original primary session `75955`, PID `413626`, was explicitly
+interrupted with SIGINT, exit 130, after exact generic elimination produced
+large intermediate integers in the reverse internal rank. Its partial
+console results and correction scope are preserved in the execution ledger
+at `733f17d`. The algorithm is being replaced by exact QQ Gauss--Jordan
+with incremental checkpoints, not numerical thresholds. The independent
+temporal-normal graph / dual-tree source is registered at `8912896` but
+not executed. No result from this mission is accepted until the corrected
+artifact and independent audit are preserved. The current accepted
+checkpoint remains the finite carrier below.
 
 **Latest accepted finite matter result:** the
 [conserved-current carrier](gravity_material_current_carrier_result.md)

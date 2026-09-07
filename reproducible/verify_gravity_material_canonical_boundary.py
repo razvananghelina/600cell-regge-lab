@@ -8,10 +8,12 @@ from pathlib import Path
 import traceback
 
 import sympy as s
+from sympy.polys.matrices import DomainMatrix
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 OUTPUT = HERE / "gravity_material_canonical_boundary.json"
+CHECKPOINT = HERE / "gravity_material_canonical_boundary_checkpoint.json"
 FROZEN = {
     "docs/gravity/gravity_material_canonical_boundary_protocol.md":
         "c6d15af1e9af888991604933ea61fa8bf28a1748e6eb0ea1d50160dcb25f7937",
@@ -30,6 +32,13 @@ def check(label, value):
         raise ValueError("duplicate assertion")
     CHECKS[label] = bool(value)
     print(f"[{'PASS' if value else 'FAIL'}] {label}", flush=True)
+    checkpoint = dict(RECORD, checks=CHECKS, execution_completed=False)
+    CHECKPOINT.write_text(json.dumps(checkpoint, indent=2, sort_keys=True)+"\n")
+
+
+def exact_rank(matrix):
+    """Exact rational elimination with normalized pivots; no floating rank."""
+    return len(DomainMatrix.from_Matrix(matrix).convert_to(s.QQ).rref(method="GJ")[1])
 
 
 def point(v):
@@ -111,15 +120,15 @@ def run_order(data):
     check(f"{tag}: exact independent mass traces on both boundaries",
           Bminus*basis == P.row_join(s.zeros(24, 108))
           and Bplus*basis == s.zeros(24, 23).row_join(P).row_join(s.zeros(24, 85)))
-    check(f"{tag}: fixed-M full current coordinate dimension is 131", basis.rank() == 131)
+    check(f"{tag}: fixed-M full current coordinate dimension is 131", exact_rank(basis) == 131)
     check(f"{tag}: supplied nonzero mass representative and reconstructed rest density",
           D*F0 == s.zeros(96, 1) and Bminus*F0 == s.ones(24, 1)/24
           and Bplus*F0 == s.ones(24, 1)/24
           and all(r*F0 == s.Matrix([0, 0, 0, 6]) for r in local_R))
     spatial = s.Matrix.vstack(*(r[:3, :]*basis for r in local_R))
-    full_rank = spatial.rank()
-    internal_rank = spatial[:, 46:].rank()
-    incoming_fixed_rank = spatial[:, 23:].rank()
+    full_rank = exact_rank(spatial)
+    internal_rank = exact_rank(spatial[:, 46:])
+    incoming_fixed_rank = exact_rank(spatial[:, 23:])
     check(f"{tag}: exact static transverse-current ranks", (full_rank, internal_rank, incoming_fixed_rank) == (108, 85, 108))
     # Construct all static density changes, independently of the rank routine.
     K = s.zeros(300, 23)
@@ -134,10 +143,10 @@ def run_order(data):
             assigned[f] = value
             K[f, :] = value
     check(f"{tag}: full Hessian null has exactly equal initial and final density changes",
-          not conflict and K.rank() == 23 and D*K == s.zeros(96, 23)
+          not conflict and exact_rank(K) == 23 and D*K == s.zeros(96, 23)
           and Bminus*K == Bplus*K == P
           and all(r[:3, :]*K == s.zeros(3, 23) for r in local_R)
-          and full_rank+K.rank() == basis.cols)
+          and full_rank+exact_rank(K) == basis.cols)
     delta = K-L[:, :23]-L[:, 23:]
     zrows = Z.T.rref()[1]
     null_internal = Z[list(zrows), :].inv()*delta[list(zrows), :]
@@ -250,6 +259,8 @@ if __name__ == "__main__":
         CHECKS["execution completed without exception"] = False
     RECORD["checks"] = CHECKS
     RECORD["passed"], RECORD["total"] = sum(CHECKS.values()), len(CHECKS)
+    RECORD["execution_completed"] = "exception" not in RECORD
     OUTPUT.write_text(json.dumps(RECORD, indent=2, sort_keys=True)+"\n")
+    CHECKPOINT.write_text(json.dumps(RECORD, indent=2, sort_keys=True)+"\n")
     print(f"RESULT: {RECORD['passed']}/{RECORD['total']}", flush=True)
     raise SystemExit(0 if all(CHECKS.values()) else 1)

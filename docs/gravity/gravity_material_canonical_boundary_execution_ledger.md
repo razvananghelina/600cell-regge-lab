@@ -32,3 +32,10 @@ run did not use a numerical rank threshold and neither will the correction.
 The corrected registered source must be committed before execution.
 Re-execution is confined to this new interrupted verifier; no predecessor
 science, flat controls or full suite is rerun.
+
+The exact process was interrupted with SIGINT and returned exit 130.
+Its traceback located the active work at the reverse internal block
+`spatial[:, 46:].rank()`, specifically integer multiplication inside
+SymPy's generic `cross_cancel`. The full reverse rank had therefore
+returned already, but no combined rank assertion or final artifact was
+completed. The interruption was explicit, not inferred from a poll timeout.
