@@ -10,6 +10,16 @@ alone.
 
 ## Active route
 
+**In-flight, NOT independently accepted:** the fine 4D product/action
+primary has completed `66/66`, artifact commit `cb7365e`. Protocol
+`b6d09e8`, registered source `8d1cb23`. Both supplied durations and both
+opposite schedules at 80/120 digits pass all internal equations; the
+identical-copy boundary seam is nonzero. The full 165-coordinate gradients
+and all 340 hinge-type curvatures per case are saved. No process is live.
+Next execute the preregistered independent product-path incidence and
+Cartesian/Heron audit; do not rerun the primary. This is pending
+corroboration, not a new accepted physics gate or full evolving solution.
+
 **Latest accepted spatial equation result:**
 [conserved-material fine initial metric](gravity_intrinsic_fine_initial_metric_result.md),
 primary `21/21` at `ef2a7e4`, mechanically independent Cartesian/star
