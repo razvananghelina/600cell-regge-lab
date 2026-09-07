@@ -139,6 +139,7 @@ scripts = [
     "verify_gravity_600cell_particle_junction_adversarial.py",
     "verify_gravity_flat_regge_wave_control.py",
     "verify_gravity_flat_regge_wave_control_adversarial.py",
+    "verify_gravity_flat_regge_finite_frequency.py",
     "verify_gravity_midpoint_obstruction.py",
     "verify_gravity_midpoint_obstruction_adversarial.py",
     "verify_gravity_centered_small_step.py",
