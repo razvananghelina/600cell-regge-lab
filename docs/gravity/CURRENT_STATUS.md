@@ -10,6 +10,24 @@ alone.
 
 ## Active route
 
+**In-flight material completion, NOT independently accepted:** prospective
+protocol `79a67cc`, registered primary `1de03be`, first output `53/53`
+preserved at `d0163ff`. Files: `gravity_material_prism_completion_protocol.md`
+and `reproducible/gravity_material_prism_completion.json`. On an ordered
+reference tetrahedral prism with unrestricted Lorentzian edge metric, the
+primary proves that the fixed-label volume-material action equals the old
+P1-weighted strut action exactly, not just statically. Allowing material
+paths adds regular tangential momentum matching at simplex facets. The
+declared flat expanding prism fails this matching for mesh-following
+volume fibres, whereas its inertial endpoint path has larger proper time.
+This is not a failure of literal vertex paths in that single flat slab,
+nor a coupled source solution or a uniquely selected fluid discretization.
+No primary rerun. No process is live. Next implement the already prescribed
+independent determinant-volume/affine-centroid material integral and
+physical Minkowski straight-line clipping audit, register and commit before
+execution, then consolidate only if corroborated. No new root or static
+refinement is authorized by this checkpoint.
+
 **Latest accepted fine 4D result:** the
 [fine static-product action audit](gravity_intrinsic_fine_product_action_result.md)
 passes primary `66/66` at `cb7365e` and mechanically independent `85/85`
