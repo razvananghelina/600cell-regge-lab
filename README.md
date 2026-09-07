@@ -52,14 +52,15 @@ redirects the next background test to the physical initial-data dictionary;
 it does not derive a tick or justify adjusting momenta to fit a solution.
 See the [theorem, controls and next gate](docs/gravity/gravity_midpoint_obstruction_result.md).
 
-**Known-wave calibration now passes:** on a separately declared flat
-hypercubic lattice, the Regge action reproduces the complete leading
-Einstein wave operator with no fitted normalization. Exact geometry
-(`24/24`) and an independent finite-star calculation (`31/31`) agree.
-The two leading tensor polarizations are distinguished from gauge and a
-known accidental lattice null. This is an external method control, not
-yet a wave result for the curved 600-cell. See the
-[calibration and remaining finite-frequency test](docs/gravity/gravity_flat_regge_wave_control_result.md).
+**Known-wave calibration now includes finite spacing:** on a separately
+declared flat hypercubic lattice, the Regge action gives the exact axial
+dispersion and two transverse curvature modes at the frozen spatial phase.
+The new primary (`24/24`), full-edge Smith audit (`22/22`) and complete
+gauge-chart exception check (`6/6`) agree. Two apparent unit-circle roots
+in a singular gauge chart are not physical modes. The curvature-carrying
+accidental null remains separate. This is known-physics calibration, not
+yet waves on the curved 600-cell, a selected c, or nonlinear stability.
+See the [exact result and limits](docs/gravity/gravity_flat_regge_finite_frequency_result.md).
 
 **Latest adversarial correction:** the free-fall test for an interior
 particle cannot be applied unchanged at a singular lattice vertex. An

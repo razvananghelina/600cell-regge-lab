@@ -4,12 +4,15 @@
 
 Status: **OPEN / failed execution**, not a physical result. The committed
 source was executed once. The scalar known-answer assertion failed; all
-other assertions reached through the gauge-section check passed (11/12).
+other assertions reached through the gauge-section check passed (10/11).
 The first determinant checkpoint raised
 `TypeError: Object of type Integer is not JSON serializable`; the exception
 handler encountered the same serialization error. The last intact JSON
-checkpoint is `chart determinant before gauge restriction`, with 10/11
+checkpoint is `chart determinant before gauge restriction`, with 9/10
 assertions recorded because the section check occurred after that save.
+
+These counts are reconciled against the frozen JSON in 0dcc3db; the first
+draft of this ledger overstated both the numerator and denominator by one.
 
 This ledger and the intact checkpoint are preserved before diagnosis or
 source correction. No temporal-root result was saved or accepted.

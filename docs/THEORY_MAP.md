@@ -97,7 +97,7 @@ flowchart TB
         C4["CTRL-REFINED-H4-CONSTRAINT<br/>single refined constrained control"]
         C5["CTRL-NESTED-TANGENTIAL-CARRIER<br/>complete K600/K0/K1 displacement chain"]
         C6["CTRL-DUST-WORLDLINES<br/>matter differs; vertex free-fall test is one-sided"]
-        C7["CTRL-FLAT-REGGE<br/>Einstein calibration passed; finite roots open"]
+        C7["CTRL-FLAT-REGGE<br/>finite axial tensor waves calibrated"]
         C8["CTRL-MIDPOINT-OBSTRUCTION<br/>fixed-state obstruction is not a refinement norm"]
         C9["CTRL-CENTERED-SMALL-STEP<br/>positive local geometric successor"]
         C10["CTRL-PRESCRIBED-DUST-METRIC<br/>fixed masses: corrected initial metric"]
@@ -229,7 +229,7 @@ purple node is the only active calculation.
 | `CTRL-REFINED-H4-CONSTRAINT` | DERIVED | METHOD_CONTROL | A different stationary barycentric `H4` sector has one exact internal null, a compatibility hyperplane and a schedule-independent constrained response | [null coupling](gravity/gravity_600cell_refined_h4_null_coupling_result.md); [constrained response](gravity/gravity_600cell_refined_h4_constrained_response_result.md) |
 | `CTRL-NESTED-TANGENTIAL-CARRIER` | DERIVED | METHOD_CONTROL | The complete `K600 -> K0 -> K1` chain transports the 360 source tangential directions with exact left inverses; the full `K0 -> K1` map also transports all 7920 K0 tangential directions | [complete chain](gravity/gravity_600cell_complete_nested_displacement_result.md) |
 | `CTRL-DUST-WORLDLINES` | DERIVED | METHOD_CONTROL | Matter placement changes the action. The regular-interior free-fall criterion cannot be imported onto singular vertices; branch B passes only the restricted vertex test. No replacement or complete free-fall theorem is selected | [action dictionary](gravity/gravity_600cell_dust_worldline_dictionary_result.md); [particle junction theorem and limits](gravity/gravity_600cell_particle_junction_result.md) |
-| `CTRL-FLAT-REGGE` | DERIVED | METHOD_CONTROL | External flat Regge control reproduces the full leading Einstein symbol and two tensor polarizations, while separating a curvature-carrying accidental null from gauge. Finite-spacing dispersion and 600-cell waves remain open | [calibration and limits](gravity/gravity_flat_regge_wave_control_result.md) |
+| `CTRL-FLAT-REGGE` | DERIVED | METHOD_CONTROL | External flat Regge control has the exact axial finite-spacing characteristic and two transverse curvature modes at the frozen phase; full-edge Smith and both chart exceptions agree. Accidental null and physical 600-cell waves remain open | [finite-frequency calibration and limits](gravity/gravity_flat_regge_finite_frequency_result.md) |
 | `CTRL-MIDPOINT-OBSTRUCTION` | DERIVED | METHOD_CONTROL | The exact leading-state obstruction is universal for the scalar midpoint class; its deficit-square form is not a unique 600-cell fingerprint or a refinement norm | [tangent theorem and momentum offset](gravity/gravity_midpoint_obstruction_result.md) |
 | `CTRL-CENTERED-SMALL-STEP` | DERIVED | METHOD_CONTROL | Centered data admit a local positive successor preserving mass/momentum; exact free vertex dust fails the separate test | [two proofs and limits](gravity/gravity_centered_small_step_result.md) |
 | `CTRL-PRESCRIBED-DUST-METRIC` | DERIVED | METHOD_CONTROL | A disclosed conformal metric family supports the fixed P1 dust masses numerically; direct 4D action corroborates internal stationarity, not a finite history or free matter | [corrected initial metric](gravity/gravity_prescribed_dust_initial_geometry_result.md) |
@@ -307,11 +307,12 @@ dictionary before constructing a small-height multi-slab family. Derived
 O(h^2) momentum offsets cannot simply be fitted into the old fixed-state
 theorem. The new control has only dotted interpretation edges.
 
-`CTRL-FLAT-REGGE` is accepted as an external known-answer control,
-primary `24/24`, finite-star adversary `31/31`. Gauge, curvature and action
-kernels must be distinguished even on a flat lattice. Its exact
-finite-frequency characteristic structure remains an independent pending
-method test; the user-requested review now prioritizes a physically
+`CTRL-FLAT-REGGE` is accepted as an external known-answer control:
+the leading-symbol audit is `24/24` plus `31/31`; the new exact finite-frequency
+audit is `24/24`, independent full-edge Smith `22/22`, complete chart
+exceptions `6/6`. Two transverse modes are distinguished from gauge and
+the curvature-carrying accidental null. Even unit-circle roots can be chart
+artifacts. The declared calibration is complete; return to the physically
 justified background. No 600-cell raw-root census is resumed. This control
 has no hard dependency on the homogeneous background
 or matter selection; its dotted arrow is methodological, not a claim of
@@ -323,8 +324,8 @@ comoving path is stationary exactly at the center or equal unfolded
 velocity. Singular vertices have one-sided cones: increasing vertex
 velocity passes this restricted test, including branch B. The interior
 failure therefore cannot select central dust. Full singular free fall is
-still open. The independent flat tensor control now passes, with its
-finite-frequency extension next; raw branch-B spectra remain paused. No existing matter
+still open. The independent flat tensor control and its finite-frequency
+extension now pass; raw branch-B spectra remain paused. No existing matter
 action or closed-dust no-go is replaced.
 
 `H-DUST-CORRESPONDENCE` closes the declared branch-B/closed-FLRW-dust
@@ -355,7 +356,7 @@ geometry and conserved MATERIAL data the fine problem represents. Derive
 fine-variable elimination or a matched on-shell state rather than assuming
 metric-preserving subdivision solves new equations. This is not yet an
 effective action or a physical matter evolution. The flat finite-frequency
-control is independently pending. The dated background/spectral review
+control is complete (`24/24`, `22/22`, `6/6`); do not rerun it. The dated background/spectral review
 below is historical; completed controls must not be restarted from its
 old next-step wording. See [CURRENT_STATUS](gravity/CURRENT_STATUS.md).
 

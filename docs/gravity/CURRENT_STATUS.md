@@ -10,6 +10,28 @@ alone.
 
 ## Active route
 
+**Latest accepted finite-frequency control:**
+[exact axial flat Regge dispersion](gravity_flat_regge_finite_frequency_result.md),
+primary `24/24` at `51b359c`, independent full-edge Smith/direct kernels
+`22/22` at `5d0eff9`, focused complete chart-exception check `6/6` at
+`3da37b7`. Protocol `75486dd`, corrected primary source `645ad24`,
+independent source `fd2af6a`, exception completion `42204cb`. The exact
+characteristic has two audited transverse curvature modes at the frozen
+spatial phase. The additional z=1/w failure of the second gauge chart was
+recorded and checked explicitly; neither chart zero is a physical root.
+The two earlier implementation failures remain in the execution ledger.
+The independent amended default source was NOT rerun: counts are separate
+22/22 and focused 6/6 executions. No old verifier was rerun.
+
+This is KNOWN PHYSICS CONTROL on an external flat lattice, not 600-cell
+waves or a derived c/tick. The curvature-carrying hyperdiagonal null is
+still not gauge and does not acquire a nonlinear interpretation. The
+declared calibration is complete. Do not start another flat direction
+census. Return to the coarse geometric-data / conserved-material gate
+below. Current targeted governance: map `17/17` (42 routes, 46 hard edges),
+layout `7/7`, registry-only guard `283` unique entries, not a full suite.
+No process remains live after the accepted scientific checks.
+
 **Latest accepted dictionary control:**
 [intrinsic weak-constraint restriction](gravity_intrinsic_refinement_weak_constraint_result.md),
 exact primary `17/17` at `90b2853`, independent integral and all-edge
@@ -24,7 +46,7 @@ consistency alone cannot select laws or matter. No old scientific verifier
 was rerun; do not rerun these completed controls. The self-reference
 discussion now has a precise but limited consistency test, not new physics.
 
-Current targeted governance: map `17/17` (42 routes, 46 hard edges), layout
+At the dictionary consolidation, targeted governance was map `17/17` (42 routes, 46 hard edges), layout
 `7/7`, actual registry-only guard `281` unique. These are not full-suite
 counts. The earlier 279-entry consolidation below belongs to the previous
 seed checkpoint. Scientific sources/artifacts were committed before this
@@ -80,7 +102,7 @@ terms rather than fit the old action, and do not discard fine equations
 because their coarse projection is zero. No scalar midpoint import onto
 six-edge refined geometry, silent central-dust switch or wave matrices on
 assumed free dust. Coherent spatial/weak matter and free-source motion remain
-open. Flat finite-frequency calibration is independently pending. P-WAVES
+open. Flat finite-frequency calibration is completed above. P-WAVES
 is the only active route. No full suite, PDF or live subprocess.
 
 ### Previous review state (superseded next-task instructions)
@@ -114,14 +136,11 @@ tensor polarizations survive modulo gauge at nonzero null momentum. An
 extra hyperdiagonal Hessian null carries curvature and is not gauge.
 This is an external flat-lattice control, not physical 600-cell waves.
 
-**Independent pending method test, not the next background calculation:**
-preregister the exact finite-frequency characteristic
-reduction of this accepted Lorentzian stencil at x phase `(3+4i)/5`, y=z
-spatial phases 1, and temporal phase variable. Keep the accidental null
-separate from gauge. Inspect Dittrich arXiv:2105.10808, IV.B.5,
-(4.8)--(4.9), for the relevant Euclidean metric-block precedent before
-importing any Lorentzian dispersion formula. No full suite and no paused
-curved-background root census. There is no live subprocess.
+**Former independent method test, now completed:** the exact axial
+finite-frequency control is accepted at the top of this bookmark. Its
+prospective protocol, all roots, Smith invariants and chart exceptions
+are saved. Do not restart it from this historical section. No full suite,
+flat direction census or paused curved-background root census is needed.
 
 **Latest completed audit:** [particle junction variations](gravity_600cell_particle_junction_result.md),
 primary `61/61` at `97bf75f`, derivative-free `26/26` at `7a7fe40`.

@@ -328,18 +328,24 @@
       "branch": "controls",
       "status": "DERIVED",
       "route_state": "METHOD_CONTROL",
-      "claim": "The complete leading metric pullback of the exact flat Regge symbol equals linearized Einstein with fixed normalization. Its null covector supports two tensor polarizations modulo four coordinate modes. The lattice also has a curvature-carrying hyperdiagonal quadratic null distinct from gauge.",
-      "scope": "External infinite Freudenthal hypercubic control, 15 edge and 50 hinge translation types, Lorentzian time step 1/2 and spatial steps 1, and a unit Euclidean comparator. Order-two metric symbol only; no finite-frequency dispersion or physical 600-cell waves.",
+      "claim": "The leading Einstein symbol and exact axial finite-spacing characteristic follow from the frozen action. At the preregistered spatial phase both temporal roots carry two independent transverse curvature modes beyond four gauge directions and a separate accidental hyperdiagonal null. Full-edge Smith invariants and complete second-chart exceptions corroborate the result.",
+      "scope": "External infinite Freudenthal hypercubic vacuum control, 15 edge and 50 hinge translation types, Lorentzian time step 1/2 and spatial steps 1. Symbolic axial characteristic and full kernels at w=(3+4i)/5, not an all-direction audit, physical 600-cell waves or nonlinear stability. The original unit Euclidean comparator concerns the leading-symbol audit only.",
       "hypotheses": [
         "flat vacuum backgrounds, zero Lambda, all 24 chain simplices retained",
         "signed squared-edge variations and the declared continued Regge action",
         "edge-integral smooth-metric interpolation fixed before comparison",
-        "complete gauge and curvature stencils, with no prior mode deletion"
+        "complete gauge and curvature stencils, with no prior mode deletion",
+        "complex nonzero axial Bloch phases, reciprocal adjoint, action-based auxiliary elimination",
+        "hyperdiagonal excluded only from the regular determinant and retained in the full kernel ledger"
       ],
       "evidence": [
         "docs/gravity/gravity_flat_regge_wave_control_result.md",
         "reproducible/gravity_flat_regge_wave_control.json",
-        "reproducible/gravity_flat_regge_wave_control_adversarial.json"
+        "reproducible/gravity_flat_regge_wave_control_adversarial.json",
+        "docs/gravity/gravity_flat_regge_finite_frequency_result.md",
+        "reproducible/gravity_flat_regge_finite_frequency.json",
+        "reproducible/gravity_flat_regge_finite_frequency_adversarial.json",
+        "reproducible/gravity_flat_regge_chart_exceptions.json"
       ],
       "depends_on": [],
       "search_terms": [
@@ -348,7 +354,11 @@
         "hyperbody diagonal accidental null",
         "gauge curvature Hessian distinction",
         "Hamber Williams weak field tensor control",
-        "Dittrich 2105.10808 lattice projector"
+        "Dittrich 2105.10808 lattice projector",
+        "exact finite frequency axial dispersion",
+        "body diagonal Schur elimination",
+        "full edge Smith invariant factors",
+        "unit circle gauge chart artifacts"
       ]
     },
     {
@@ -1151,7 +1161,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "The corrected seed and an intrinsic same-measure weak dictionary exist, but not a fine on-shell background or evolving free matter. Define coarse geometry and conserved material data before an improved-action or matched-background calculation; derive canonical/particle data rather than reuse scalar midpoint formulas. Weak consistency cannot replace fine stationarity or uniquely select dynamics. Flat finite-frequency calibration remains independently pending. No old root census or wave matrices on assumed free dust."
+      "next_test": "The corrected seed and an intrinsic same-measure weak dictionary exist, but not a fine on-shell background or evolving free matter. Define coarse geometry and conserved material data before an improved-action or matched-background calculation; derive canonical/particle data rather than reuse scalar midpoint formulas. Weak consistency cannot replace fine stationarity or uniquely select dynamics. Flat finite-frequency calibration is complete and must not be repeated. No old root census or wave matrices on assumed free dust."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",

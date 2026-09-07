@@ -2,6 +2,11 @@
 
 Date: 2026-09-06.
 
+Update 2026-09-07: the formerly pending axial finite-frequency control is
+[now completed and independently corroborated](gravity_flat_regge_finite_frequency_result.md).
+The historical next-test wording below is superseded; do not rerun this
+geometry/leading-symbol calculation. No physical 600-cell wave result follows.
+
 ## Verdict
 
 **DERIVED EXACT / KNOWN PHYSICS CONTROL, mechanically corroborated:** the
