@@ -58,6 +58,7 @@ flowchart TB
         C9["CTRL-CENTERED-SMALL-STEP<br/>positive local geometric successor"]
         C10["CTRL-PRESCRIBED-DUST-METRIC<br/>fixed masses: corrected initial metric"]
         C11["CTRL-INTRINSIC-WEAK-REFINEMENT<br/>weak consistency, not fine stationarity"]
+        C12["CTRL-MATERIAL-COARSE-DATA<br/>conserved mass; nonlinear spatial map"]
     end
 
     subgraph SCALE["Scale and downstream physics"]
@@ -120,6 +121,8 @@ flowchart TB
     C10 -. corrected single-level seed .-> N6R
     C11 -. same-measure dictionary / fine obstruction .-> N6R
     C11 -. not an evolving background .-> N7
+    C12 -. conditional data, not fine equations .-> N6R
+    C12 -. material conservation is not free fall .-> N7
     C9 --> NV
     C6 --> NV
     NV -. bounded matter interpretation failure .-> N7
@@ -166,5 +169,5 @@ flowchart TB
     class H6,H8,N6R,N8,D0,CL,S3,L3 open;
     class S2,L7 blocked;
     class N7,L4 active;
-    class C1,C2,C4,C5,C6,C7,C8,C9,C10,C11,L5,L8,L9 control;
+    class C1,C2,C4,C5,C6,C7,C8,C9,C10,C11,C12,L5,L8,L9 control;
     class C3,L6 pattern;

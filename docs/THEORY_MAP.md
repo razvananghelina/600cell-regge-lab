@@ -102,6 +102,7 @@ flowchart TB
         C9["CTRL-CENTERED-SMALL-STEP<br/>positive local geometric successor"]
         C10["CTRL-PRESCRIBED-DUST-METRIC<br/>fixed masses: corrected initial metric"]
         C11["CTRL-INTRINSIC-WEAK-REFINEMENT<br/>weak consistency, not fine stationarity"]
+        C12["CTRL-MATERIAL-COARSE-DATA<br/>conserved mass; nonlinear spatial map"]
     end
 
     subgraph SCALE["Scale and downstream physics"]
@@ -163,6 +164,8 @@ flowchart TB
     C10 -. corrected single-level seed .-> N6R
     C11 -. same-measure dictionary / fine obstruction .-> N6R
     C11 -. not an evolving background .-> N7
+    C12 -. conditional data, not fine equations .-> N6R
+    C12 -. material conservation is not free fall .-> N7
     C9 --> NV
     C6 --> NV
     NV -. bounded matter interpretation failure .-> N7
@@ -195,7 +198,7 @@ flowchart TB
     class H6,H8,N6R,N8,D0,CL,S3 open;
     class S2 blocked;
     class N7 active;
-    class C1,C2,C4,C5,C6,C7,C8,C9,C10,C11 control;
+    class C1,C2,C4,C5,C6,C7,C8,C9,C10,C11,C12 control;
     class C3 pattern;
 ```
 
@@ -234,6 +237,7 @@ purple node is the only active calculation.
 | `CTRL-CENTERED-SMALL-STEP` | DERIVED | METHOD_CONTROL | Centered data admit a local positive successor preserving mass/momentum; exact free vertex dust fails the separate test | [two proofs and limits](gravity/gravity_centered_small_step_result.md) |
 | `CTRL-PRESCRIBED-DUST-METRIC` | DERIVED | METHOD_CONTROL | A disclosed conformal metric family supports the fixed P1 dust masses numerically; direct 4D action corroborates internal stationarity, not a finite history or free matter | [corrected initial metric](gravity/gravity_prescribed_dust_initial_geometry_result.md) |
 | `CTRL-INTRINSIC-WEAK-REFINEMENT` | DERIVED | METHOD_CONTROL | Intrinsic same-metric subdivision preserves all coarse P1 constraint tests, but not fine stationarity; weak consistency alone does not select dynamics | [exact dictionary and limits](gravity/gravity_intrinsic_refinement_weak_constraint_result.md) |
+| `CTRL-MATERIAL-COARSE-DATA` | DERIVED | METHOD_CONTROL | Material mass survives metric changes; marked-edge preservation needs a nonlinear lift. Five declared-family geometric parameters remain, not five physical modes | [conditional data and non-selection](gravity/gravity_material_coarse_data_result.md) |
 | `R-FRIEDMANN` | PATTERN | PATTERN_CONTROL | Three refinement levels approach the homogeneous Friedmann acceleration; no convergence theorem | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONSTRAINT-QUOTIENT` | DERIVED | BOUNDED_NO_GO | The regular two-slab map has open pre/post images and no exact local quotient selected by coarse Legendre degeneracy | [bounded no-go](gravity/gravity_600cell_finite_height_constraint_quotient_result.md) |
@@ -350,13 +354,15 @@ It is not a no-go for Regge gravity or physical waves.
 
 ## Current decision path
 
-**2026-09-07 current priority:** the exact intrinsic dictionary passes
-`17/17` plus `31/31`. Before another fine solve, specify what coarse
-geometry and conserved MATERIAL data the fine problem represents. Derive
-fine-variable elimination or a matched on-shell state rather than assuming
-metric-preserving subdivision solves new equations. This is not yet an
-effective action or a physical matter evolution. The flat finite-frequency
-control is complete (`24/24`, `22/22`, `6/6`); do not rerun it. The dated background/spectral review
+**2026-09-07 current priority:** conditional material and nonlinear
+marked-edge data pass `17/17` plus `16/16`. The supplied material measure
+can survive metric relaxation; affine scalar interpolation does not preserve
+the chosen coarse length beyond first order. Those data leave fine variables
+undetermined. Preregister their actual equation problem, distinguishing fixed
+coarse data with multipliers from effective coarse equations. No spatial
+constraint potential may be silently substituted for the Lorentzian action.
+Free matter and a full 4D dictionary remain open. The flat finite-frequency
+control is complete; do not rerun it. The dated background/spectral review
 below is historical; completed controls must not be restarted from its
 old next-step wording. See [CURRENT_STATUS](gravity/CURRENT_STATUS.md).
 

@@ -10,6 +10,15 @@ evidence.
 
 ## Current result
 
+**Refinement data are now explicit:** a supplied material measure keeps
+mass fixed while geometry changes; keeping physical density fixed would
+change the matter problem. The chosen coarse-edge lengths also require a
+nonlinear transfer, not scalar interpolation. Exact primary `17/17` and
+independent `16/16` checks agree, but leave fine geometric variables for
+the equations to determine. This is a conditional data dictionary, not a
+refined solution or freely falling matter. See the
+[result and next equation gate](docs/gravity/gravity_material_coarse_data_result.md).
+
 **Prescribed-matter initial geometry:** fixed positive dust masses can be
 supported by a nearby corrected metric on the barycentric 600-cell
 carrier. A disclosed four-factor conformal solve passes `27/27`; an

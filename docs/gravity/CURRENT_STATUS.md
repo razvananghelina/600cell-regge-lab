@@ -10,6 +10,29 @@ alone.
 
 ## Active route
 
+**Latest accepted data gate:**
+[conserved material and nonlinear coarse geometry](gravity_material_coarse_data_result.md),
+primary `17/17` at `6a9053d`, independent `16/16` at `67123b8`, with
+the full geometric-Jacobian assertion strengthened and checked at `787d95b`.
+Protocol `a7f0cea`, initial sources `c825a12` / `27bd9aa`. Fixed material
+mass, not fixed physical density, gives metric-relaxed nodal/affine mass
+consistency. Marked arclength is not the affine scalar lift or necessarily
+the shortest distance. The declared conformal family retains five fine
+face/center parameters after old endpoint and coarse edge data are fixed.
+This is conditional kinematics, not selected physics or five wave modes.
+Both executions pass; no new root, global fine mesh or action solve.
+Current targeted governance: map `17/17` (43 routes, 46 hard edges), layout
+`7/7`, registry-only `285` unique entries. This is not a full suite.
+
+**Next actual task:** preregister the full fine-equation problem and its
+boundary/bulk/material data. Decide whether coarse geometry is held fixed
+with constraint multipliers or is solved through an effective coarse
+equation. Do not turn a spatial conformal curvature potential into the
+Lorentzian dust action by naming it so. The 4D hinge-area precedent and
+source worldline/current equations require explicit treatment. Conservation
+does not repair free fall, and weak consistency does not imply fine
+stationarity. Completed dictionary/flat controls must not be rerun.
+
 **Latest accepted finite-frequency control:**
 [exact axial flat Regge dispersion](gravity_flat_regge_finite_frequency_result.md),
 primary `24/24` at `51b359c`, independent full-edge Smith/direct kernels
@@ -28,7 +51,7 @@ waves or a derived c/tick. The curvature-carrying hyperdiagonal null is
 still not gauge and does not acquire a nonlinear interpretation. The
 declared calibration is complete. Do not start another flat direction
 census. Return to the coarse geometric-data / conserved-material gate
-below. Current targeted governance: map `17/17` (42 routes, 46 hard edges),
+below. At the flat-control consolidation, targeted governance was map `17/17` (42 routes, 46 hard edges),
 layout `7/7`, registry-only guard `283` unique entries, not a full suite.
 No process remains live after the accepted scientific checks.
 
@@ -92,11 +115,10 @@ The separate coupled proof and original-action solver agree in all 40
 cases. A local positive successor inherits momentum and mass; the first h
 is external resolution. This is not full-edge or particle stationarity.
 
-**Next actual physical task:** gate a coarse geometric-data map and conserved
-MATERIAL data for fine-variable elimination / an improved action before
-another solve. Fixed density on the unchanged metric is not automatically
-conserved mass during metric relaxation; specify the latter prospectively.
-The intrinsic weak dictionary is available, not a fine on-shell state.
+**Previous data task, now completed conditionally at the top:** a coarse
+marked-edge map and conserved material prescription are defined and audited,
+not selected uniquely. The intrinsic weak dictionary remains available,
+not a fine on-shell state.
 Derive canonical/particle data before evolution, retain generated effective
 terms rather than fit the old action, and do not discard fine equations
 because their coarse projection is zero. No scalar midpoint import onto

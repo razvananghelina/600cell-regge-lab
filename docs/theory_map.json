@@ -480,6 +480,37 @@
       "reopen_condition": "Allow fine geometric relaxation with prescribed coarse data, derive an improved action or justified matter prescription, or establish a weak convergence criterion. Do not discard fine equations solely because their coarse projection vanishes."
     },
     {
+      "id": "CTRL-MATERIAL-COARSE-DATA",
+      "title": "Conserved material and nonlinear marked-edge data",
+      "branch": "controls",
+      "status": "DERIVED",
+      "route_state": "METHOD_CONTROL",
+      "claim": "A supplied material measure preserves nodal masses and reference affine moments under admissible metric changes. Affine scalar prolongation is not nonlinear marked-edge preservation; the latter fixes edge midpoint factors in the declared conformal family but leaves five face/center parameters with fixed old endpoint factors. Exact primary 17/17 and independent 16/16 agree.",
+      "scope": "Conditional initial comoving material/spatial dictionary on an intrinsic subdivision, with K0 type counts. No fine stationarity, free matter, 4D improved action, canonical data, physical degrees-of-freedom count or wave result.",
+      "hypotheses": [
+        "fixed reference material measure with nonnegative parent masses, positive total and M_t/24 per reference child",
+        "admissible fine Euclidean tetrahedral metrics and initial matter comoving with the slice; nonzero relative velocities require additional current data",
+        "P1 mass integration in material coordinates, not preservation of fixed physical density or literal indivisible point particles",
+        "marked coarse-edge arclength as the sum of its two fine halves, not automatically shortest endpoint distance",
+        "disclosed vertex-scaling family l_ij=lbar_ij*exp((u_i+u_j)/2), not a replacement of the earlier arithmetic-psi seed"
+      ],
+      "evidence": [
+        "docs/gravity/gravity_material_coarse_data_protocol.md",
+        "docs/gravity/gravity_material_coarse_data_result.md",
+        "reproducible/gravity_material_coarse_data.json",
+        "reproducible/gravity_material_coarse_data_adversarial.json"
+      ],
+      "depends_on": [],
+      "search_terms": [
+        "material current metric relaxation mass conservation",
+        "fixed density versus fixed mass pressure",
+        "nonlinear conformal midpoint coarse arclength",
+        "harmonic mean vertex factor cosh mismatch",
+        "intrinsic subdivision 15 rank subset types",
+        "coarse geometry data is not fine stationarity"
+      ]
+    },
+    {
       "id": "H-INFINITE-LIMIT",
       "title": "Convergence and infinite-duration history",
       "branch": "homogeneous",
@@ -1161,7 +1192,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "The corrected seed and an intrinsic same-measure weak dictionary exist, but not a fine on-shell background or evolving free matter. Define coarse geometry and conserved material data before an improved-action or matched-background calculation; derive canonical/particle data rather than reuse scalar midpoint formulas. Weak consistency cannot replace fine stationarity or uniquely select dynamics. Flat finite-frequency calibration is complete and must not be repeated. No old root census or wave matrices on assumed free dust."
+      "next_test": "Conditional material and nonlinear marked-edge data now exist, not a fine on-shell background or free matter. Preregister the actual fine equations, metric variables and boundary/bulk data; state whether coarse geometry is fixed with multipliers or solved by effective coarse equations. A spatial conformal constraint potential is not the Lorentzian dust action, and 4D hinge-area/source-current data remain separate questions. No mass redistribution, old root census, repeated flat control or wave matrices on assumed free dust."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",
