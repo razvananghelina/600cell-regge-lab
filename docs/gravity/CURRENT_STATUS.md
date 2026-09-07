@@ -10,6 +10,14 @@ alone.
 
 ## Active route
 
+**In-flight, NOT accepted:** joint Regge-current Legendre derivative,
+protocol/source `058b000`. Primary first execution (session 17039) completed
+with exit 0, **28/28**, artifact/checkpoint preserved at `b3aea55`. Both
+138-by-138 stored canonical matrices have resolved inverse diagnostics.
+This is provisional pending the mechanically independent full derivative
+audit; no nonlinear successor or new physical clock has been computed.
+See [execution and independent plan](gravity_joint_current_legendre_execution_ledger.md).
+
 **Latest accepted boundary result:** the
 [material canonical reduction](gravity_material_canonical_boundary_result.md)
 passes exact **33/33** at `8493f80` and independent temporal-normal,
