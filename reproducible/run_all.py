@@ -12,6 +12,7 @@ os.chdir(HERE)
 
 scripts = [
     "verify_gravity_material_canonical_boundary.py",
+    "verify_gravity_material_canonical_boundary_adversarial.py",
     "verify_gravity_material_current_carrier.py",
     "verify_gravity_material_current_carrier_adversarial.py",
     "verify_documentation_layout.py",

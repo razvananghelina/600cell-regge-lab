@@ -10,6 +10,18 @@ alone.
 
 ## Active route
 
+**In-flight, NOT accepted:** material canonical boundary reduction,
+protocol `41af098`, registered primary source `c485052`.
+The primary process was last confirmed live as session `75955`, PID
+`413626`; re-poll that handle before deciding whether it finished. The
+forward order has reported all checks passing; the reverse exact rational
+rank computation is still running. No output JSON has been preserved yet.
+The independent temporal-normal graph / dual-tree verifier is being
+prepared, not executed. Do not restart the primary because an observation
+window expired. No result from this mission is accepted until the artifact
+and independent audit are preserved. The current accepted checkpoint
+remains the finite carrier below.
+
 **Latest accepted finite matter result:** the
 [conserved-current carrier](gravity_material_current_carrier_result.md)
 passes exact primary `121/121` at `10f1a20` and independent physical-coordinate
