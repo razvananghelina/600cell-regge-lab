@@ -18,7 +18,9 @@ HERE = Path(__file__).resolve().parent
 INPUT = HERE / "gravity_flat_regge_wave_control.json"
 OUTPUT = HERE / "gravity_flat_regge_finite_frequency.json"
 INPUT_SHA = "b8f9e42e581c69a1b2fc99c9a65e7960ab543670af689ec084e8fc3285744d2d"
-z, w = s.symbols("z w", nonzero=True)
+# SymPy's nonzero=True implies REAL nonzero. Bloch phases are complex;
+# the nonzero Laurent domain is enforced explicitly, not by that assumption.
+z, w = s.symbols("z w")
 Q = s.Rational
 CHECKS = {}
 REPORT = {"status": "OPEN", "protocol_commit": "75486dd",
@@ -33,11 +35,19 @@ def check(name, condition):
     print(f"[{'PASS' if condition else 'FAIL'}] {name}", flush=True)
 
 
+def json_default(value):
+    if isinstance(value, s.Integer):
+        return int(value)
+    if isinstance(value, s.Basic):
+        return str(value)
+    raise TypeError(f"unexpected output type: {type(value).__name__}")
+
+
 def save(stage):
     REPORT["stage"] = stage
     REPORT["passed"] = sum(CHECKS.values())
     REPORT["total"] = len(CHECKS)
-    OUTPUT.write_text(json.dumps(REPORT, indent=2, sort_keys=True) + "\n")
+    OUTPUT.write_text(json.dumps(REPORT, indent=2, sort_keys=True, default=json_default) + "\n")
     print(f"Checkpoint: {stage}", flush=True)
 
 

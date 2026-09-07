@@ -13,3 +13,17 @@ assertions recorded because the section check occurred after that save.
 
 This ledger and the intact checkpoint are preserved before diagnosis or
 source correction. No temporal-root result was saved or accepted.
+
+## Diagnosis and prospective implementation correction
+
+The symbols were declared `nonzero=True`. In SymPy this implies **real**
+nonzero, so `solve` correctly discarded the known complex scalar roots.
+Use unrestricted symbolic z,w and state the nonzero Laurent domain
+explicitly. This is a convention bug detected by the known-answer control,
+not permission to change the action, phases, or root acceptance criterion.
+
+The factorization returned a SymPy Integer multiplicity. Add an explicit
+JSON encoder for symbolic integers (integer output) and other symbolic
+expressions (strings), including exception checkpoints. Commit these source
+corrections before the next execution. The failed checkpoint remains in
+the preceding Git commit.
