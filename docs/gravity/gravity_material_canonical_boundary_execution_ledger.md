@@ -39,3 +39,24 @@ Its traceback located the active work at the reverse internal block
 SymPy's generic `cross_cancel`. The full reverse rank had therefore
 returned already, but no combined rank assertion or final artifact was
 completed. The interruption was explicit, not inferred from a poll timeout.
+
+## Corrected primary and independent completion
+
+Source correction `247deed` uses exact QQ Gauss--Jordan for the unchanged
+rank matrices and checkpoints every assertion. Session 52643 completed
+with exit 0, **33/33**; the final artifact and identical checkpoint were
+preserved at `8493f80` before interpretation. No old science was rerun.
+
+The independent source registered at `8912896` was finalized at `55f7488`,
+freezing the completed primary artifact and adding affine-Stokes
+stationarity before its first execution. It uses temporal normals,
+dual-tree flows and proper-time Taylor expansion, not the primary
+transverse-rank computation. Session 96244 completed with exit 0,
+**30/30**, preserved at `3d040b4`.
+
+Both executions are terminal. See the
+[conditional theorem and joint-system limits](gravity_material_canonical_boundary_result.md).
+
+Consolidation governance only: map **17/17**, 45 routes / 49 hard edges;
+documentation layout **7/7**; actual registry-only coverage and duplicate
+guard **295 unique entries**. No scientific rerun, full suite or PDF.

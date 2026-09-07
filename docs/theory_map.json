@@ -565,12 +565,12 @@
     },
     {
       "id": "CTRL-MATERIAL-CURRENT-CARRIER",
-      "title": "Finite conserved currents and nonvacuous weak matter equations",
+      "title": "Finite conserved currents and conditional canonical boundary regularity",
       "branch": "controls",
       "status": "DERIVED",
       "route_state": "METHOD_CONTROL",
-      "claim": "The existing local 96-cell subdivided prism has 85 fixed-boundary current variations and 108 with top flux released, including 23 fixed-total redistributions. Primary 121/121 and independent dual-cycle/physical-coordinate 112/112 agree exactly on all transported derivatives. Known constant Minkowski currents pass; expanding mesh-following flow fails in both orders. The four-cell prism has zero fixed-boundary variations and passes vacuously.",
-      "scope": "Conditional local RT0 potential-dust carrier and calibrated weak-equation sensitivity. Not global H4 current gluing, general vortical dust, exact particle matching, coupled Regge-fluid evolution, refinement convergence or selected physics. The single-prism vacuity closes only that validation argument with all boundary flux fixed.",
+      "claim": "The calibrated 96-cell current carrier has 85 internal and 23 outgoing fixed-total mass variables (121/121 plus independent 112/112). Its global H4 reflection lift and canonical boundary reduction now pass exact 33/33 plus independent temporal-normal/dual-tree 30/30. At every stated positive static product, the internal matter Hessian is positive definite; stationary elimination leaves a regular 23-mass mixed boundary block. Known constant flat currents pass and artificial mesh flow fails; the four-cell fixed-boundary test is vacuous.",
+      "scope": "Conditional finite RT0 potential-dust regularity near rest with prescribed geometry and boundary masses. Global lift is in the full H4 reflection sector, not arbitrary vortical matter. No exact particle matching, coupled geometric Legendre regularity or successor, refinement convergence, waves or selected physics. The original single-prism vacuity closes only its fixed-boundary validation argument.",
       "hypotheses": [
         "single reference material tetrahedron 0,e1,e2,e3 times a unit reference interval, with either four staircase cells or the existing 24-child spatial subdivision giving 96 cells",
         "both opposite compatible staircase orders, signed facet-integral fluxes and exact D3 closure",
@@ -578,18 +578,26 @@
         "nondegenerate Lorentzian metrics and strictly future timelike currents; fixed reference measure with parent mass one and existing 8*pi normalization",
         "all boundary flux fixed for stationarity controls; bottom/lateral fixed with top released only for the separate redistribution count",
         "flat calibration duration 1/10, top dilations 1 and 101/100, reference density 6 and physical constant current (1/10,0,0,1), each with its own boundary flux",
-        "potential-flow variation without advected labels is a structural restriction; global nonzero mass class is required but not constructed by this local audit"
+        "potential-flow variation without advected labels is a structural restriction; global nonzero mass class is retained",
+        "boundary theorem: full H4 vector-density fixed sector, zero normal wall trace derived from reflection, orientation-character three-form gluing and 14400-chamber degree-one action normalization",
+        "boundary theorem reference: compatible positive spatial child metrics, common tau>0, positive child-constant density and open future-timelike domain; fixed global M and conjugate constant-potential quotient",
+        "all 165 geometric and 131 fixed-M current coefficients retained; only the 85 internal current coefficients are eliminated by their equations, with all mixed Schur terms required"
       ],
       "evidence": [
         "docs/gravity/gravity_material_current_carrier_protocol.md",
         "docs/gravity/gravity_material_current_carrier_execution_ledger.md",
         "docs/gravity/gravity_material_current_carrier_result.md",
         "reproducible/gravity_material_current_carrier.json",
-        "reproducible/gravity_material_current_carrier_adversarial.json"
+        "reproducible/gravity_material_current_carrier_adversarial.json",
+        "docs/gravity/gravity_material_canonical_boundary_protocol.md",
+        "docs/gravity/gravity_material_canonical_boundary_execution_ledger.md",
+        "docs/gravity/gravity_material_canonical_boundary_result.md",
+        "reproducible/gravity_material_canonical_boundary.json",
+        "reproducible/gravity_material_canonical_boundary_adversarial.json"
       ],
       "depends_on": ["CTRL-MATERIAL-FLOW-COMPLETION"],
-      "search_terms": ["finite conserved material current", "Whitney 3 form Raviart Thomas RT0 dust", "facet mass flux cycle space 85 108", "irrotational potential dust finite action", "zero variation vacuous stationarity", "dual graph physical Piola current audit"],
-      "next_test": "Derive the oriented global chamber lift and material boundary potential/flux pair, then form and solve the joint fine geometry-current successor using the accepted seed and existing canonical machinery. Preserve mass and timelike constraints; no source retuning, old flat control rerun or new static level."
+      "search_terms": ["finite conserved material current", "Whitney 3 form Raviart Thomas RT0 dust", "facet mass flux cycle space 85 108", "irrotational potential dust finite action", "zero variation vacuous stationarity", "dual graph physical Piola current audit", "material canonical boundary reduction 131 223 138", "temporal normal graph static matter Hessian", "H4 reflection vector density orientation character", "Brown mass potential boundary Legendre"],
+      "next_test": "Use the actual 223-equation joint geometry-current system or its complete 138-equation matter reduction to examine coupled regularity and a positive-height successor on the saved fine seed. Do not repeat the known static sign-flip homotopy collapsing tau at lambda=1/2, or infer a general no-go from that branch. Retain every mixed term, incoming mass conjugate and timelike inequality. No new static level or old controls."
     },
     {
       "id": "H-INFINITE-LIMIT",
@@ -1273,7 +1281,7 @@
         "spatial tensor Laplacian",
         "finite-height Jacobi modes"
       ],
-      "next_test": "The finite current carrier is closed at 121/121 plus 112/112: local matter variations are nonvacuous and detect artificial flow. Derive its oriented global chamber lift and incoming boundary potential/flux data, then solve geometry and material together on the accepted fine seed with the existing canonical machinery. Preserve nonzero mass class, the disclosed potential-dust restriction and future-timelike cone. Weak stationarity is not already exact free fall. No old controls, static refinement, successor census, source retuning, full suite or waves on an unvalidated background."
+      "next_test": "The matter boundary reduction is corroborated at 33/33 plus independent 30/30: global reflection lift, fixed-M canonical pairs and local matter elimination are explicit. Use the full joint 223-equation system (138 after stationary current elimination) to examine coupled regularity and admissible positive-height evolution on the saved fine seed. Matter regularity is not joint regularity. Retain mixed terms, nonzero mass class, potential-dust scope and timelike inequalities. Do not repeat the known static tau-collapse homotopy, old controls, static refinement or successor censuses; no full suite or waves on an unvalidated background."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",

@@ -36,6 +36,13 @@ geometric equations is not required to define this matter test. The new
 edge raises 48 to 49. Its connection to P-WAVES is dotted: this calibrated
 finite matter choice is not a prerequisite of every possible wave route.
 
+That same node now includes its global reflection lift and conditional
+matter canonical boundary theorem (33/33 plus independent 30/30). No new
+chronological node or hard arrow is added. The theorem applies to arbitrary
+compatible positive static child metrics, not just the saved numerical
+geometric root. Application to the coupled successor remains open. The
+map still has 45 routes and 49 hard dependencies.
+
 `P-CENTERED-VERTEX-DUST` has two hard inputs: the actual centered successor
 and slope derivative from CTRL-CENTERED-SMALL-STEP, and the permitted
 particle cone/criterion from CTRL-DUST-WORLDLINES. Without either, this

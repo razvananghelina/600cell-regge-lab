@@ -10,6 +10,15 @@ evidence.
 
 ## Current result
 
+**Local matter boundary regularity is now corroborated:** near a positive
+static product, with geometry and both boundary mass distributions given,
+the 85 internal current variables have a locally unique stationary solution.
+Exact primary `33/33` and independent temporal-normal/dual-tree `30/30`
+agree. Global reflection gluing and the mass/potential boundary pair are
+explicit. This is conditional regularity of the chosen matter model, not
+a solved joint successor or new physical law. See the
+[theorem and coupled next step](docs/gravity/gravity_material_canonical_boundary_result.md).
+
 **Finite material equations are now nonvacuous:** on the existing local
 subdivided prism, 85 conserved-current variations remain with boundary
 flux fixed. The equations accept known freely moving flat currents and

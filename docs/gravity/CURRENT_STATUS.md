@@ -10,18 +10,23 @@ alone.
 
 ## Active route
 
-**In-flight, NOT accepted:** material canonical boundary reduction,
-protocol `41af098`, registered primary source `c485052`.
-The original primary session `75955`, PID `413626`, was explicitly
-interrupted with SIGINT, exit 130, after exact generic elimination produced
-large intermediate integers in the reverse internal rank. Its partial
-console results and correction scope are preserved in the execution ledger
-at `733f17d`. The algorithm is being replaced by exact QQ Gauss--Jordan
-with incremental checkpoints, not numerical thresholds. The independent
-temporal-normal graph / dual-tree source is registered at `8912896` but
-not executed. No result from this mission is accepted until the corrected
-artifact and independent audit are preserved. The current accepted
-checkpoint remains the finite carrier below.
+**Latest accepted boundary result:** the
+[material canonical reduction](gravity_material_canonical_boundary_result.md)
+passes exact **33/33** at `8493f80` and independent temporal-normal,
+dual-tree and affine-Stokes **30/30** at `3d040b4`. Protocol `41af098`,
+primary source `c485052`, exact QQ performance correction `247deed`,
+independent initial/final source `8912896` / `55f7488`. The interrupted
+initial primary (SIGINT, exit 130) is preserved at `733f17d`, not counted
+as a completed pass. Corrected and independent executions are terminal.
+
+Global H4 vector-density reflection gluing, fixed-M mass/potential boundary
+pairs and the full 131-dimensional current space are explicit. At a
+compatible positive static product the internal 85-by-85 matter Hessian
+is positive definite; local stationary elimination leaves a regular
+23-mass mixed boundary block. This is a conditional theorem in the chosen
+potential-dust model, not coupled geometric regularity, a successor or
+physical mode counts. The joint equations have 223 unknowns, or 138 after
+eliminating only currents with all mixed Schur terms retained.
 
 **Latest accepted finite matter result:** the
 [conserved-current carrier](gravity_material_current_carrier_result.md)
@@ -75,27 +80,27 @@ physically justified geometry-plus-matter history on the new carrier.
 The old branch-B correspondence and centered free-particle failures remain
 binding. This new fine interior fill does not override either negative.
 
-**Next actual task:** derive the finite matter boundary canonical data and
-oriented chamber gluing, then form the JOINT geometry-current successor
-on the accepted fine seed. No new flat-control run, static refinement or
-old successor census. The local carrier and its action derivatives are
-now audited, but its global H4 lift and material phase space are not.
-If reflecting one old chamber, justify zero normal lateral current and
-the orientation signs; do not group ordinary oriented 3-form coefficients
-under reflections without the vector-density transformation rule.
-Keep incoming mass distribution AND its conjugate potential / flow data;
-releasing upper mass without them adds natural boundary equations, not an
-automatic physical initial-value problem. Preserve the nonzero total mass
-class and the disclosed irrotational restriction, use all retained
-geometry/current and junction equations, and safeguard strict future
-timelikeness. Brown (2.8a) and the already known canonical machinery are
-inputs, not discoveries. Mixed/nonconforming elliptic equivalences found
-in the literature are only possible method leads, not Lorentzian dust
-theorems. No coupled history, waves, c, G or physical tick is derived.
-Targeted governance passes map `17/17` (45 routes, 49 hard edges), layout
-`7/7` and the actual registry-only guard with `293` unique entries. These
-are not full-suite counts. No full suite, PDF or external push; prior
-counts below are historical.
+**Next actual task:** use the full JOINT geometry-current successor on the
+accepted fine seed, with 223 equations or the complete 138-equation matter
+reduction. Examine coupled Legendre regularity, incoming-state
+admissibility and a positive-height successor; do not substitute another
+finite-current control, static refinement or old successor census.
+Keep incoming mass AND its conjugate potential, all geometric and mixed
+current terms, the nonzero mass class and strict future timelikeness.
+
+Known trap: the static pre/post momenta are -tau*E/4 and +tau*E/4. A
+sign-flip homotopy can follow tau(lambda)=(1-2*lambda)*tau_0 to zero at
+lambda=1/2. The material completion preserves that static family/seam.
+Repeating its collapse is not a new evolution test and does not exclude
+another nonstatic branch. No source retuning or silently fixed duration.
+Brown's matter law and canonical machinery are inputs, not discoveries.
+No coupled history, waves, c, G or physical tick is derived.
+
+Targeted consolidation governance passes map 17/17 (45 routes, 49 hard
+edges), layout 7/7 and the registry-only guard with 295 unique entries.
+No scientific verifier ran in this governance check. These are not
+full-suite counts. No full suite, PDF or external push; lower counts
+are historical.
 
 **Latest accepted spatial equation result:**
 [conserved-material fine initial metric](gravity_intrinsic_fine_initial_metric_result.md),
