@@ -150,6 +150,7 @@ scripts = [
     "verify_gravity_prescribed_dust_initial_geometry.py",
     "verify_gravity_prescribed_dust_initial_geometry_adversarial.py",
     "verify_gravity_intrinsic_refinement_weak_constraint.py",
+    "verify_gravity_intrinsic_refinement_weak_constraint_adversarial.py",
     "verify_gravity_600cell_finite_height_asymptotic_map.py",
     "verify_gravity_600cell_finite_height_asymptotic_map_adversarial.py",
     "verify_gravity_600cell_finite_height_census.py",
