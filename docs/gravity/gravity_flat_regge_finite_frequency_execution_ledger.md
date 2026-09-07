@@ -75,3 +75,14 @@ then close that small coverage gap with a focused exception-only run,
 without repeating the completed Smith or kernel calculations. The main
 z-independent chart remains valid for every nonzero temporal phase at
 the frozen w.
+
+## Focused exception completion, source 42204cb
+
+**6/6 PASS**, invoked with `--chart-exceptions-only`. Both second-chart
+zeros have full action rank 10 and precisely the four gauge columns plus
+the known accidental null. The good ten-dimensional chart has rank 10 at
+both points. Thus neither zero is an additional propagating mode. No Smith
+form or physical-root kernel was recomputed. The registered default audit
+also includes these five new chart assertions for future reproduction;
+the present counts remain separate executions, 22/22 plus 6/6, not a
+claimed run of the amended default verifier.

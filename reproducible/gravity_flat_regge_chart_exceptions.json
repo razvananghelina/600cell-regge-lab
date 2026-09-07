@@ -1,0 +1,34 @@
+{
+  "checks": {
+    "chart exception 0: good chart is invertible while the bad chart is singular": true,
+    "chart exception 0: original kernel contains only the four gauge and fixed accidental modes": true,
+    "chart exception 1: good chart is invertible while the bad chart is singular": true,
+    "chart exception 1: original kernel contains only the four gauge and fixed accidental modes": true,
+    "exception census exhausts the entire second-chart polynomial": true,
+    "exception-only audit uses the frozen audited input": true
+  },
+  "complete_chart_exceptions": [
+    {
+      "H_rank": 10,
+      "bad_chart_rank": 9,
+      "chart_multiplicity": 1,
+      "good_chart_rank": 10,
+      "point": "3/5 - 4*I/5"
+    },
+    {
+      "H_rank": 10,
+      "bad_chart_rank": 7,
+      "chart_multiplicity": 3,
+      "good_chart_rank": 10,
+      "point": "1"
+    }
+  ],
+  "input_sha256": "b8f9e42e581c69a1b2fc99c9a65e7960ab543670af689ec084e8fc3285744d2d",
+  "method": "focused complete second-chart exception census from original stencil",
+  "passed": 6,
+  "protocol_commit": "75486dd",
+  "stage": "all chart exceptions checked without rerunning the completed main audit",
+  "status": "EXCEPTION_AUDIT_PASS",
+  "total": 6,
+  "w": "3/5 + 4*I/5"
+}
