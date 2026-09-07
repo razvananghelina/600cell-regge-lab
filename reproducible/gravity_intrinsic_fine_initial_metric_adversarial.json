@@ -1,0 +1,70 @@
+{
+  "checks": {
+    "120: Cartesian regular-tetrahedron calibration": true,
+    "120: EHR directional gradient agrees, not a 4D action claim": true,
+    "120: all 24 positive child volumes agree": true,
+    "120: all 50 edge lengths and deficits agree": true,
+    "120: all coarse lengths are measured outputs": true,
+    "120: all individual vertex-star equations solved": true,
+    "120: conserved child masses reproduce physical density range": true,
+    "120: independent nodal curvatures agree": true,
+    "120: orientation reversal leaves all constraints unchanged": true,
+    "120: positive total-mass-preserving redistribution fails local equations": true,
+    "120: unchanged reference is rejected by fine equations": true,
+    "80: Cartesian regular-tetrahedron calibration": true,
+    "80: EHR directional gradient agrees, not a 4D action claim": true,
+    "80: all 24 positive child volumes agree": true,
+    "80: all 50 edge lengths and deficits agree": true,
+    "80: all coarse lengths are measured outputs": true,
+    "80: all individual vertex-star equations solved": true,
+    "80: conserved child masses reproduce physical density range": true,
+    "80: independent nodal curvatures agree": true,
+    "80: orientation reversal leaves all constraints unchanged": true,
+    "80: positive total-mass-preserving redistribution fails local equations": true,
+    "80: unchanged reference is rejected by fine equations": true,
+    "frozen primary and reference artifacts": true,
+    "independent recursive flag and material-star census": true,
+    "individual P1 quadrature matches every committed nodal mass": true,
+    "recursive child set agrees without borrowing primary ordering": true,
+    "type populations match and all local neighbour counts are integral": true
+  },
+  "input_hashes": {
+    "docs/gravity/gravity_intrinsic_fine_initial_metric_protocol.md": "e40b09cde3e5d4b7cec6ac54fdc0e116da11691d55dfb5516823971b66a7fa6b",
+    "reproducible/gravity_600cell_refined_canonical_map_feasibility.json": "ab6209bc745b4c988b59b8c0416522dd2e4a434f17f4cfd596df817bb48ff02e",
+    "reproducible/gravity_intrinsic_fine_initial_metric.json": "af41dc5073d6c41801aacb123afa25e7942daeb652d959299b2b1fd4887e9c4f",
+    "reproducible/gravity_prescribed_dust_initial_geometry.json": "9a76e48a042a7d3e0c7e2c17f62e2249727fd5d22c6d55bfdd4f3db9c3d377f1"
+  },
+  "passed": 27,
+  "precisions": {
+    "120": {
+      "curvature_agreement": "2.312058063389579707556244853441431243301898257529343155516427018521139366089615204954010235783771909125259169574392e-114",
+      "deficit_agreement": "1.525362522397777375154711401982145658397433797774374323911947563244000868986055329167689699583292058121968680854489e-116",
+      "edge_agreement": "3.693381915101793795765967038685075986296135943607944995001018479589291464964943400309714319862494330914241817641704e-115",
+      "ehr_gradient_error": "0.00000000000000000000000000000006348643226581372927703634255928669015634192069955316601352400586461077670923234190517096240710848146390031584254949",
+      "local_relative_residual": "2.346866215941026435034046515368878303488580449655812215907461353832072523065985599583100256275439247510922577881657e-114",
+      "mirror_error": "0.0",
+      "redistributed_mass_residual": "0.001602564102564102564102564102564102564102564102564102564102564102564102564102564102564102564102564102564102564102766",
+      "total_curvature": "25.13274122871834590770114706623602307357735519500084656779955673846253125028967198902427860273693654385718469210626",
+      "total_volume": "1.501885965485500396821525879254303105258381909254385567323552343484669186931936396914153286814472660786498445604167",
+      "unchanged_reference_residual": "1.967786392300367869371068449860393105013941206807566719478793415918595269704975025555486338730450270745444897174553",
+      "volume_agreement": "1.090299209186464189824870389572022715044538436877396702246588497913460339684292750762351712943936382149986790661433e-115"
+    },
+    "80": {
+      "curvature_agreement": "2.26985901092640823455730165158651324675162546600876571446640403408826335703e-74",
+      "deficit_agreement": "1.23725944736068516531377373410129058571557182234488366513168857787696728727e-76",
+      "edge_agreement": "3.80402140456023824701820102408255061069644396130653457995193982334876252641e-75",
+      "ehr_gradient_error": "6.34864322658137292770363425592884922721602386440357196046678225109997028370e-32",
+      "local_relative_residual": "2.10547438463061219560240228683060308329569369563568271989694223261555669045e-74",
+      "mirror_error": "0.0",
+      "redistributed_mass_residual": "0.00160256410256410256410256410256410256410256410256410256410256410256410256256",
+      "total_curvature": "25.1327412287183459077011470662360230735773551950008465677995567384625312503",
+      "total_volume": "1.50188596548550039682152587925430310525838190925438556732355234348466918693",
+      "unchanged_reference_residual": "1.96778639230036786937106844986039310501394120680756671947879341591859526970",
+      "volume_agreement": "1.13934171739587285915753753144657654224684945042264703237012419228074762936e-75"
+    }
+  },
+  "primary_commit": "ef2a7e4",
+  "protocol_commit": "54bcfb3",
+  "scope": "Independent spatial nodal constraints only. No full 4D, free fall or evolution certificate.",
+  "total": 27
+}
