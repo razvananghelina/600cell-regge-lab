@@ -51,3 +51,41 @@ The staged checkpoint is a mid-execution snapshot, not the final artifact;
 its `execution_completed=false` and incomplete reverse history must remain
 visible. The independent audit source/scope is at `e1b4c7b` and remains
 unexecuted until the full primary artifact is preserved and hashed.
+
+## Literature check during execution: limits, not an imported diagnosis
+
+[Bahr--Dittrich, arXiv:0905.1670](https://arxiv.org/pdf/0905.1670),
+section 6, especially (6.5) and the discussion around figures 8--10, shows
+in its THREE-dimensional cosmological-constant model that canonical data
+with small positive time steps occupy a restricted region. Time refinement
+alone need not restore all constraints. Section 2's null-Hessian criterion
+for a continuous gauge family is an ON-SHELL criterion.
+
+These are **KNOWN warnings**, not a theorem about this four-dimensional
+potential-dust problem. They prohibit inferring either automatic small-step
+existence or gauge freedom from a weak off-shell direction. Neither small
+time nor a regular derivative at the old incoming image supplies a radius
+of existence covering the new zero-postmomentum target. No new numerical
+mission or changed boundary data follows merely from this literature match.
+
+## Full primary execution: terminal, zero pairs found
+
+Session **24455** exited **0** after **1915.584 seconds**. PID 402782 is
+absent. No restart occurred. Both orders reached their fixed 24-iteration
+cap at 60 digits; neither qualified for 90-digit refinement or a reflected
+pair. Final normalized residuals are **0.0353514705** (forward) and
+**0.0101240100** (reverse), against 1e-28. Primary control assertions:
+**8/8**. Scientific search outcome: **0/2 pairs found**, not two successful
+histories and not a universal nonexistence theorem.
+
+Every accepted state passed the domain check. All 146 forward and 93
+reverse line-search trials remained in the declared domain; rejected trials
+failed the residual-decrease test. Final strut durations stay near 0.001,
+not zero. The largest residuals are geometric, not the proper-duration
+equation. These are primary numerical observations, pending independent
+first-gradient confirmation, not a diagnosis of their underlying cause.
+
+The final output and checkpoint are identical, SHA256
+`20c523f2130e69fad456966c5fdedc928b05e8110ca5ed1a60da286bed9ce145`.
+This full evidence is preserved BEFORE binding the independent source to
+the completed artifact and executing it. No coupled solution is accepted.

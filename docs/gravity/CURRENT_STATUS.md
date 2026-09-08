@@ -10,14 +10,22 @@ alone.
 
 ## Active route
 
-**2026-09-08 prospective nonlinear task:** the
+**2026-09-08 nonlinear primary completed, independent audit pending:** the
 [turning-pair protocol](gravity_joint_turning_pair_protocol.md) and registered
-source are prepared before execution. This explicitly changes initial
+source were committed before execution at `e822722`. Session **24455** /
+PID **402782** is terminal (exit 0; 1915.584 seconds). BOTH orders reached
+their 24-iteration caps: residuals 0.0353514705 / 0.0101240100, against
+1e-28. Primary controls **8/8**, scientific outcome **0/2 pairs found**.
+No 90-digit solve or reflected pair was reached. A mid-run snapshot is
+preserved at `95a42db`; the final artifact now supersedes it. Do not restart
+the solver. The independent scope/source is at `e1b4c7b`, not yet executed.
+This explicitly changes initial
 preparation to a reflection-symmetric pair with an outer shooting scale;
 it is not a successor from the old static postmomentum. All 223 action
 equations plus one externally specified mean material duration are kept.
 See the [execution ledger](gravity_joint_turning_pair_execution_ledger.md).
-No nonlinear result is accepted at this preparation checkpoint.
+No nonlinear pair is accepted. These bounded algorithmic failures do not
+prove that the boundary problem has no solution.
 
 **Latest accepted joint result:**
 [coupled canonical regularity](gravity_joint_current_legendre_result.md),
