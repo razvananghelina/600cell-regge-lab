@@ -35,3 +35,19 @@ Independent acceptance: NOT STARTED. No nonlinear result is claimed.
 Each order's convergence or bounded failure must be reported separately
 from the verifier PASS count. The checkpoint preserves every accepted
 state, full gradient and rejected line-search trial.
+
+## First completed order, preserved while the other is live
+
+The forward-order 60-digit procedure reached its fixed 24-iteration cap.
+Its final normalized residual is **0.0353514705**, versus the unchanged
+1e-28 convergence requirement. No 90-digit refinement or reflected-pair
+claim is made for that order. This is a **bounded search failure**, not a
+proof that the boundary problem or model has no solution. Domain checks
+continued to pass on the accepted states; no zero-duration limit was used.
+
+At this checkpoint the reverse order is live in the SAME session 24455 /
+PID 402782. Its own initial engine, clock and negative-current checks pass.
+The staged checkpoint is a mid-execution snapshot, not the final artifact;
+its `execution_completed=false` and incomplete reverse history must remain
+visible. The independent audit source/scope is at `e1b4c7b` and remains
+unexecuted until the full primary artifact is preserved and hashed.
