@@ -10,6 +10,14 @@ alone.
 
 ## Active route
 
+**Prospective fixed-clock load continuation:** the
+[new protocol](gravity_joint_turning_load_continuation_protocol.md) freezes
+one bounded Euler-predictor/Newton-corrector path for the SAME 224 target
+equations. Intermediate boundary loads are numerical auxiliaries, never
+physical histories. Read its
+[execution ledger](gravity_joint_turning_load_continuation_execution_ledger.md)
+before execution or resume. At this source/protocol commit it is NOT STARTED.
+
 **Off-static diagnostic completed and independently corroborated:**
 primary protocol/source `f1096c9`, first artifact `c9ad215`, **9/9**,
 session **63009**; independent binding/source `b6de12e`, first artifact
