@@ -10,6 +10,14 @@ alone.
 
 ## Active route
 
+**Prospective off-static diagnostic:** the
+[residual-linearization protocol](gravity_joint_turning_linearization_protocol.md)
+checks all Hessian/Newton entries at the SAME two failed endpoints, plus
+unapplied diagnostic rays. No new root or accepted iterate. Read its
+[ledger](gravity_joint_turning_linearization_execution_ledger.md) before
+execution or resume. This is the targeted next task, not a restart of the
+closed turning-pair procedure.
+
 **2026-09-08 nonlinear preparation completed and independently audited:** the
 [turning-pair protocol](gravity_joint_turning_pair_protocol.md) and registered
 source were committed before execution at `e822722`. Session **24455** /
