@@ -99,3 +99,13 @@ problem, not a relaxation: interior stationarity at different momenta
 does not solve the turning preparation or establish a glued history.
 Both authoritative maps retain that distinction and the current live
 reverse-order pointer. No new numerical experiment was introduced.
+
+## Resume hygiene during the reverse-order wait
+
+The previous goal turn was **progress**: it preserved the forward
+terminal outcome and clarified bulk versus boundary stationarity in
+`c951447` and `5623704`. The same PID/session was confirmed live again.
+Two stale map instructions still proposed preregistering a method that
+had already started. They now point to the actual P-WAVES execution and
+its pending independent audit. Historical result notes keep their dated
+next-step text; the authoritative current map must not request a rerun.

@@ -395,13 +395,13 @@ forward load order has terminated at its frozen minimum-step limit;
 the mandatory reverse order remains live. Neither order has an accepted
 zero-load pair at this update.
 
-**2026-09-08 current priority:** the off-static residual diagnostic is now
+**2026-09-08 preceding diagnostic, CLOSED:** the off-static residual diagnostic is now
 CLOSED, primary **9/9**, independent **51/51**. All H/A entries and 18 ray
 residuals agree; the large nonlinear step remainders are corroborated.
 This accepts no new iterate and leaves the first nonlinear preparation at
-**0/2 pairs found**, not a family no-go. Evaluate and preregister a bounded
-different globalization method for the SAME equations; boundary-load
-continuation is a candidate, not a physical history. Keep the clock and all
+**0/2 pairs found**, not a family no-go. The resulting bounded
+boundary-load method has ALREADY been preregistered and is being executed
+as recorded above; do not start another copy. Keep the clock and all
 internal/material equations and require the original zero-momentum target.
 No unexplained cap extension, source/clock/shape retuning, repeated Hessian
 or static controls, or waves on off-shell states. The
