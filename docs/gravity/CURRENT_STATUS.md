@@ -10,6 +10,15 @@ alone.
 
 ## Active route
 
+**2026-09-08 prospective nonlinear task:** the
+[turning-pair protocol](gravity_joint_turning_pair_protocol.md) and registered
+source are prepared before execution. This explicitly changes initial
+preparation to a reflection-symmetric pair with an outer shooting scale;
+it is not a successor from the old static postmomentum. All 223 action
+equations plus one externally specified mean material duration are kept.
+See the [execution ledger](gravity_joint_turning_pair_execution_ledger.md).
+No nonlinear result is accepted at this preparation checkpoint.
+
 **Latest accepted joint result:**
 [coupled canonical regularity](gravity_joint_current_legendre_result.md),
 **DERIVED NUMERICAL LOCAL**. Primary **28/28** at `b3aea55`, independent
