@@ -164,3 +164,26 @@ No actual pair exists for a conditional reflection audit.
 
 At this binding commit the independent execution has NOT STARTED.
 The primary source/protocol and all earlier artifacts remain frozen.
+
+## Completed first independent execution
+
+Binding commit **`ebb69b3`** preceded independent session **48734**.
+That session is now terminal, exit 0, **33/33**. It evaluated all four
+corrected auxiliary nodes and both failed endpoints, without a new root
+search or full-Hessian rerun. Every 296-component first gradient and both
+224-component residual vectors agree with the primary records. The
+largest reported unit-floor gradient discrepancy is about 3.12716e-55;
+the largest residual-vector discrepancy is about 1.24426e-53.
+
+The four independently recomputed loaded node norms range from about
+9.04975e-45 to 8.29403e-44. Their ORIGINAL norms remain about 0.701640
+and 0.700953 at the two loads. The failed endpoints retain nonzero
+loaded norms about 7.70801e-7 and 1.03499e-6 and ORIGINAL norms about
+0.700267. Thus the loaded-node arithmetic and the failure residuals are
+corroborated, not converted into physical target successes.
+
+The first independent artifact and its identical checkpoint are preserved
+by this commit before consolidation. Independent SHA256:
+`b6a8798f641ea196ca7846f71d77beb2cd9b7ac5bdf1ca56022ffb0f589ab2d9`.
+Both scientific sessions are terminal. No primary or audit is restarted;
+no full suite, new solver, parameter scan, PDF or push was run.
