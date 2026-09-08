@@ -23,6 +23,8 @@ FROZEN.update({
 })
 # The completed primary artifact and this prospective scope are frozen before execution.
 NEW_FROZEN = {
+    "reproducible/gravity_joint_turning_pair.json":
+        "20c523f2130e69fad456966c5fdedc928b05e8110ca5ed1a60da286bed9ce145",
     "docs/gravity/gravity_joint_turning_pair_adversarial_protocol.md":
         "ed27ee6ec62f1e04da4429d941e8aa33987eaa245861ab59e716d4b8b8bf2822",
 }
