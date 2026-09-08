@@ -16,3 +16,27 @@ original target, physical hypotheses and all acceptance gates remain.
 At this prospective source/protocol commit: primary NOT STARTED;
 independent NOT STARTED. Source and registry must precede calibration and
 execution. No history or converged load path is claimed.
+
+## First execution live
+
+Protocol/source commit **`f32f2f0`** precedes execution. Primary session
+**58812**, PID **552560**, is live. The curved analytic path control passed;
+the analytically impossible target was correctly not reached within the
+fixed budget. The first geometric order is now running. This is not a
+completed scientific result. Check the actual session/PID before resuming;
+an observation timeout is not a reason to restart it.
+
+Console caveat noticed during the first run: the `original=` preview takes
+the first eleven characters of a full numeric string and can omit its
+exponent. Use the complete `normalized_residual` in the checkpoint, not
+that preview, for numerical claims. The loaded norm is formatted properly;
+the full artifact data and algorithm are unaffected. Do not edit the
+running scientific source to hide this presentation defect.
+
+The separate independent verifier has now been prepared and registered,
+but its primary-artifact hash is deliberately UNBOUND and it has NOT RUN.
+Its scope was frozen in the primary protocol: all corrected nonzero-load
+nodes, failed endpoints and any actual zero-load reflected pair. Only
+syntax and the registry guard were checked (**303 unique entries**), not
+the scientific audit. Its source was written with partial primary progress
+visible and is not represented as blind.
