@@ -109,3 +109,18 @@ Two stale map instructions still proposed preregistering a method that
 had already started. They now point to the actual P-WAVES execution and
 its pending independent audit. Historical result notes keep their dated
 next-step text; the authoritative current map must not request a rerun.
+
+## First reverse-order corrected auxiliary node
+
+The previous goal turn combined map-maintenance progress (`6f401d9`)
+with verified waits on the same live session. The reverse order now has
+its first corrected nonzero node at lambda=1/512, after five corrections
+at that node. Its primary loaded max residual is about 1.20944e-44;
+the ORIGINAL residual is still about 0.701640. No zero-load target was
+reached and the independent verifier remains unexecuted. A live
+checkpoint snapshot is preserved here before further path updates.
+
+The near-equal ORIGINAL norms at equal lambda in the two orders are not
+evidence of equal geometries: the imposed load already fixes those
+residual values at a corrected node. No equivalence or new physical
+signal is inferred from that agreement.
