@@ -77,3 +77,18 @@ history. The run is continuing under its original minimum-step and
 correction caps. No zero-load target or reflected pair is claimed; the
 independent audit still has not run. This commit preserves a live
 checkpoint snapshot, not the final artifact required for audit binding.
+
+## Forward order has terminated; reverse order is live
+
+The forward order ended at the preregistered minimum-step boundary:
+retrying the failed lambda=1/256 attempt would require a load increment
+below 1/1024. It made 10 attempted nodes and 66 Newton corrections; the
+last corrected load remains 3/1024. No zero-load target was reached.
+The last attempt stopped when all thirteen backtracking factors failed
+to reduce its loaded residual. This is a bounded algorithm failure,
+not proof of a fold, a singular Jacobian or a forbidden physical state.
+
+The SAME live session has proceeded to the mandatory reverse product
+order from its own frozen static seed. This is the second preregistered
+case, not a restart or an added seed. No primary final artifact exists
+yet, so the independent verifier remains UNBOUND and unexecuted.
