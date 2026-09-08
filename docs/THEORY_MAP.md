@@ -86,7 +86,7 @@ flowchart TB
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
         NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
         NV["P-CENTERED-VERTEX-DUST<br/>temporal refinement alone fails"]
-        N7["P-WAVES<br/>ACTIVE: coupled preparation unresolved; 0/2 found"]
+        N7["P-WAVES<br/>ACTIVE: derivatives corroborated; joint history open"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -262,7 +262,7 @@ purple node is the only active calculation.
 | `P-H3-JACOBI-INTERTWINING` | DERIVED | BOUNDED_NO_GO | Complete simultaneous diagonalization of the current recurrence by intrinsic `H_3` is false; the two independent routes have 24 common resolved-mixing cells | [intertwining result](gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md) |
 | `P-FULL-QEP-NONEXPANSION` | DERIVED | BOUNDED_NO_GO | The direct quadratic-polynomial route resolves roots outside `|z|=23/20` in all 28 mandatory cells; universal frozen strong nonexpansion is false | [full-QEP result](gravity/gravity_600cell_current_full_qep_replication_result.md) |
 | `P-CENTERED-VERTEX-DUST` | DERIVED | BOUNDED_NO_GO | The small concave-sector centered successor fails the free-particle criterion and its signed variation per unit time stays nonzero; temporal refinement alone cannot repair it | [finite-step test](gravity/gravity_centered_vertex_test_result.md); [temporal limit](gravity/gravity_vertex_temporal_residual_result.md) |
-| `P-WAVES` | OPEN | ACTIVE_GATE | First complete geometry-current preparation found 0/2 pairs within its fixed Newton budget; independent endpoint gradients agree. Existence and physical waves remain open, not excluded | [bounded preparation result](gravity/gravity_joint_turning_pair_result.md); [local regularity](gravity/gravity_joint_current_legendre_result.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | First preparation found 0/2 pairs. The separate full off-static derivative/ray audit agrees, with large nonlinear remainders; it accepts no new iterate. Joint history and physical waves remain open | [bounded preparation](gravity/gravity_joint_turning_pair_result.md); [completed derivative diagnosis](gravity/gravity_joint_turning_linearization_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -378,16 +378,20 @@ It is not a no-go for Regge gravity or physical waves.
 
 ## Current decision path
 
-**2026-09-08 current priority:** the first nonlinear geometry-current
-turning-pair preparation is terminal: **0/2 pairs found**, not a family
-no-go. Both 24-step attempts miss 1e-28; endpoint first gradients agree
-independently. Controls 8/8 and audit 13/13 are not successful evolutions.
-Diagnose the SAME off-static residual map and its boundary-data compatibility
-before another search. No cap extension, source/clock/shape retuning,
-another static control, or waves on those off-shell states. The complete
-[result](gravity/gravity_joint_turning_pair_result.md) retains every equation
-and the negative evidence. Earlier dated next-step paragraphs below are
-historical; the current bookmark takes precedence.
+**2026-09-08 current priority:** the off-static residual diagnostic is now
+CLOSED, primary **9/9**, independent **51/51**. All H/A entries and 18 ray
+residuals agree; the large nonlinear step remainders are corroborated.
+This accepts no new iterate and leaves the first nonlinear preparation at
+**0/2 pairs found**, not a family no-go. Evaluate and preregister a bounded
+different globalization method for the SAME equations; boundary-load
+continuation is a candidate, not a physical history. Keep the clock and all
+internal/material equations and require the original zero-momentum target.
+No unexplained cap extension, source/clock/shape retuning, repeated Hessian
+or static controls, or waves on off-shell states. The
+[diagnostic result](gravity/gravity_joint_turning_linearization_result.md)
+and [original negative](gravity/gravity_joint_turning_pair_result.md) retain
+their exact limits. Earlier dated next-step paragraphs below are historical;
+the current bookmark takes precedence.
 
 **2026-09-07 current priority:** the material-flow extension is now exact
 and independently corroborated (`53/53`, `68/68`). It preserves the old

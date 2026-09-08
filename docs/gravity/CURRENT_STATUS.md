@@ -10,13 +10,21 @@ alone.
 
 ## Active route
 
-**Prospective off-static diagnostic:** the
-[residual-linearization protocol](gravity_joint_turning_linearization_protocol.md)
-checks all Hessian/Newton entries at the SAME two failed endpoints, plus
-unapplied diagnostic rays. No new root or accepted iterate. Read its
-[ledger](gravity_joint_turning_linearization_execution_ledger.md) before
-execution or resume. This is the targeted next task, not a restart of the
-closed turning-pair procedure.
+**Off-static diagnostic completed and independently corroborated:**
+primary protocol/source `f1096c9`, first artifact `c9ad215`, **9/9**,
+session **63009**; independent binding/source `b6de12e`, first artifact
+`5d3833f`, **51/51**, session **11914**. Both are terminal, exit 0.
+Every H/A entry and all 18 diagnostic ray residuals agree at the SAME two
+failed endpoints. Worst independent A entry error is below 1.38e-52.
+Large finite-step nonlinear remainders and coordinate conditioning are
+corroborated, not a derivative discrepancy at these points. No new root
+or accepted iterate. The original **0/2 pairs found** is unchanged.
+Read the [result](gravity_joint_turning_linearization_result.md) and
+[ledger](gravity_joint_turning_linearization_execution_ledger.md). This
+diagnostic is CLOSED: do not rerun it or the original capped searches.
+Its targeted consolidation passes map **17/17** (46 routes, 51 hard edges),
+layout **7/7**, registry-only **301 unique entries**. No scientific rerun,
+full suite, PDF or push. No new search is running at this checkpoint.
 
 **2026-09-08 nonlinear preparation completed and independently audited:** the
 [turning-pair protocol](gravity_joint_turning_pair_protocol.md) and registered
@@ -119,15 +127,18 @@ physically justified geometry-plus-matter history on the new carrier.
 The old branch-B correspondence and centered free-particle failures remain
 binding. This new fine interior fill does not override either negative.
 
-**Next actual task:** diagnose the SAME failed nonlinear preparation before
-another root search: corroborate the off-static residual linearization and
-assess boundary-data compatibility. The endpoint first-gradient audit does
-not verify every arbitrary-current Hessian entry along Newton's path or
-prove absence of roots. No cap extension, clock/shape/source change, old
-static fill, successor census, or waves on these off-shell states. A new
-algorithm needs a concrete diagnosis and prospective protocol. Keep all
-geometric/matter equations and mixed terms; never delete a weak direction
-as gauge solely because it is weak off shell.
+**Next actual task:** evaluate and preregister a bounded different
+globalization method for the SAME 224-equation nonlinear preparation.
+The endpoint derivative diagnostic is complete, not a reason to run another
+Hessian census. Boundary-load continuation is a candidate, not a tested
+algorithm or physical time evolution: keep the clock and all internal and
+material equations, and require the original zero-momentum target at its
+end. Boundary compatibility and existence remain OPEN. No cap extension,
+clock/shape/source change, old static fill, successor census, or waves on
+off-shell states. A positive candidate would still need an independent
+full reflected-pair check, then continuation with inherited canonical data
+and no externally reimposed next duration. Keep all mixed terms; never
+delete a weak equation as gauge solely because it is weak off shell.
 
 Known trap: the static pre/post momenta are -tau*E/4 and +tau*E/4. A
 sign-flip homotopy can follow tau(lambda)=(1-2*lambda)*tau_0 to zero at

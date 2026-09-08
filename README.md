@@ -10,13 +10,22 @@ evidence.
 
 ## Current result
 
+**The failed solve's off-static derivatives are now corroborated:** the
+full Hessian and residual Jacobian agree with an independent local
+finite-difference assembly at both failed endpoints (`9/9`, `51/51`).
+The independently reproduced Newton-step profiles have large nonlinear
+remainders; this is a numerical-method diagnosis, not physical instability
+or a new history. No solver was restarted and the **0/2** outcome below
+is unchanged. See the [diagnosis and next-method limits](docs/gravity/gravity_joint_turning_linearization_result.md).
+
 **The first full nonlinear preparation found no history:** both frozen
 24-step Newton attempts ended above the required residual threshold.
 Primary controls pass `8/8`, and independent first-gradient checks pass
 `13/13`, but the scientific outcome is **0/2 pairs found**. This is a
 corroborated bounded search failure, not a nonexistence theorem. No tolerance,
-source or clock was changed. Diagnose the failed residual map before any
-new search; see the [result and exact limits](docs/gravity/gravity_joint_turning_pair_result.md).
+source or clock was changed. Its endpoint derivative diagnostic is now
+completed above; another algorithm still needs a prospective protocol for
+the same equations. See the [result and exact limits](docs/gravity/gravity_joint_turning_pair_result.md).
 
 **The joint geometry-matter derivative is now numerically regular:** the
 full 296-coordinate Hessian and all mixed terms agree between analytic
