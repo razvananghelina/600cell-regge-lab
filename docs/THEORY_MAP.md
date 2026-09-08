@@ -378,6 +378,14 @@ It is not a no-go for Regge gravity or physical waves.
 
 ## Current decision path
 
+**Live execution update:** the bounded fixed-clock
+[load-continuation protocol](gravity/gravity_joint_turning_load_continuation_protocol.md)
+is preregistered at `f32f2f0` and running. Intermediate boundary loads are
+artificial numerical conditions, not histories. No zero-load pair is
+accepted. Read its [live ledger](gravity/gravity_joint_turning_load_continuation_execution_ledger.md)
+before another action; do not start a duplicate or run the UNBOUND
+independent audit before the completed primary artifact is preserved.
+
 **2026-09-08 current priority:** the off-static residual diagnostic is now
 CLOSED, primary **9/9**, independent **51/51**. All H/A entries and 18 ray
 residuals agree; the large nonlinear step remainders are corroborated.

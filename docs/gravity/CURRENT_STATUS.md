@@ -10,13 +10,20 @@ alone.
 
 ## Active route
 
-**Prospective fixed-clock load continuation:** the
+**Fixed-clock load continuation is RUNNING:** source/protocol `f32f2f0`,
+primary session **58812**, PID **552560**. The first forward attempt at
+lambda=1/8 missed its eight-correction gate and the frozen algorithm
+halved the load step. No physical target is accepted. The
 [new protocol](gravity_joint_turning_load_continuation_protocol.md) freezes
 one bounded Euler-predictor/Newton-corrector path for the SAME 224 target
 equations. Intermediate boundary loads are numerical auxiliaries, never
 physical histories. Read its
 [execution ledger](gravity_joint_turning_load_continuation_execution_ledger.md)
-before execution or resume. At this source/protocol commit it is NOT STARTED.
+before execution or resume. Independent source `eda79eb` is prepared but
+UNBOUND and NOT RUN; it must await the preserved terminal primary artifact.
+Check the actual session/PID before any restart. The running checkpoint
+contains full values; do not use its exponent-truncated console preview of
+the original residual for scientific claims.
 
 **Off-static diagnostic completed and independently corroborated:**
 primary protocol/source `f1096c9`, first artifact `c9ad215`, **9/9**,
@@ -135,11 +142,12 @@ physically justified geometry-plus-matter history on the new carrier.
 The old branch-B correspondence and centered free-particle failures remain
 binding. This new fine interior fill does not override either negative.
 
-**Next actual task:** evaluate and preregister a bounded different
-globalization method for the SAME 224-equation nonlinear preparation.
+**Next actual task:** finish the now-preregistered bounded load continuation
+for the SAME 224-equation nonlinear preparation, preserve its first
+artifact and bind/run the separate independent node/pair audit.
 The endpoint derivative diagnostic is complete, not a reason to run another
-Hessian census. Boundary-load continuation is a candidate, not a tested
-algorithm or physical time evolution: keep the clock and all internal and
+Hessian census. Boundary-load continuation is now under test, not physical
+time evolution: keep the clock and all internal and
 material equations, and require the original zero-momentum target at its
 end. Boundary compatibility and existence remain OPEN. No cap extension,
 clock/shape/source change, old static fill, successor census, or waves on

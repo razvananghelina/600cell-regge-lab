@@ -40,3 +40,13 @@ nodes, failed endpoints and any actual zero-load reflected pair. Only
 syntax and the registry guard were checked (**303 unique entries**), not
 the scientific audit. Its source was written with partial primary progress
 visible and is not represented as blind.
+
+## First geometric node failure preserved while the procedure continues
+
+The forward attempt at lambda=1/8 reached its frozen eight-correction cap
+with loaded max residual about **8.76481e-5**, not below 1e-38. The
+predetermined rule restored the last corrected node (the static loaded
+seed) and retried lambda=1/16. No tolerance or method was changed. This is
+an intermediate failure, not the terminal path result or a nonexistence
+claim. A checkpoint snapshot is committed with this entry to retain the
+first failure independently of the later live checkpoint updates.

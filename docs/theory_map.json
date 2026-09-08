@@ -1285,6 +1285,8 @@
         "for a physical rather than structural interpretation, an independently derived invariant observable or physical constraint carrier and spatial operator"
       ],
       "evidence": [
+        "docs/gravity/gravity_joint_turning_load_continuation_protocol.md",
+        "docs/gravity/gravity_joint_turning_load_continuation_execution_ledger.md",
         "docs/gravity/gravity_joint_turning_linearization_protocol.md",
         "docs/gravity/gravity_joint_turning_linearization_execution_ledger.md",
         "docs/gravity/gravity_joint_turning_linearization_result.md",
@@ -1325,7 +1327,7 @@
         "unapplied Newton ray nonlinear remainder conditioning not gauge",
         "boundary load continuation numerical auxiliary not physical time"
       ],
-      "next_test": "The off-static linearization/ray diagnostic is CLOSED: primary 9/9, independent 51/51, every H/A entry and all 18 ray residuals agree. Large nonlinear step remainders are corroborated, not a derivative discrepancy at the two endpoints. Original preparation remains 0/2, not a family no-go. Evaluate and preregister bounded different globalization for the SAME 224 equations; boundary-load continuation is a candidate, never physical time. Keep the clock and all internal/material equations, reach the original zero-momentum target, then independently audit any actual reflected pair. Do not repeat Hessian or static controls, extend the old cap without a new method, retune shape/source/clock, delete weak equations or infer waves from off-shell states."
+      "next_test": "The bounded fixed-clock boundary-load continuation is preregistered at f32f2f0 and RUNNING; read its execution ledger and confirm the actual session before any resume. It solves the SAME 224 target equations and does not accept intermediate auxiliary loads as histories. Preserve the first complete primary artifact before binding/running the prepared independent all-node and conditional pair audit. The off-static diagnostic is CLOSED (9/9 and 51/51), and the original capped procedure remains 0/2. No duplicate run, Hessian/static controls, clock/shape/source retuning, weak-equation deletion or waves on off-shell states."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",
