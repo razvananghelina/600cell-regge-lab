@@ -10,7 +10,18 @@ evidence.
 
 ## Current result
 
-**The failed solve's off-static derivatives are now corroborated:** the
+**A second bounded method also found no coupled history:** fixed-clock
+boundary-load continuation ended with **0/2 original targets**. Its
+primary controls pass `6/6` and the mechanically different audit passes
+`33/33`. Both orders reached only two auxiliary loaded nodes before the
+minimum-step rule stopped them. Those nodes and the failure residuals
+are corroborated, not physical pairs or a nonexistence theorem.
+Both executions are complete; no solver is running. Further numerical
+search requires new mathematical evidence about boundary compatibility,
+not another budget or parameter adjustment. See the
+[result and stopping boundary](docs/gravity/gravity_joint_turning_load_continuation_result.md).
+
+**The earlier direct solve's off-static derivatives are corroborated:** the
 full Hessian and residual Jacobian agree with an independent local
 finite-difference assembly at both failed endpoints (`9/9`, `51/51`).
 The independently reproduced Newton-step profiles have large nonlinear
@@ -24,8 +35,8 @@ Primary controls pass `8/8`, and independent first-gradient checks pass
 `13/13`, but the scientific outcome is **0/2 pairs found**. This is a
 corroborated bounded search failure, not a nonexistence theorem. No tolerance,
 source or clock was changed. Its endpoint derivative diagnostic is now
-completed above; another algorithm still needs a prospective protocol for
-the same equations. See the [result and exact limits](docs/gravity/gravity_joint_turning_pair_result.md).
+completed above; the separately preregistered load method and its audit
+have also now ended without a pair. See the [result and exact limits](docs/gravity/gravity_joint_turning_pair_result.md).
 
 **The joint geometry-matter derivative is now numerically regular:** the
 full 296-coordinate Hessian and all mixed terms agree between analytic

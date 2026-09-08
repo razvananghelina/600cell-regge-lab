@@ -86,7 +86,7 @@ flowchart TB
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
         NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
         NV["P-CENTERED-VERTEX-DUST<br/>temporal refinement alone fails"]
-        N7["P-WAVES<br/>ACTIVE: derivatives corroborated; joint history open"]
+        N7["P-WAVES<br/>ACTIVE: boundary compatibility; joint history open"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -262,7 +262,7 @@ purple node is the only active calculation.
 | `P-H3-JACOBI-INTERTWINING` | DERIVED | BOUNDED_NO_GO | Complete simultaneous diagonalization of the current recurrence by intrinsic `H_3` is false; the two independent routes have 24 common resolved-mixing cells | [intertwining result](gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md) |
 | `P-FULL-QEP-NONEXPANSION` | DERIVED | BOUNDED_NO_GO | The direct quadratic-polynomial route resolves roots outside `|z|=23/20` in all 28 mandatory cells; universal frozen strong nonexpansion is false | [full-QEP result](gravity/gravity_600cell_current_full_qep_replication_result.md) |
 | `P-CENTERED-VERTEX-DUST` | DERIVED | BOUNDED_NO_GO | The small concave-sector centered successor fails the free-particle criterion and its signed variation per unit time stays nonzero; temporal refinement alone cannot repair it | [finite-step test](gravity/gravity_centered_vertex_test_result.md); [temporal limit](gravity/gravity_vertex_temporal_residual_result.md) |
-| `P-WAVES` | OPEN | ACTIVE_GATE | First preparation found 0/2 pairs. The separate full off-static derivative/ray audit agrees, with large nonlinear remainders; it accepts no new iterate. Joint history and physical waves remain open | [bounded preparation](gravity/gravity_joint_turning_pair_result.md); [completed derivative diagnosis](gravity/gravity_joint_turning_linearization_result.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | Both direct and load-path methods found 0/2 pairs. The latter is corroborated (6/6 controls, 33/33 audit); no further solver before mathematical boundary-compatibility evidence. Joint history and physical waves remain open | [completed load-path result](gravity/gravity_joint_turning_load_continuation_result.md); [boundary question](gravity/gravity_joint_turning_boundary_compatibility_prior_art.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -378,15 +378,16 @@ It is not a no-go for Regge gravity or physical waves.
 
 ## Current decision path
 
-**Execution update, independent audit pending:** the bounded fixed-clock
-[load-continuation protocol](gravity/gravity_joint_turning_load_continuation_protocol.md)
-was preregistered at `f32f2f0` and its primary execution is COMPLETE:
-**6/6 controls, 0/2 original targets**, 3736.449 seconds. Both orders
-stopped at the frozen minimum-step boundary after correcting lambda=3/1024.
-Intermediate boundary loads are artificial numerical conditions, not
-histories. Read its [execution ledger](gravity/gravity_joint_turning_load_continuation_execution_ledger.md)
-before another action; do not restart the primary. Preserve its complete
-artifact before binding and running the prepared independent audit.
+**2026-09-08 current priority -- mathematical boundary compatibility:**
+the [load-path experiment](gravity/gravity_joint_turning_load_continuation_result.md)
+is COMPLETE and independently corroborated: **6/6 controls, 33/33 audit,
+0/2 original targets**. Both orders stopped at the frozen minimum-step
+boundary after correcting lambda=3/1024. Primary artifact `aebee15`
+preceded independent binding `ebb69b3` and audit artifact `900c8be`.
+Sessions 58812 and 48734 are terminal. Do not restart either or introduce
+another solver without new mathematical evidence about the same boundary
+problem. Read the [execution ledger](gravity/gravity_joint_turning_load_continuation_execution_ledger.md)
+before another action. No root search is running.
 The accompanying [boundary-compatibility review](gravity/gravity_joint_turning_boundary_compatibility_prior_art.md)
 states the unresolved image question and the limits of the relevant
 initial-data literature; it neither changes this run nor claims a no-go.
@@ -394,15 +395,18 @@ It also distinguishes original bulk stationarity from the full zero-
 postmomentum boundary preparation: a boundary-loaded node supplies
 neither the required target nor the actual junction equations. The
 two load orders have terminated at their frozen minimum-step limit.
-Neither order has an accepted zero-load pair. The independent audit has
-not yet run at this update; the primary outcome is not a family no-go.
+Neither order has an accepted zero-load pair. The six-state independent
+audit confirms the residuals, not absence of other solutions. The next
+question is whether zero belongs to the restricted postmomentum image,
+or which boundary data may legitimately be specified freely. This remains
+OPEN; no compatibility theorem has been proved by the failed searches.
 
 **2026-09-08 preceding diagnostic, CLOSED:** the off-static residual diagnostic is now
 CLOSED, primary **9/9**, independent **51/51**. All H/A entries and 18 ray
 residuals agree; the large nonlinear step remainders are corroborated.
 This accepts no new iterate and leaves the first nonlinear preparation at
 **0/2 pairs found**, not a family no-go. The resulting bounded
-boundary-load method has ALREADY completed its primary execution
+boundary-load method has ALREADY completed both executions
 as recorded above; do not start another copy. Keep the clock and all
 internal/material equations and require the original zero-momentum target.
 No unexplained cap extension, source/clock/shape retuning, repeated Hessian

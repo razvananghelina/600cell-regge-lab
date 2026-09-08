@@ -10,20 +10,28 @@ alone.
 
 ## Active route
 
-**Fixed-clock load continuation is RUNNING:** source/protocol `f32f2f0`,
-primary session **58812**, PID **552560**. The first forward attempt at
-lambda=1/8 missed its eight-correction gate and the frozen algorithm
-halved the load step. No physical target is accepted. The
-[new protocol](gravity_joint_turning_load_continuation_protocol.md) freezes
-one bounded Euler-predictor/Newton-corrector path for the SAME 224 target
-equations. Intermediate boundary loads are numerical auxiliaries, never
-physical histories. Read its
-[execution ledger](gravity_joint_turning_load_continuation_execution_ledger.md)
-before execution or resume. Independent source `eda79eb` is prepared but
-UNBOUND and NOT RUN; it must await the preserved terminal primary artifact.
-Check the actual session/PID before any restart. The running checkpoint
-contains full values; do not use its exponent-truncated console preview of
-the original residual for scientific claims.
+**Fixed-clock load continuation and audit are COMPLETE:** source/protocol
+`f32f2f0`, primary artifact `aebee15`, **6/6 controls and 0/2 original
+targets**, 3736.449 seconds. Independent binding `ebb69b3` followed primary
+preservation; first independent artifact `900c8be` passes **33/33**.
+Sessions **58812** and **48734** are terminal, exit 0. No computation is
+live. Both orders stopped at the minimum-step boundary after correcting
+lambda=1/512 and 3/1024; they made 10 attempts each and 66/63 corrections.
+The independent audit confirms all four loaded nodes and both failure
+residuals, not a physical pair or absence of other solutions.
+
+Read the [consolidated result](gravity_joint_turning_load_continuation_result.md)
+and [execution ledger](gravity_joint_turning_load_continuation_execution_ledger.md).
+Do not restart either solver or audit. The sole active route is now
+mathematical boundary compatibility: no further root search before a
+derived compatibility condition or a justified free-data prescription.
+The [review](gravity_joint_turning_boundary_compatibility_prior_art.md)
+defines the restricted postmomentum-image question but does not solve it.
+The current entry supersedes historical numerical next steps below.
+
+Current targeted checks: map **17/17**, layout **7/7**, registry-only
+**303 unique entries**. These are not a full-suite result. No full suite,
+PDF, push or further numerical search was run for this consolidation.
 
 **Off-static diagnostic completed and independently corroborated:**
 primary protocol/source `f1096c9`, first artifact `c9ad215`, **9/9**,
@@ -142,19 +150,19 @@ physically justified geometry-plus-matter history on the new carrier.
 The old branch-B correspondence and centered free-particle failures remain
 binding. This new fine interior fill does not override either negative.
 
-**Next actual task:** finish the now-preregistered bounded load continuation
-for the SAME 224-equation nonlinear preparation, preserve its first
-artifact and bind/run the separate independent node/pair audit.
-The endpoint derivative diagnostic is complete, not a reason to run another
-Hessian census. Boundary-load continuation is now under test, not physical
-time evolution: keep the clock and all internal and
-material equations, and require the original zero-momentum target at its
-end. Boundary compatibility and existence remain OPEN. No cap extension,
-clock/shape/source change, old static fill, successor census, or waves on
-off-shell states. A positive candidate would still need an independent
-full reflected-pair check, then continuation with inherited canonical data
-and no externally reimposed next duration. Keep all mixed terms; never
-delete a weak equation as gauge solely because it is weak off shell.
+**Next actual task:** mathematical analysis of the SAME boundary problem,
+not a third solver. Determine whether zero is in the restricted
+postmomentum image, or derive which data may be specified freely. Neither
+the local inverse nor the two bounded failures settles this. No
+compatibility theorem is claimed yet. A change of old shape, mean duration,
+target momenta or matter is a different problem requiring a physical
+justification and a new prospective protocol, not success of the old one.
+Both nonlinear methods and their audits are CLOSED. Keep every internal,
+material and boundary equation; do not delete weak equations as gauge.
+No cap extension, static fill, root census or waves on failed/loaded
+states. A future physical pair still needs direct full gluing and an
+independent audit before unreflected evolution with inherited canonical
+data and no externally reimposed next duration.
 
 Known trap: the static pre/post momenta are -tau*E/4 and +tau*E/4. A
 sign-flip homotopy can follow tau(lambda)=(1-2*lambda)*tau_0 to zero at
@@ -164,7 +172,7 @@ another nonstatic branch. No source retuning or silently fixed duration.
 Brown's matter law and canonical machinery are inputs, not discoveries.
 No coupled history, waves, c, G or physical tick is derived.
 
-Targeted consolidation governance passes map 17/17 (46 routes, 51 hard
+Earlier consolidation governance (historical) passed map 17/17 (46 routes, 51 hard
 edges), layout 7/7 and the registry-only guard with 297 unique entries.
 No scientific verifier ran in this governance check. These are not
 full-suite counts. No full suite, PDF or external push; lower counts

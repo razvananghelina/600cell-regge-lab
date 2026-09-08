@@ -625,7 +625,7 @@
       ],
       "depends_on": ["CTRL-PRESCRIBED-DUST-METRIC", "CTRL-MATERIAL-CURRENT-CARRIER"],
       "search_terms": ["joint geometry current Legendre derivative", "coupled Regge fluid Hessian 296 223 138", "material Schur mixed terms", "static canonical regularity not successor extendibility", "independent first gradient local scatter Hessian"],
-      "next_test": "Follow the sole active P-WAVES route and its fixed-clock boundary-load execution ledger. That bounded method has completed its primary execution, 6/6 controls and 0/2 original targets; do not launch another solver or rerun this local regularity control. Preserve its complete primary artifact before binding the prepared independent audit, which has not yet run. The original preparation remains 0/2 and its off-static diagnostic is closed (9/9 and 51/51). Local regularity does not establish existence or boundary compatibility; all original boundary and weak equations remain required."
+      "next_test": "Follow the sole active P-WAVES mathematical boundary-compatibility question. The fixed-clock load procedure is complete and corroborated (6/6 controls, 33/33 independent audit, 0/2 original targets); no solver or audit remains live. Do not rerun this local regularity control, the direct preparation or the load path. Derive a necessary compatibility condition or a justified free-data prescription before another numerical search. Pointwise canonical regularity alone does not establish existence for the fixed-shape, fixed-clock, zero-postmomentum boundary target."
     },
     {
       "id": "H-INFINITE-LIMIT",
@@ -1275,7 +1275,7 @@
       "branch": "physics-gates",
       "status": "OPEN",
       "route_state": "ACTIVE_GATE",
-      "claim": "The current finite-height Jacobi recurrence is canonical on the exact 719-dimensional global-scale quotient, but its frozen full QEP has certified expanding roots in every mandatory cell and intrinsic H3 does not diagonalize it. No physical spatial-frequency, gauge-invariant tensor/observable carrier, unit-circle dispersion or polarization count is yet derived.",
+      "claim": "The earlier reduced-source finite-height Jacobi recurrence is canonical on the exact 719-dimensional global-scale quotient, but its frozen full QEP has certified expanding roots in every mandatory cell and intrinsic H3 does not diagonalize it. The new full-current fine-carrier turning preparation has no pair found by either the direct or load-path procedure; the latter is independently corroborated, not a nonexistence theorem. No physical spatial-frequency, gauge-invariant tensor/observable carrier, unit-circle dispersion or polarization count is yet derived.",
       "scope": "Derive a physical constraint quotient or gauge-invariant tensor/curvature observable carrier and an action-derived spatial operator on the same carrier before pairing temporal roots with a wavenumber. Then classify unit-circle roots and long-wavelength dispersion without deleting the already certified expanding directions. Later-slab nonautonomous stability and refinement remain separate required interpretation tests.",
       "hypotheses": [
         "NH-SECOND-TANGENT",
@@ -1285,6 +1285,9 @@
         "for a physical rather than structural interpretation, an independently derived invariant observable or physical constraint carrier and spatial operator"
       ],
       "evidence": [
+        "docs/gravity/gravity_joint_turning_load_continuation_result.md",
+        "reproducible/gravity_joint_turning_load_continuation.json",
+        "reproducible/gravity_joint_turning_load_continuation_adversarial.json",
         "docs/gravity/gravity_joint_turning_boundary_compatibility_prior_art.md",
         "docs/gravity/gravity_joint_turning_load_continuation_protocol.md",
         "docs/gravity/gravity_joint_turning_load_continuation_execution_ledger.md",
@@ -1331,7 +1334,7 @@
         "thin sandwich positivity hypothesis not time symmetric existence theorem",
         "loaded bulk stationarity versus zero postmomentum boundary preparation"
       ],
-      "next_test": "The fixed-clock load procedure preregistered at f32f2f0 is primary-COMPLETE: 6/6 controls, 0/2 original targets, both orders ending at the minimum-step boundary with last corrected lambda=3/1024. Session 58812 is terminal. Preserve the completed primary artifact, then bind and run the prepared independent all-node and failed-endpoint audit; it has not yet run. Read the execution ledger before any action. The SAME 224 target equations remain; loaded bulk stationarity is not the zero-postmomentum preparation or a glued history. The off-static diagnostic is CLOSED (9/9 and 51/51), and the original capped procedure remains 0/2. No new solver without mathematical evidence about the restricted boundary problem; no restart, cap extension, clock/shape/source retuning, weak-equation deletion or waves on these states."
+      "next_test": "The load procedure and independent audit are COMPLETE: 6/6 and 33/33, with 0/2 original targets and no reflected pair; primary aebee15, binding ebb69b3, audit 900c8be. Both orders stopped at the frozen minimum-step boundary after lambda=3/1024. No calculation is live. Before any new root search, derive mathematical evidence about the restricted postmomentum image: a necessary compatibility condition or a physically justified identification of freely specifiable boundary data. The existing review defines this question but does not answer it. Keep the SAME 224-equation target and all original hypotheses when making claims about this negative; changing old shape, clock, momenta or matter is a different problem requiring a separate justification and protocol. Do not restart either solver/audit, extend caps, delete weak equations as gauge, or compute physical waves on these failed or boundary-loaded states."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",

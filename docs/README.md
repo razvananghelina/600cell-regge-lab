@@ -13,6 +13,13 @@ no-go results, repository-known controls, search aliases and the single
 active gate. The status note records the accepted checkpoint, complete
 hypotheses, exact artifact hashes and current numerical margins.
 
+Latest coupled-history result: the
+[bounded load procedure and independent audit](gravity/gravity_joint_turning_load_continuation_result.md)
+are complete (`6/6`, `33/33`), with **0/2 original targets**. No solver is
+live. The next active question is mathematical boundary compatibility,
+not another root search. Earlier dated chains below retain their scopes
+and must not override the current map or resume bookmark.
+
 Latest interpretation gates: the [branch-B closed-dust failure](gravity/gravity_600cell_branch_b_dust_correspondence_result.md)
 and the [vertex/central matter dictionary](gravity/gravity_600cell_dust_worldline_dictionary_result.md),
 now supplemented by the [interior versus singular-vertex particle test](gravity/gravity_600cell_particle_junction_result.md).
@@ -56,8 +63,8 @@ Read in this order:
 21. [complete canonical `K600 -> K0 -> K1` tangential chain](gravity/gravity_600cell_complete_nested_displacement_result.md).
 
 The chain proves the exact continuous limiting family and, by induction in a
-rigorous invariant region, a unique physical successor at every later finite
-step for the representative branch.  It does **not** prove convergence,
+rigorous invariant region, a unique admissible successor at every later finite
+step for the representative reduced-model branch.  It does **not** prove convergence,
 infinite total proper duration or completeness.  The complete-domain finite
 census finds 36 distinct depth-four signatures and leaves 1080 diagnostic
 inputs with a branch live outside that region.  Generic incoming-state
@@ -91,8 +98,9 @@ codimension. Weak but nonzero pseudo-constraint directions cannot be deleted
 by a fitted threshold. The physical mode interpretation therefore remains
 **OPEN**, but rerunning a quotient on the same fixed carrier is closed.
 
-The single active gate is constraint restoration under a coherent refinement
-or improved-action family.  The complete canonical configuration-carrier
+At that earlier stage the active gate was constraint restoration under a
+coherent refinement or improved-action family; the current active gate is
+given above and in the authoritative map. The complete configuration-carrier
 subgate has passed: normalized projected-face and midpoint derivatives give
 an exact-left-inverse `K600 -> K0 -> K1` chain for all 360 original spatial
 tangential directions, while the second link separately transports all 7920

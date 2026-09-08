@@ -187,3 +187,27 @@ by this commit before consolidation. Independent SHA256:
 `b6a8798f641ea196ca7846f71d77beb2cd9b7ac5bdf1ca56022ffb0f589ab2d9`.
 Both scientific sessions are terminal. No primary or audit is restarted;
 no full suite, new solver, parameter scan, PDF or push was run.
+
+## Consolidation and the next-work boundary
+
+The first independent artifact is preserved at **`900c8be`**. The
+[consolidated result](gravity_joint_turning_load_continuation_result.md),
+both authoritative maps, Mermaid source, README and resume bookmark are
+updated together. No current pointer describes a live solver or an
+unexecuted audit. The next work is mathematical boundary compatibility,
+not a third numerical method; no compatibility theorem is claimed yet.
+
+Targeted governance passed **map 17/17**, **layout 7/7**, and the
+registry-only guard with **303 unique entries**. Each new scientific
+verifier occurs once. A read-only summary helper initially used a relative
+artifact path after the registry prefix changed its working directory;
+that caused FileNotFoundError after the registry check had passed. Reading
+the same saved artifact by absolute path completed the summary without
+rerunning science or changing data. It confirms that all recorded trial
+rejections were residual nondecreases, including all thirteen final
+backtracking trials in each order. Neither scientific run failed a test.
+
+The previous goal work was progress: completed primary/audit evidence and
+consolidation, not a blocked wait. The broad physical objective remains
+unachieved. Numerical controls and loaded nodes must not be presented as
+new physical dynamics, a uniquely selected state or a theory of nature.
