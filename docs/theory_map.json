@@ -1328,9 +1328,10 @@
         "unapplied Newton ray nonlinear remainder conditioning not gauge",
         "boundary load continuation numerical auxiliary not physical time",
         "restricted postmomentum image boundary compatibility fixed old shape",
-        "thin sandwich positivity hypothesis not time symmetric existence theorem"
+        "thin sandwich positivity hypothesis not time symmetric existence theorem",
+        "loaded bulk stationarity versus zero postmomentum boundary preparation"
       ],
-      "next_test": "The bounded fixed-clock boundary-load continuation is preregistered at f32f2f0 and RUNNING; read its execution ledger and confirm the actual session before any resume. It solves the SAME 224 target equations and does not accept intermediate auxiliary loads as histories. Preserve the first complete primary artifact before binding/running the prepared independent all-node and conditional pair audit. The off-static diagnostic is CLOSED (9/9 and 51/51), and the original capped procedure remains 0/2. No duplicate run, Hessian/static controls, clock/shape/source retuning, weak-equation deletion or waves on off-shell states."
+      "next_test": "The bounded fixed-clock boundary-load continuation was preregistered at f32f2f0. Its forward order has terminated at the minimum-step boundary with last corrected lambda=3/1024; the mandatory reverse order is RUNNING. Read the execution ledger and confirm the actual session before any resume. The SAME 224 target equations remain; loaded bulk stationarity is not the zero-postmomentum preparation or a glued history. Preserve the first complete primary artifact before binding/running the prepared independent all-node and conditional pair audit. The off-static diagnostic is CLOSED (9/9 and 51/51), and the original capped procedure remains 0/2. No duplicate run, Hessian/static controls, clock/shape/source retuning, weak-equation deletion or waves on off-shell states."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",

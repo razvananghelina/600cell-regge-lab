@@ -92,3 +92,10 @@ The SAME live session has proceeded to the mandatory reverse product
 order from its own frozen static seed. This is the second preregistered
 case, not a restart or an added seed. No primary final artifact exists
 yet, so the independent verifier remains UNBOUND and unexecuted.
+
+The review now makes explicit that boundary loading leaves the original
+internal equations unchanged. This is a clarification of the frozen
+problem, not a relaxation: interior stationarity at different momenta
+does not solve the turning preparation or establish a glued history.
+Both authoritative maps retain that distinction and the current live
+reverse-order pointer. No new numerical experiment was introduced.

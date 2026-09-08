@@ -88,6 +88,30 @@ need a bound on this whole declared stationary set (or on an explicitly
 specified component), not a list of failed solvers. A positive claim
 still needs a complete candidate and the independent action equations.
 
+## Bulk stationarity is not the full boundary preparation
+
+**STRUCTURAL -- variational distinction, not a new acceptance claim.**
+For the unchanged differentiable action in the stated physical domain,
+the artificial linear term is supported only on the 50 new geometric
+boundary coordinates. At an EXACT loaded root all 150 original internal
+equations and the 23 new relative-mass momentum equations still hold.
+Only the 50 new geometric momenta take the prescribed nonzero loaded
+values instead of the required zero values. Thus such a root is an
+interior-stationary slab with different canonical boundary data; it is
+not a solution of the original turning boundary-value problem.
+
+The phrase "not an original on-shell slab" in the running protocol is
+understood relative to that FULL boundary preparation. It must not be
+read as saying that the load modifies the bulk gravitational or material
+equations. Conversely, interior stationarity is insufficient to promote
+a loaded node to a two-slab history: the actual 73 junction equations
+still have to hold. Lambda does not supply that gluing or a time map.
+The fraction of load removed is not a fraction of physics established.
+
+This algebraic distinction does not accept the observed finite-precision
+nodes before their frozen independent audit, change any acceptance gate,
+or authorize replacing the failed target with an easier boundary target.
+
 ## Action boundary
 
 **OPEN:** characterize the restricted image or derive a necessary

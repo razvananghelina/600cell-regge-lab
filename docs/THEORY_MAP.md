@@ -388,6 +388,12 @@ independent audit before the completed primary artifact is preserved.
 The accompanying [boundary-compatibility review](gravity/gravity_joint_turning_boundary_compatibility_prior_art.md)
 states the unresolved image question and the limits of the relevant
 initial-data literature; it neither changes this run nor claims a no-go.
+It also distinguishes original bulk stationarity from the full zero-
+postmomentum boundary preparation: a boundary-loaded node supplies
+neither the required target nor the actual junction equations. The
+forward load order has terminated at its frozen minimum-step limit;
+the mandatory reverse order remains live. Neither order has an accepted
+zero-load pair at this update.
 
 **2026-09-08 current priority:** the off-static residual diagnostic is now
 CLOSED, primary **9/9**, independent **51/51**. All H/A entries and 18 ray
