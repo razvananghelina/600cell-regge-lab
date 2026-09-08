@@ -10,6 +10,14 @@ evidence.
 
 ## Current result
 
+**The first full nonlinear preparation found no history:** both frozen
+24-step Newton attempts ended above the required residual threshold.
+Primary controls pass `8/8`, and independent first-gradient checks pass
+`13/13`, but the scientific outcome is **0/2 pairs found**. This is a
+corroborated bounded search failure, not a nonexistence theorem. No tolerance,
+source or clock was changed. Diagnose the failed residual map before any
+new search; see the [result and exact limits](docs/gravity/gravity_joint_turning_pair_result.md).
+
 **The joint geometry-matter derivative is now numerically regular:** the
 full 296-coordinate Hessian and all mixed terms agree between analytic
 `28/28` and independent first-gradient `13/13` audits. Both product orders

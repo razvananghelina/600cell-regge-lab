@@ -1,6 +1,12 @@
 # Hard-dependency audit
 
-Date: 2026-08-24; updated 2026-09-07.
+Date: 2026-08-24; updated 2026-09-08.
+
+The 2026-09-08 nonlinear preparation outcome is recorded under P-WAVES:
+0/2 pairs found by its capped procedure, not a family nonexistence theorem.
+It adds no constructor or hard dependency. The graph remains 46 routes /
+51 hard edges; P-WAVES is still the sole active gate. A failed solver
+procedure is not an upstream mathematical object needed to define waves.
 
 ## Purpose
 

@@ -89,3 +89,18 @@ The final output and checkpoint are identical, SHA256
 `20c523f2130e69fad456966c5fdedc928b05e8110ca5ed1a60da286bed9ce145`.
 This full evidence is preserved BEFORE binding the independent source to
 the completed artifact and executing it. No coupled solution is accepted.
+
+## Independent execution: terminal
+
+Complete primary commit: `bebcb18`. Independent artifact binding/source:
+`df1e396`, after the prospective independent scope at `e1b4c7b`.
+The first independent execution, session **59918**, exited **0**, **13/13**.
+It independently reproduces all 296 endpoint first derivatives and both
+nonzero normalized residuals. Worst-entry differences are 2.66e-55 and
+6.08e-57; neither endpoint is accepted as a pair. The independent program
+did not run Newton or use the new nonlinear engine/Hessian.
+
+Independent artifact commit: `599eedf`, SHA256
+`79df6a446eec269094f3e838d3b366730f729bd940026ff1a2293fd1e1ee5b4c`.
+All executions are terminal. See the
+[consolidated bounded result](gravity_joint_turning_pair_result.md).

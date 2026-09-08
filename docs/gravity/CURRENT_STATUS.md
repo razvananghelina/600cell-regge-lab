@@ -1,6 +1,6 @@
 # Current gravity status
 
-Updated: 2026-09-07
+Updated: 2026-09-08
 
 This is the authoritative resume bookmark for the active gravity route.  Read
 `CLAUDE.md`, `docs/THEORY_MAP.md`, this file, `git status --short`, and the
@@ -10,7 +10,7 @@ alone.
 
 ## Active route
 
-**2026-09-08 nonlinear primary completed, independent audit pending:** the
+**2026-09-08 nonlinear preparation completed and independently audited:** the
 [turning-pair protocol](gravity_joint_turning_pair_protocol.md) and registered
 source were committed before execution at `e822722`. Session **24455** /
 PID **402782** is terminal (exit 0; 1915.584 seconds). BOTH orders reached
@@ -18,7 +18,10 @@ their 24-iteration caps: residuals 0.0353514705 / 0.0101240100, against
 1e-28. Primary controls **8/8**, scientific outcome **0/2 pairs found**.
 No 90-digit solve or reflected pair was reached. A mid-run snapshot is
 preserved at `95a42db`; the final artifact now supersedes it. Do not restart
-the solver. The independent scope/source is at `e1b4c7b`, not yet executed.
+the solver. Primary artifact `bebcb18`; independent binding `df1e396`,
+artifact `599eedf`, **13/13**, session **59918** terminal, exit 0. Independent
+first gradients corroborate both nonzero residuals; no pair is accepted.
+See the [consolidated result](gravity_joint_turning_pair_result.md).
 This explicitly changes initial
 preparation to a reflection-symmetric pair with an outer shooting scale;
 it is not a successor from the old static postmomentum. All 223 action
@@ -108,13 +111,15 @@ physically justified geometry-plus-matter history on the new carrier.
 The old branch-B correspondence and centered free-particle failures remain
 binding. This new fine interior fill does not override either negative.
 
-**Next actual task:** use the full JOINT geometry-current successor on the
-accepted fine seed, with 223 equations or the complete 138-equation matter
-reduction. Coupled local numerical regularity is now corroborated. Examine
-incoming-state admissibility and a nonlinear positive-height history; do not substitute another
-finite-current control, static refinement or old successor census.
-Keep incoming mass AND its conjugate potential, all geometric and mixed
-current terms, the nonzero mass class and strict future timelikeness.
+**Next actual task:** diagnose the SAME failed nonlinear preparation before
+another root search: corroborate the off-static residual linearization and
+assess boundary-data compatibility. The endpoint first-gradient audit does
+not verify every arbitrary-current Hessian entry along Newton's path or
+prove absence of roots. No cap extension, clock/shape/source change, old
+static fill, successor census, or waves on these off-shell states. A new
+algorithm needs a concrete diagnosis and prospective protocol. Keep all
+geometric/matter equations and mixed terms; never delete a weak direction
+as gauge solely because it is weak off shell.
 
 Known trap: the static pre/post momenta are -tau*E/4 and +tau*E/4. A
 sign-flip homotopy can follow tau(lambda)=(1-2*lambda)*tau_0 to zero at
@@ -128,7 +133,10 @@ Targeted consolidation governance passes map 17/17 (46 routes, 51 hard
 edges), layout 7/7 and the registry-only guard with 297 unique entries.
 No scientific verifier ran in this governance check. These are not
 full-suite counts. No full suite, PDF or external push; lower counts
-are historical.
+are historical. The 2026-09-08 turning-pair consolidation likewise passes
+map 17/17 (46 routes, 51 hard edges), layout 7/7 and registry-only **299**
+unique entries. Only these targeted governance checks followed the two new
+scientific executions; no full suite or old scientific test was run.
 
 **Latest accepted spatial equation result:**
 [conserved-material fine initial metric](gravity_intrinsic_fine_initial_metric_result.md),

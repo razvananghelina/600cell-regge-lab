@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated": "2026-09-07",
+  "updated": "2026-09-08",
   "authority": "docs/THEORY_MAP.md",
   "active_gate": "P-WAVES",
   "status_labels": [
@@ -625,7 +625,7 @@
       ],
       "depends_on": ["CTRL-PRESCRIBED-DUST-METRIC", "CTRL-MATERIAL-CURRENT-CARRIER"],
       "search_terms": ["joint geometry current Legendre derivative", "coupled Regge fluid Hessian 296 223 138", "material Schur mixed terms", "static canonical regularity not successor extendibility", "independent first gradient local scatter Hessian"],
-      "next_test": "Construct a nonlinear positive-height on-shell history with all material/geometric junction equations and inherited momenta. Declare physical boundary/center data prospectively; no source reset, fitted target momentum, hidden fixed lapse, old static sign-flip homotopy or another Hessian census."
+      "next_test": "The first full nonlinear turning-pair preparation found 0/2 pairs in its frozen Newton budget, with independently corroborated endpoint gradients. Diagnose the SAME off-static residual map and boundary-data compatibility before another root search. Local static regularity does not imply this zero-momentum target lies in its invertible neighborhood. Do not rerun the capped attempts or alter clock, shape, source or weak equations to pass."
     },
     {
       "id": "H-INFINITE-LIMIT",
@@ -1285,6 +1285,10 @@
         "for a physical rather than structural interpretation, an independently derived invariant observable or physical constraint carrier and spatial operator"
       ],
       "evidence": [
+        "docs/gravity/gravity_joint_turning_pair_result.md",
+        "docs/gravity/gravity_joint_turning_pair_execution_ledger.md",
+        "reproducible/gravity_joint_turning_pair.json",
+        "reproducible/gravity_joint_turning_pair_adversarial.json",
         "docs/gravity/gravity_600cell_finite_height_constraint_quotient_result.md",
         "docs/gravity/gravity_600cell_finite_height_full_boundary_tangent_result.md",
         "docs/gravity/gravity_600cell_dust_three_slice_jacobi_result.md",
@@ -1307,9 +1311,13 @@
         "600-cell graviton",
         "anisotropic propagation",
         "spatial tensor Laplacian",
-        "finite-height Jacobi modes"
+        "finite-height Jacobi modes",
+        "nonlinear geometry current turning pair",
+        "zero postmomentum time reflection preparation",
+        "224 equations 24 Newton iterations zero pairs found",
+        "off static residual map bounded solver failure not nonexistence"
       ],
-      "next_test": "CTRL-JOINT-CANONICAL now corroborates full local numerical regularity, 28/28 plus independent 13/13. Next is a nonlinear positive-height geometry-current history with inherited momenta and every interface equation, not another derivative census. Declare boundary/center data without fitting; preserve mass, potential-dust scope and the timelike domain. The known static sign-flip tau collapse is not a new successor test. No full suite, old controls, static refinement or waves on an unvalidated history."
+      "next_test": "The full nonlinear turning-pair procedure is terminal: 0/2 pairs found, controls 8/8, independent endpoint gradient audit 13/13. This is not a family no-go. Diagnose the SAME failed off-static residual linearization and boundary-data compatibility before another algorithm, with a new prospective protocol justified by that diagnosis. Do not extend the old cap, change clock/shape/source, remove weak equations, rerun static controls, or infer waves from off-shell states."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",
