@@ -11,6 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 os.chdir(HERE)
 
 scripts = [
+    "verify_gravity_joint_turning_pair_adversarial.py",
     "verify_gravity_joint_turning_pair.py",
     "verify_gravity_joint_current_legendre_adversarial.py",
     "verify_gravity_joint_current_legendre.py",
@@ -357,6 +358,7 @@ if (
 
 DEFAULT_TIMEOUT = 300
 SCRIPT_TIMEOUTS = {
+    "verify_gravity_joint_turning_pair_adversarial.py": 1800,
     "verify_gravity_joint_turning_pair.py": 14400,
     "verify_gravity_joint_current_legendre_adversarial.py": 7200,
     "verify_gravity_joint_current_legendre.py": 3600,
