@@ -50,3 +50,30 @@ seed) and retried lambda=1/16. No tolerance or method was changed. This is
 an intermediate failure, not the terminal path result or a nonexistence
 claim. A checkpoint snapshot is committed with this entry to retain the
 first failure independently of the later live checkpoint updates.
+
+## Boundary-compatibility literature review during the live wait
+
+The [review](gravity_joint_turning_boundary_compatibility_prior_art.md)
+distinguishes the restricted postmomentum image from the already tested
+local canonical derivative. It also records the initial-data and
+thin-sandwich hypotheses that prevent importing an automatic existence
+claim. This is not a new numerical test or a diagnosis of the still-live
+run. The primary algorithm and independent acceptance protocol are
+unchanged; the independent artifact remains UNBOUND.
+
+## First two corrected auxiliary nodes, not physical acceptance
+
+The previous status turn was a **verified wait**: session 58812 and PID
+552560 were both confirmed live, without restarting the process. The
+forward order has now corrected lambda=1/512 and lambda=3/1024 after
+larger attempted steps failed. Their primary loaded max residuals are
+approximately 9.04975e-45 and 6.21489e-44, respectively, below the frozen
+1e-38 gate. The corresponding ORIGINAL residual norms remain about
+0.701640 and 0.700953. The fixed material duration remains 0.001.
+
+Only 3/1024 of the auxiliary boundary load has been removed at the last
+corrected node. This is not a fraction of physical time or a physical
+history. The run is continuing under its original minimum-step and
+correction caps. No zero-load target or reflected pair is claimed; the
+independent audit still has not run. This commit preserves a live
+checkpoint snapshot, not the final artifact required for audit binding.

@@ -385,6 +385,9 @@ artificial numerical conditions, not histories. No zero-load pair is
 accepted. Read its [live ledger](gravity/gravity_joint_turning_load_continuation_execution_ledger.md)
 before another action; do not start a duplicate or run the UNBOUND
 independent audit before the completed primary artifact is preserved.
+The accompanying [boundary-compatibility review](gravity/gravity_joint_turning_boundary_compatibility_prior_art.md)
+states the unresolved image question and the limits of the relevant
+initial-data literature; it neither changes this run nor claims a no-go.
 
 **2026-09-08 current priority:** the off-static residual diagnostic is now
 CLOSED, primary **9/9**, independent **51/51**. All H/A entries and 18 ray
