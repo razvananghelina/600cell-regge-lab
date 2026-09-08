@@ -124,3 +124,29 @@ The near-equal ORIGINAL norms at equal lambda in the two orders are not
 evidence of equal geometries: the imposed load already fixes those
 residual values at a corrected node. No equivalence or new physical
 signal is inferred from that agreement.
+
+## Completed first primary execution, before independent binding
+
+Session **58812** is terminal, exit 0; PID **552560** is no longer live.
+The frozen procedure completed in **3736.449 seconds**, with **6/6
+controls** and **0/2 original zero-load targets or reflected pairs**.
+Both orders have corrected nodes at lambda=1/512 and 3/1024. Each made
+10 attempted nodes; forward used 66 Newton corrections, reverse 63.
+Both ended because another retry would require a step below 1/1024.
+The failed attempt at lambda=1/256 in each order rejected all thirteen
+backtracking factors. Neither precision refinement nor actual reflected
+pair evaluation was reached.
+
+At the last fully evaluated states the loaded norms are approximately
+7.70801e-7 (forward) and 1.03499e-6 (reverse). The ORIGINAL norms remain
+0.700267 in both cases, not below the original acceptance threshold.
+The intermediate nodes are provisional pending the independent audit.
+No fold, nonexistence, physical-history or novelty claim follows.
+
+The first complete primary artifact and its identical checkpoint are
+preserved by this commit BEFORE binding the independent verifier.
+Primary SHA256:
+`b31aa4a586bf78f0ff93441cc62d2a6cbbfc4b49ddc180f676d46b3ec11b2b73`.
+The independent source is still UNBOUND and has NOT RUN. Do not restart
+the primary. The earlier goal work combined preserved auxiliary-node
+progress with verified waits, rather than a blocked or abandoned run.

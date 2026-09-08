@@ -378,29 +378,31 @@ It is not a no-go for Regge gravity or physical waves.
 
 ## Current decision path
 
-**Live execution update:** the bounded fixed-clock
+**Execution update, independent audit pending:** the bounded fixed-clock
 [load-continuation protocol](gravity/gravity_joint_turning_load_continuation_protocol.md)
-is preregistered at `f32f2f0` and running. Intermediate boundary loads are
-artificial numerical conditions, not histories. No zero-load pair is
-accepted. Read its [live ledger](gravity/gravity_joint_turning_load_continuation_execution_ledger.md)
-before another action; do not start a duplicate or run the UNBOUND
-independent audit before the completed primary artifact is preserved.
+was preregistered at `f32f2f0` and its primary execution is COMPLETE:
+**6/6 controls, 0/2 original targets**, 3736.449 seconds. Both orders
+stopped at the frozen minimum-step boundary after correcting lambda=3/1024.
+Intermediate boundary loads are artificial numerical conditions, not
+histories. Read its [execution ledger](gravity/gravity_joint_turning_load_continuation_execution_ledger.md)
+before another action; do not restart the primary. Preserve its complete
+artifact before binding and running the prepared independent audit.
 The accompanying [boundary-compatibility review](gravity/gravity_joint_turning_boundary_compatibility_prior_art.md)
 states the unresolved image question and the limits of the relevant
 initial-data literature; it neither changes this run nor claims a no-go.
 It also distinguishes original bulk stationarity from the full zero-
 postmomentum boundary preparation: a boundary-loaded node supplies
 neither the required target nor the actual junction equations. The
-forward load order has terminated at its frozen minimum-step limit;
-the mandatory reverse order remains live. Neither order has an accepted
-zero-load pair at this update.
+two load orders have terminated at their frozen minimum-step limit.
+Neither order has an accepted zero-load pair. The independent audit has
+not yet run at this update; the primary outcome is not a family no-go.
 
 **2026-09-08 preceding diagnostic, CLOSED:** the off-static residual diagnostic is now
 CLOSED, primary **9/9**, independent **51/51**. All H/A entries and 18 ray
 residuals agree; the large nonlinear step remainders are corroborated.
 This accepts no new iterate and leaves the first nonlinear preparation at
 **0/2 pairs found**, not a family no-go. The resulting bounded
-boundary-load method has ALREADY been preregistered and is being executed
+boundary-load method has ALREADY completed its primary execution
 as recorded above; do not start another copy. Keep the clock and all
 internal/material equations and require the original zero-momentum target.
 No unexplained cap extension, source/clock/shape retuning, repeated Hessian
