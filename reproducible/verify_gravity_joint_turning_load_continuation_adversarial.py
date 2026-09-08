@@ -17,7 +17,7 @@ OUTPUT = HERE / "gravity_joint_turning_load_continuation_adversarial.json"
 CHECKPOINT = HERE / "gravity_joint_turning_load_continuation_adversarial_checkpoint.json"
 PRIMARY = "reproducible/gravity_joint_turning_load_continuation.json"
 # Bind ONLY after preserving the completed first primary execution in git.
-PRIMARY_HASH = "UNBOUND_PRIMARY_NOT_YET_COMPLETED"
+PRIMARY_HASH = "b31aa4a586bf78f0ff93441cc62d2a6cbbfc4b49ddc180f676d46b3ec11b2b73"
 FROZEN = dict(endpoint.FROZEN)
 FROZEN.update({
     "docs/gravity/gravity_joint_turning_load_continuation_protocol.md":

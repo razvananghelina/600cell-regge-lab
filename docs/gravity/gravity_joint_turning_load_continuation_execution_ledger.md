@@ -150,3 +150,17 @@ Primary SHA256:
 The independent source is still UNBOUND and has NOT RUN. Do not restart
 the primary. The earlier goal work combined preserved auxiliary-node
 progress with verified waits, rather than a blocked or abandoned run.
+
+## Independent binding, before execution
+
+The complete first primary artifact is preserved at **`aebee15`**.
+Only now is the prepared independent verifier bound to its literal
+SHA256 above. No scientific code or acceptance threshold is changed;
+the single binding constant replaces the prospective UNBOUND marker.
+The audit will cover all four corrected nonzero-load nodes and the two
+last fully evaluated failure endpoints at 100 digits, with the frozen
+normal-flux reconstruction and all-component first-gradient comparison.
+No actual pair exists for a conditional reflection audit.
+
+At this binding commit the independent execution has NOT STARTED.
+The primary source/protocol and all earlier artifacts remain frozen.
