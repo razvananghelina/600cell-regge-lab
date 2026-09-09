@@ -1,6 +1,6 @@
 # Current gravity status
 
-Updated: 2026-09-08
+Updated: 2026-09-09
 
 This is the authoritative resume bookmark for the active gravity route.  Read
 `CLAUDE.md`, `docs/THEORY_MAP.md`, this file, `git status --short`, and the
@@ -9,6 +9,37 @@ acceptance from an uncommitted artifact, a dimension match, or a modular rank
 alone.
 
 ## Active route
+
+**Exact clock/scale reduction is COMPLETE and corroborated:**
+[proof and limits](gravity_joint_clock_reduction_result.md), protocol/source
+`5a0a8df`, first primary `2712b45` (**22/22**), independent binding
+`bd79a0c`, first independent `63efecd` (**20/20**). All are terminal, exit 0.
+The SAME fixed-M, fixed-T0, fixed-old-shape turning preparation is equivalent
+to `grad(Phi)=0` in 223 normalized variables, with
+`Phi=g-m^2/(2*kappa)`, `L=-kappa/m` and `kappa=8*pi*M*T0`.
+This is DERIVED conditional algebra, not a critical-point existence theorem,
+physical pair or selected tick. A naive substituted-action shortcut fails
+an exact known-answer control. M and T0 remain supplied inputs.
+
+The next mathematical task is to seek a useful bound or construction from
+the matter and geometric stationarity conditions of Phi. Do NOT immediately
+minimize it or start another solver: no minimum, coercivity or existence is
+proved. The earlier local matter regularity is not a global existence
+result. Retain all the original hypotheses and physical gluing requirements.
+No scientific process is live. Do not restart either old nonlinear method.
+This entry supersedes the earlier statement that the scale elimination
+itself was unknown; the existence/boundary-compatibility question stays open.
+
+Operational artifact-preservation follow-up `606d2e2` reran ONLY these two
+cheap algebra scripts, still 22/22 and 20/20, with both first-artifact hashes
+unchanged. Session 51563 is terminal, exit 0. This is write-guard validation,
+not another independent science result. No old solver, full suite or PDF ran.
+
+Current targeted governance: map **17/17** (46 routes, 51 hard edges), layout
+**7/7**, actual registry-only guard **305 unique entries**, session 22174
+terminal exit 0. No scientific scripts were launched by that registry check.
+These are not full-suite counts. Both maps, Mermaid source and public status
+are consolidated together; no PDF/SVG rebuild or external push.
 
 **Fixed-clock load continuation and audit are COMPLETE:** source/protocol
 `f32f2f0`, primary artifact `aebee15`, **6/6 controls and 0/2 original
@@ -29,7 +60,7 @@ The [review](gravity_joint_turning_boundary_compatibility_prior_art.md)
 defines the restricted postmomentum-image question but does not solve it.
 The current entry supersedes historical numerical next steps below.
 
-Current targeted checks: map **17/17**, layout **7/7**, registry-only
+Earlier load-consolidation checks: map **17/17**, layout **7/7**, registry-only
 **303 unique entries**. These are not a full-suite result. No full suite,
 PDF, push or further numerical search was run for this consolidation.
 

@@ -145,6 +145,7 @@ different completed checks. No prior nonlinear process was restarted.
 | `2712b45` | First primary artifact preserved, 22/22, exit 0 |
 | `bd79a0c` | Independent source registered and bound AFTER primary preservation |
 | `63efecd` | First independent artifact preserved, 20/20, exit 0 |
+| `606d2e2` | Proof recorded; output-preservation-only source update, before write-guard validation |
 
 Primary artifact SHA256:
 `67493eaa71bd329f901d5fb02bad3a75e653fb73f7fe66cedb53b02fef9e8ee5`.
@@ -163,6 +164,12 @@ anchor is updated explicitly. The original execution sources remain in
 the listed commits and the immutable JSON records. Validation of this
 write guard is recorded in the consolidation, not counted as another
 independent scientific result.
+
+That focused validation is now complete: session 51563 exited 0 with
+22/22 and 20/20 again, and the two first-artifact SHA256 values above
+remained unchanged. The algebra was not modified and no earlier physical
+experiment was rerun. These are operational repeat checks, not an added
+replication claim.
 
 The post-result literature search used "Regge fixed clock scale action",
 "dust integrating factor action gravity" and "variational principle
@@ -197,3 +204,9 @@ Newton search: stationary points need not be minima, and none is proved.
 The physical goal is unchanged and unachieved. No full suite, PDF, external
 push, new carrier evaluation, root search, cap extension or parameter scan
 is part of this result.
+
+Consolidation checks: map **17/17** (46 routes, 51 hard edges), layout
+**7/7**, actual registry-only coverage guard **305 entries, 305 unique**.
+Session 22174 is terminal, exit 0. These are targeted governance checks,
+not a full-suite pass count. Both map files and the Mermaid source are
+updated with this consolidation; rendered PDF/SVG snapshots remain stale.

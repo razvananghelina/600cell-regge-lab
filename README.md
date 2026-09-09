@@ -10,6 +10,15 @@ evidence.
 
 ## Current result
 
+**The clock can now be eliminated exactly, but existence is still open:**
+for the unchanged fixed-mass boundary preparation, the 224 equations are
+equivalent to stationarity of one functional in 223 normalized variables.
+Exact differentiation (`22/22`) and a separately implemented coefficient
+audit (`20/20`) agree. The duration remains an external input; no physical
+history or tick follows from this algebra. The next task is a mathematical
+compatibility bound, not another solver. See the
+[proof, counterexamples and limits](docs/gravity/gravity_joint_clock_reduction_result.md).
+
 **A second bounded method also found no coupled history:** fixed-clock
 boundary-load continuation ended with **0/2 original targets**. Its
 primary controls pass `6/6` and the mechanically different audit passes

@@ -1,6 +1,6 @@
 # Authoritative theory map
 
-Updated: 2026-09-08
+Updated: 2026-09-09
 
 This is the navigation and duplication-control map for the active public
 600-cell Regge programme.  It is not a promotional summary.  Every route has
@@ -86,7 +86,7 @@ flowchart TB
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
         NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
         NV["P-CENTERED-VERTEX-DUST<br/>temporal refinement alone fails"]
-        N7["P-WAVES<br/>ACTIVE: boundary compatibility; joint history open"]
+        N7["P-WAVES<br/>clock eliminated exactly; critical point OPEN"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -378,7 +378,24 @@ It is not a no-go for Regge gravity or physical waves.
 
 ## Current decision path
 
-**2026-09-08 current priority -- mathematical boundary compatibility:**
+**2026-09-09 current priority -- critical-point compatibility, not a solver:**
+the [fixed-clock scale reduction](gravity/gravity_joint_clock_reduction_result.md)
+passes exact **22/22** and a mechanically distinct arbitrary-jet **20/20**.
+Under the unchanged fixed-M, fixed-old-shape, zero-postmomentum hypotheses,
+all 224 equations are equivalent to `grad(Phi)=0` in 223 normalized
+coordinates, with `Phi=g-m^2/(2*kappa)` and `L=-kappa/m`.
+Here `kappa=8*pi*M*T0`; M and T0 remain supplied. This is a DERIVED
+conditional algebra result, not an emergent clock or an existing history.
+The naive clock-substituted action gives different, incorrect equations;
+an exact control detects its false root. No critical point on the actual
+carrier, minimum, coercive bound or physical mode is established.
+Next examine the matter/geometric stationarity conditions for a useful
+compatibility bound or justified construction. This rewriting alone does
+not authorize another root search. First evidence: protocol/source
+`5a0a8df`, primary `2712b45`, independent binding `bd79a0c`, audit `63efecd`.
+Both algebra executions are terminal; no numerical search was started.
+
+**2026-09-08 preceding bounded searches, CLOSED:**
 the [load-path experiment](gravity/gravity_joint_turning_load_continuation_result.md)
 is COMPLETE and independently corroborated: **6/6 controls, 33/33 audit,
 0/2 original targets**. Both orders stopped at the frozen minimum-step

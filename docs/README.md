@@ -13,7 +13,12 @@ no-go results, repository-known controls, search aliases and the single
 active gate. The status note records the accepted checkpoint, complete
 hypotheses, exact artifact hashes and current numerical margins.
 
-Latest coupled-history result: the
+Latest mathematical result: [exact fixed-clock scale reduction](gravity/gravity_joint_clock_reduction_result.md),
+`22/22` and independent arbitrary-jet `20/20`. The same boundary problem
+becomes a critical-point question for an explicit functional. Existence,
+history and a physical tick remain open; no new root search is authorized.
+
+Latest coupled-history search result: the
 [bounded load procedure and independent audit](gravity/gravity_joint_turning_load_continuation_result.md)
 are complete (`6/6`, `33/33`), with **0/2 original targets**. No solver is
 live. The next active question is mathematical boundary compatibility,
