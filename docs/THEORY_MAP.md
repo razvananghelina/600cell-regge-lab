@@ -86,7 +86,7 @@ flowchart TB
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
         NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
         NV["P-CENTERED-VERTEX-DUST<br/>temporal refinement alone fails"]
-        N7["P-WAVES<br/>clock eliminated exactly; critical point OPEN"]
+        N7["P-WAVES<br/>matter support and geometric critical point OPEN"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -104,7 +104,7 @@ flowchart TB
         C11["CTRL-INTRINSIC-WEAK-REFINEMENT<br/>weak consistency, not fine stationarity"]
         C12["CTRL-MATERIAL-COARSE-DATA<br/>conserved mass; nonlinear spatial map"]
         C13["CTRL-MATERIAL-FLOW-COMPLETION<br/>old source embedded; free-flow equations explicit"]
-        C14["CTRL-MATERIAL-CURRENT-CARRIER<br/>global lift; local matter boundary regularity"]
+        C14["CTRL-MATERIAL-CURRENT-CARRIER<br/>fixed-geometry matter unique; zero-cell test OPEN"]
         C15["CTRL-JOINT-CANONICAL<br/>coupled local numerical regularity; history open"]
     end
 
@@ -250,7 +250,7 @@ purple node is the only active calculation.
 | `CTRL-INTRINSIC-WEAK-REFINEMENT` | DERIVED | METHOD_CONTROL | Intrinsic same-metric subdivision preserves all coarse P1 constraint tests, but not fine stationarity; weak consistency alone does not select dynamics | [exact dictionary and limits](gravity/gravity_intrinsic_refinement_weak_constraint_result.md) |
 | `CTRL-MATERIAL-COARSE-DATA` | DERIVED | METHOD_CONTROL | Material mass survives metric changes; marked-edge preservation needs a nonlinear lift. Five declared-family geometric parameters remain, not five physical modes | [conditional data and non-selection](gravity/gravity_material_coarse_data_result.md) |
 | `CTRL-MATERIAL-FLOW-COMPLETION` | DERIVED | METHOD_CONTROL | The old source is exactly a restricted volume-flow action; releasing paths adds regular facet momentum equations. 53/53 plus independent 68/68. Finite coupled flow and history are not solved | [extension and missing equations](gravity/gravity_material_prism_completion_result.md) |
-| `CTRL-MATERIAL-CURRENT-CARRIER` | DERIVED | METHOD_CONTROL | Calibrated currents now admit global reflection gluing and local elimination of 85 internal variables; the 23-mass boundary Legendre block is regular on prescribed near-static geometry. Exact 33/33 plus independent 30/30; joint regularity is not proved | [boundary theorem and limits](gravity/gravity_material_canonical_boundary_result.md); [original calibration](gravity/gravity_material_current_carrier_result.md) |
+| `CTRL-MATERIAL-CURRENT-CARRIER` | DERIVED | METHOD_CONTROL | With geometry and every incoming mass fixed, matter is strictly convex and has a unique causal minimizer; an original material solution exists iff that minimizer has no zero-current cell. Corrected 22/22 plus independent 24/24; not a coupled history | [global theorem and limits](gravity/gravity_material_global_convexity_result.md); [earlier boundary theorem](gravity/gravity_material_canonical_boundary_result.md) |
 | `CTRL-JOINT-CANONICAL` | DERIVED | METHOD_CONTROL | NUMERICAL LOCAL: the full coupled derivative is regular at the saved fine static seed in both orders, primary 28/28 and independent 13/13. Not an interval certificate or a positive-height history | [complete joint derivative and limits](gravity/gravity_joint_current_legendre_result.md) |
 | `R-FRIEDMANN` | PATTERN | PATTERN_CONTROL | Three refinement levels approach the homogeneous Friedmann acceleration; no convergence theorem | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
@@ -378,7 +378,24 @@ It is not a no-go for Regge gravity or physical waves.
 
 ## Current decision path
 
-**2026-09-09 current priority -- critical-point compatibility, not a solver:**
+**2026-09-09 current priority -- material support and geometric stationarity:**
+the [global fixed-geometry matter theorem](gravity/gravity_material_global_convexity_result.md)
+passes corrected **22/22** and a distinct positive weighted-Stokes **24/24**.
+The first 20/22 implementation failure remains preserved. Under all stated
+hypotheses, including one feasible timelike current and individually fixed
+incoming masses, matter has a unique minimizer on the compact causal
+relaxation. It cannot contain a nonzero null current. It solves the ORIGINAL
+open-domain material equations exactly when no cell has zero current.
+No actual minimizer on a new geometry or physical history was computed.
+Near an interior material solution, all 108 material variables can be
+eliminated with every mixed term, leaving 115 geometric critical-point
+conditions. That does not make the geometric functional convex or solve it.
+Next seek a checkable material support/dual certificate and a useful
+condition on the remaining geometric problem, not another unmotivated
+coupled root search. Evidence: protocol `11f13e5`, failure `8d2ea7f`,
+correction `3510da3`, primary `dd91d82`, binding `a4b60db`, audit `5f72b89`.
+
+**2026-09-09 preceding clock reduction, retained:**
 the [fixed-clock scale reduction](gravity/gravity_joint_clock_reduction_result.md)
 passes exact **22/22** and a mechanically distinct arbitrary-jet **20/20**.
 Under the unchanged fixed-M, fixed-old-shape, zero-postmomentum hypotheses,
@@ -388,7 +405,7 @@ Here `kappa=8*pi*M*T0`; M and T0 remain supplied. This is a DERIVED
 conditional algebra result, not an emergent clock or an existing history.
 The naive clock-substituted action gives different, incorrect equations;
 an exact control detects its false root. No critical point on the actual
-carrier, minimum, coercive bound or physical mode is established.
+carrier, geometric minimum, coercive geometric bound or physical mode is established.
 Next examine the matter/geometric stationarity conditions for a useful
 compatibility bound or justified construction. This rewriting alone does
 not authorize another root search. First evidence: protocol/source

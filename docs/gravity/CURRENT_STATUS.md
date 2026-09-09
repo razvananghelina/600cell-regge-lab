@@ -10,6 +10,37 @@ alone.
 
 ## Active route
 
+**Fixed-geometry global matter theorem is COMPLETE and corroborated:**
+[result and full scope](gravity_material_global_convexity_result.md).
+Protocol/source `11f13e5`, preserved first failure `8d2ea7f` (20/22, exit 1),
+semantic correction `3510da3`, corrected primary `dd91d82` (**22/22**),
+independent binding `a4b60db`, artifact `5f72b89` (**24/24**). Every run is
+terminal. The failure and correction are separate immutable artifacts;
+no hypothesis or physical acceptance threshold changed.
+
+For ANY fixed geometry under the full stated hypotheses, including a
+nonempty strict future-current domain and individually fixed incoming
+fluxes, matter has a unique minimizer on its compact causal relaxation.
+It has no nonzero null cells. It solves the ORIGINAL material equations
+iff it has no zero-current cell. The 108-current Hessian is positive
+definite throughout the open domain, not uniformly bounded away from zero.
+This does not identify a minimizer on a new geometry or a coupled history.
+
+Where that minimizer is interior (including near the known static point),
+all 108 material variables may be eliminated with the mixed Schur terms,
+leaving 115 geometric critical-point conditions for Psi after the clock
+reduction. Psi is NOT a new physical action or a proved convex function.
+Next derive a checkable material support/dual certificate and a useful
+condition on geometric stationarity. No coupled solver, geometry census,
+old control or full suite is running or should be restarted from this note.
+Do not accept zero-current cells by changing the frozen domain silently.
+
+Targeted consolidation checks: map **17/17** (46 routes, 51 hard edges),
+layout **7/7**, actual registry-only guard **307 entries, 307 unique**.
+These are not a full-suite count. No scientific verifier was launched by
+the registry check. Both maps, Mermaid source and public summaries are
+updated together; no PDF/SVG build or external push.
+
 **Exact clock/scale reduction is COMPLETE and corroborated:**
 [proof and limits](gravity_joint_clock_reduction_result.md), protocol/source
 `5a0a8df`, first primary `2712b45` (**22/22**), independent binding
@@ -35,7 +66,7 @@ cheap algebra scripts, still 22/22 and 20/20, with both first-artifact hashes
 unchanged. Session 51563 is terminal, exit 0. This is write-guard validation,
 not another independent science result. No old solver, full suite or PDF ran.
 
-Current targeted governance: map **17/17** (46 routes, 51 hard edges), layout
+Earlier clock-consolidation governance: map **17/17** (46 routes, 51 hard edges), layout
 **7/7**, actual registry-only guard **305 unique entries**, session 22174
 terminal exit 0. No scientific scripts were launched by that registry check.
 These are not full-suite counts. Both maps, Mermaid source and public status

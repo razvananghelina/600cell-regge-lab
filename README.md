@@ -10,6 +10,15 @@ evidence.
 
 ## Current result
 
+**Matter is now unique at fixed geometry, conditionally:** with every
+incoming mass fixed and at least one timelike feasible current, the
+unchanged matter action has one causal minimizer. It solves the original
+material equations exactly when no cell carries zero current. Corrected
+exact `22/22` and a different positive-flux proof `24/24` agree; the first
+implementation failure is preserved. This isolates a concrete material
+existence test, not a new geometry, history or gravity law. See the
+[theorem and vacuum-boundary limits](docs/gravity/gravity_material_global_convexity_result.md).
+
 **The clock can now be eliminated exactly, but existence is still open:**
 for the unchanged fixed-mass boundary preparation, the 224 equations are
 equivalent to stationarity of one functional in 223 normalized variables.

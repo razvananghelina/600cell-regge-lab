@@ -13,7 +13,13 @@ no-go results, repository-known controls, search aliases and the single
 active gate. The status note records the accepted checkpoint, complete
 hypotheses, exact artifact hashes and current numerical margins.
 
-Latest mathematical result: [exact fixed-clock scale reduction](gravity/gravity_joint_clock_reduction_result.md),
+Latest mathematical result: [fixed-geometry matter uniqueness](gravity/gravity_material_global_convexity_result.md),
+corrected `22/22`, independent `24/24`. Under the full feasibility/boundary
+hypotheses, original material stationarity exists iff the unique causal
+minimizer has no zero-current cell. Geometry and a history remain unsolved.
+The first failed implementation is preserved, not counted as passing.
+
+Preceding mathematical result: [exact fixed-clock scale reduction](gravity/gravity_joint_clock_reduction_result.md),
 `22/22` and independent arbitrary-jet `20/20`. The same boundary problem
 becomes a critical-point question for an explicit functional. Existence,
 history and a physical tick remain open; no new root search is authorized.

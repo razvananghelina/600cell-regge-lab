@@ -567,12 +567,12 @@
     },
     {
       "id": "CTRL-MATERIAL-CURRENT-CARRIER",
-      "title": "Finite conserved currents and conditional canonical boundary regularity",
+      "title": "Finite conserved currents, fixed-geometry uniqueness and conditional boundary regularity",
       "branch": "controls",
       "status": "DERIVED",
       "route_state": "METHOD_CONTROL",
-      "claim": "The calibrated 96-cell current carrier has 85 internal and 23 outgoing fixed-total mass variables (121/121 plus independent 112/112). Its global H4 reflection lift and canonical boundary reduction now pass exact 33/33 plus independent temporal-normal/dual-tree 30/30. At every stated positive static product, the internal matter Hessian is positive definite; stationary elimination leaves a regular 23-mass mixed boundary block. Known constant flat currents pass and artificial mesh flow fails; the four-cell fixed-boundary test is vacuous.",
-      "scope": "Conditional finite RT0 potential-dust regularity near rest with prescribed geometry and boundary masses. Global lift is in the full H4 reflection sector, not arbitrary vortical matter. No exact particle matching, coupled geometric Legendre regularity or successor, refinement convergence, waves or selected physics. The original single-prism vacuity closes only its fixed-boundary validation argument.",
+      "claim": "The calibrated current space and global H4 lift now support a global fixed-geometry theorem: with all incoming masses individually fixed and one strictly feasible current, matter has a positive-definite 108-coordinate Hessian throughout the timelike domain and a unique minimizer on its compact causal closure. That minimizer has no nonzero null cell; it solves the original material equations iff it has no zero-current cell. Corrected exact 22/22 and independent quadratic weighted-Stokes 24/24 agree. The preserved first 20/22 failure was an equality/pointwise-jet implementation error. Earlier near-static 85-current and 23-mass boundary regularity remain valid.",
+      "scope": "Conditional on a fixed Lorentzian geometry with spacelike reference-time planes, nonempty strict current domain, full conserved RT0 reflection sector and individually fixed incoming fluxes. The closed-cone minimizer is a mathematical relaxation, not permission to accept vacuum cells in the frozen physical protocol. No coupled geometry solution, arbitrary incoming canonical velocity data, uniform conditioning, physical modes, refinement theorem or selected matter law. The original single-prism vacuity closes only its fixed-boundary validation argument.",
       "hypotheses": [
         "single reference material tetrahedron 0,e1,e2,e3 times a unit reference interval, with either four staircase cells or the existing 24-child spatial subdivision giving 96 cells",
         "both opposite compatible staircase orders, signed facet-integral fluxes and exact D3 closure",
@@ -583,9 +583,19 @@
         "potential-flow variation without advected labels is a structural restriction; global nonzero mass class is retained",
         "boundary theorem: full H4 vector-density fixed sector, zero normal wall trace derived from reflection, orientation-character three-form gluing and 14400-chamber degree-one action normalization",
         "boundary theorem reference: compatible positive spatial child metrics, common tau>0, positive child-constant density and open future-timelike domain; fixed global M and conjugate constant-potential quotient",
-        "all 165 geometric and 131 fixed-M current coefficients retained; only the 85 internal current coefficients are eliminated by their equations, with all mixed Schur terms required"
+        "earlier boundary theorem: all 165 geometric and 131 fixed-M current coefficients retained; only the 85 internal current coefficients eliminated, with all mixed Schur terms required",
+        "global theorem: geometry fixed anywhere on the declared admissible branch, reference t from 0 to 1 with dt positive on every nonzero future causal vector",
+        "global theorem: each incoming child flux M/24 fixed individually, 85 internal plus 23 outgoing current variations, nonempty strictly timelike affine domain",
+        "global theorem: closed causal cones including zero used only to prove compact minimizer existence; no altered physical domain or zero-cell acceptance",
+        "local consequence: where the unique material minimizer is interior, all 108 material variables may be eliminated, retaining all mixed terms; no coupled geometric stationarity is implied"
       ],
       "evidence": [
+        "docs/gravity/gravity_material_global_convexity_protocol.md",
+        "docs/gravity/gravity_material_global_convexity_correction.md",
+        "docs/gravity/gravity_material_global_convexity_result.md",
+        "reproducible/gravity_material_global_convexity.json",
+        "reproducible/gravity_material_global_convexity_corrected.json",
+        "reproducible/gravity_material_global_convexity_adversarial.json",
         "docs/gravity/gravity_material_current_carrier_protocol.md",
         "docs/gravity/gravity_material_current_carrier_execution_ledger.md",
         "docs/gravity/gravity_material_current_carrier_result.md",
@@ -598,8 +608,8 @@
         "reproducible/gravity_material_canonical_boundary_adversarial.json"
       ],
       "depends_on": ["CTRL-MATERIAL-FLOW-COMPLETION"],
-      "search_terms": ["finite conserved material current", "Whitney 3 form Raviart Thomas RT0 dust", "facet mass flux cycle space 85 108", "irrotational potential dust finite action", "zero variation vacuous stationarity", "dual graph physical Piola current audit", "material canonical boundary reduction 131 223 138", "temporal normal graph static matter Hessian", "H4 reflection vector density orientation character", "Brown mass potential boundary Legendre"],
-      "next_test": "The separate CTRL-JOINT-CANONICAL now corroborates full local numerical regularity. Use its actual 223-equation system for a nonlinear positive-height history, without repeating the known static tau-collapse homotopy or deleting mixed terms. No new static level or old controls."
+      "search_terms": ["finite conserved material current", "Whitney 3 form Raviart Thomas RT0 dust", "facet mass flux cycle space 85 108", "irrotational potential dust finite action", "zero variation vacuous stationarity", "dual graph physical Piola current audit", "material canonical boundary reduction 131 223 138", "temporal normal graph static matter Hessian", "H4 reflection vector density orientation character", "Brown mass potential boundary Legendre", "global fixed geometry strict convexity incoming flux", "quadratic weighted Stokes alpha squared current", "causal closure unique minimizer zero current vacuum boundary", "nonzero null square root improvement", "115 geometric variables after local matter clock reduction"],
+      "next_test": "The fixed-geometry theorem is complete. Use it to derive a checkable support or dual certificate for the unique causal material minimizer; establish whether it is interior before any physical acceptance. The remaining coupled problem is geometric critical-point existence, not current branch selection at a fixed metric. Do not rerun old carrier/static ranks, accept zero-current cells silently, or discard mixed terms. No new coupled root search is authorized by a mere variable-count reduction."
     },
     {
       "id": "CTRL-JOINT-CANONICAL",
@@ -1275,7 +1285,7 @@
       "branch": "physics-gates",
       "status": "OPEN",
       "route_state": "ACTIVE_GATE",
-      "claim": "The earlier reduced-source finite-height Jacobi recurrence is canonical on the exact 719-dimensional global-scale quotient, but its frozen full QEP has certified expanding roots in every mandatory cell and intrinsic H3 does not diagonalize it. The new full-current fine-carrier turning preparation has no pair found by either bounded method. Its fixed-clock scale can now be eliminated exactly: the same 224 equations are equivalent to a critical point of Phi=g-m^2/(2*kappa) in 223 normalized coordinates, L=-kappa/m. The conditional algebra is corroborated (22/22, 20/20), but existence on the actual domain remains OPEN. No physical spatial-frequency, gauge-invariant tensor/observable carrier, unit-circle dispersion or polarization count is yet derived.",
+      "claim": "The earlier reduced-source finite-height Jacobi recurrence is canonical on the exact 719-dimensional global-scale quotient, but its frozen full QEP has certified expanding roots in every mandatory cell and intrinsic H3 does not diagonalize it. The new full-current fine-carrier turning preparation has no pair found by either bounded method. Its clock scale is eliminated exactly; fixed-geometry matter now has a unique causal minimizer, with original material existence equivalent to no zero-current cell. Near an interior material solution, all 108 currents can be eliminated with mixed terms, leaving 115 geometric critical-point equations. Neither an actual new minimizer nor a geometric root or history has been computed. Physical spatial-frequency, gauge-invariant tensor/observable carrier, unit-circle dispersion and polarization count remain OPEN.",
       "scope": "Derive a physical constraint quotient or gauge-invariant tensor/curvature observable carrier and an action-derived spatial operator on the same carrier before pairing temporal roots with a wavenumber. Then classify unit-circle roots and long-wavelength dispersion without deleting the already certified expanding directions. Later-slab nonautonomous stability and refinement remain separate required interpretation tests.",
       "hypotheses": [
         "NH-SECOND-TANGENT",
@@ -1285,6 +1295,11 @@
         "for a physical rather than structural interpretation, an independently derived invariant observable or physical constraint carrier and spatial operator"
       ],
       "evidence": [
+        "docs/gravity/gravity_material_global_convexity_result.md",
+        "docs/gravity/gravity_material_global_convexity_protocol.md",
+        "docs/gravity/gravity_material_global_convexity_correction.md",
+        "reproducible/gravity_material_global_convexity_corrected.json",
+        "reproducible/gravity_material_global_convexity_adversarial.json",
         "docs/gravity/gravity_joint_clock_reduction_protocol.md",
         "docs/gravity/gravity_joint_clock_reduction_result.md",
         "reproducible/gravity_joint_clock_reduction.json",
@@ -1340,9 +1355,11 @@
         "fixed clock scale elimination arbitrary jet critical point functional",
         "Phi gravity minus squared matter action over twice kappa",
         "unit clock pivot shooting scale not an action variable",
-        "naive substituted action false stationary point"
+        "naive substituted action false stationary point",
+        "fixed geometry material unique minimizer zero cell obstruction",
+        "Psi 115 geometric critical point after 108 current elimination"
       ],
-      "next_test": "Study the exact fixed-clock functional Phi for a useful necessary compatibility bound or justified critical-point construction, especially the material stationarity and remaining geometric variations. The two audits (22/22 and 20/20; source 5a0a8df, primary 2712b45, independent binding bd79a0c, artifact 63efecd) prove equivalence, NOT existence, coercivity or a minimum. No computation is live. M and T0 remain supplied; the scale is a shooting datum, not an extra equation or gauge. The prior direct/load procedures remain CLOSED with 0/2 original targets, not nonexistence. Mere algebraic rewriting does not authorize a third root search. Retain the SAME old shape, clock, zero momenta, action, causal domain and every mixed/material equation. Any relaxation is a different problem needing justification and a prospective protocol. Do not compute physical waves on failed or boundary-loaded states."
+      "next_test": "Derive a checkable material support/dual certificate and a useful condition on the remaining geometric critical-point problem. Fixed-geometry material uniqueness is now a conditional theorem (corrected 22/22 and independent 24/24), not a coupled root. Keep the nonempty strict-feasibility hypothesis and distinguish the mathematical causal relaxation from the original strictly timelike domain. Near an interior minimizer, the 115-coordinate Psi retains every mixed material Schur term; it is not proved convex or to have a critical point. No computation is live. M and T0 remain inputs. Both prior coupled methods remain CLOSED with 0/2 original targets, not a global no-go. Do not rerun them, choose favorable geometries after a support test, accept empty cells, delete weak equations, or use Psi as a physical wave action. Any new numerical protocol needs the same boundary target or an explicitly justified change, not fitting."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",
