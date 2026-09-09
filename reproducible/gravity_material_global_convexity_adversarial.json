@@ -1,0 +1,52 @@
+{
+  "carrier_or_root_executions": 0,
+  "certificate": {
+    "auxiliary_current": "k_c=alpha_c^2*j_c",
+    "physical_boundary": "zero-cell minimizer is not an allowed original solution",
+    "scope": "all support patterns, no component enumeration",
+    "weighted_stokes": "sum V_c*alpha_c^2*j_c^t = incoming(k) = 0"
+  },
+  "checks": {
+    "a zero cell has only homogeneous linear response": true,
+    "coefficient extraction recovers all current rows of the clock functional": true,
+    "collinear and zero-vector equality comparators are retained": true,
+    "distinct positive pipe densities at fixed total do not have strict action": true,
+    "dry comparator cost difference has a positive rationalization": true,
+    "each nonzero active radial coefficient has strictly positive weight": true,
+    "fixed incoming variation gives zero incoming quadratic trace": true,
+    "flat fixed-density proper norm has a unique cost minimum at rest": true,
+    "independent binding includes both the preserved failure and correction": true,
+    "independent norm coefficients solve both squared Taylor equations": true,
+    "known interior feasible comparator has all three nonzero timelike currents": true,
+    "mixing time orientations cannot masquerade as the future-cone theorem": true,
+    "negative norm second coefficient equals the transverse form": true,
+    "noncollinear future-vector comparator is strictly concave in proper norm": true,
+    "nonnull-null mixing gains at least a positive square-root term": true,
+    "nonnull-null orthogonality leaves only the collinear causal ray": true,
+    "old all-cell Stokes evidence is reused, not rerun": true,
+    "pointwise stationarity does not incorrectly delete the second derivative": true,
+    "quadratic certificate retains only incoming boundary flux": true,
+    "quadratic current has zero jump whenever base and variation traces match": true,
+    "the first 20 of 22 failure was not replaced by the corrected 22 of 22": true,
+    "the local one-minus-time Stokes certificate has the correct sign": true,
+    "timelike-frame norm equality forces the second spatial norm to vanish": true,
+    "zero-flux facets need no artificial alpha matching": true
+  },
+  "elapsed_seconds": 0.0557563580000533,
+  "execution_commit": "a4b60db64cc3116615aafa53e3f81b92a11e63b4",
+  "execution_completed": true,
+  "input_sha256": {
+    "docs/gravity/gravity_material_global_convexity_protocol.md": "a254c07a4633e9bdd0479d1c604b448a0ddc4d52211f1ea1e60f787aa205e376",
+    "reproducible/gravity_material_canonical_boundary_adversarial.json": "a09b922c2d3c10d299888698d34f7cbcf5a413f4858fe2a87bed25bb039a6bd3",
+    "reproducible/gravity_material_global_convexity.json": "b04499fec1d2cecadcb80991d435f9d5ede68d6ec3afc795fce06c41fce7ca67",
+    "reproducible/gravity_material_global_convexity_corrected.json": "0d27537613a1f9538e49b22076c996a464b50576b3b6d74c4cfe01a469f81d6d",
+    "reproducible/verify_gravity_material_global_convexity.py": "087c18398b699918c04b494780f0d8a67f0c03bb13a6c934e02ee66dcf1b87ac"
+  },
+  "method": "proper-norm square coefficients and quadratic weighted-Stokes certificate",
+  "passed": 24,
+  "physical_history_accepted": false,
+  "primary_preservation_commit": "dd91d82",
+  "source_sha256": "7ade06163beaf5deb31137ef60978f753d8be568271c0f726d44348c54d16466",
+  "total": 24,
+  "uses_component_graph": false
+}
