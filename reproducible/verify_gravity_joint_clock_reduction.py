@@ -161,6 +161,11 @@ if __name__ == "__main__":
         print(record["exception"], flush=True)
     record.update(checks=checks, passed=sum(checks.values()), total=len(checks),
                   elapsed_seconds=time.monotonic()-started)
-    OUTPUT.write_text(json.dumps(record, indent=2, sort_keys=True)+"\n")
+    if not OUTPUT.exists():
+        OUTPUT.write_text(json.dumps(record, indent=2, sort_keys=True)+"\n")
+    else:
+        # Preserve the preregistered first artifact on later suite executions.
+        # Current failures still exit nonzero and are printed, never hidden by it.
+        print("First artifact retained unchanged; current results are printed above.", flush=True)
     print(f"RESULT {record['passed']}/{record['total']}; no physical solve", flush=True)
     sys.exit(0 if record["execution_completed"] and checks and all(checks.values()) else 1)

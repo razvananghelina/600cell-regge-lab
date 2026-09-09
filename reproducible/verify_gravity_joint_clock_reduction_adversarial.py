@@ -23,7 +23,7 @@ FROZEN = {
     "reproducible/gravity_joint_clock_reduction.json":
         "67493eaa71bd329f901d5fb02bad3a75e653fb73f7fe66cedb53b02fef9e8ee5",
     "reproducible/verify_gravity_joint_clock_reduction.py":
-        "5864fa94aab55ae1867bdd471b38f6e94d43aa224d379c2408ac5c4ae779f06d",
+        "cad3afb1e5254051c4b8108a4782532bebecb9e765b6ad8a4b0efbcbc455ddbd",
 }
 DEGREES = ((0, 0), (1, 0), (0, 1), (1, 1))
 checks = {}
@@ -191,6 +191,9 @@ if __name__ == "__main__":
         print(record["exception"], flush=True)
     record.update(checks=checks, passed=sum(checks.values()), total=len(checks),
                   elapsed_seconds=time.monotonic()-started)
-    OUTPUT.write_text(json.dumps(record, indent=2, sort_keys=True)+"\n")
+    if not OUTPUT.exists():
+        OUTPUT.write_text(json.dumps(record, indent=2, sort_keys=True)+"\n")
+    else:
+        print("First artifact retained unchanged; current results are printed above.", flush=True)
     print(f"RESULT {record['passed']}/{record['total']}; no physical solve", flush=True)
     sys.exit(0 if record["execution_completed"] and checks and all(checks.values()) else 1)
