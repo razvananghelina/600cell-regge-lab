@@ -1,0 +1,73 @@
+{
+  "checks": {
+    "all diagonal and mixed Hessian entries retain both matter terms": true,
+    "both arbitrary action rows equal L squared times Phi gradient": true,
+    "clock derivative in log scale is C plus one": true,
+    "clock elimination satisfies original duration": true,
+    "frozen protocol and engine source unchanged": true,
+    "future-current norm has length degree one at fixed reference flux": true,
+    "generic root block determinant has only a positive scale factor": true,
+    "homogeneity plus clock do not guarantee existence on x positive": true,
+    "known original root and its clock both pass exactly": true,
+    "naive action excludes the known correct root": true,
+    "naive action substitution has the stated different functional": true,
+    "naive substituted action gradient differs generically": true,
+    "naive substituted-action false root is detected exactly": true,
+    "negative matter and positive clock give positive reconstructed scale": true,
+    "normalized normal contraction is invariant under Gram scaling": true,
+    "off-shell Jacobian symmetry is not asserted": true,
+    "off-shell constrained Jacobian has the full rank-one correction": true,
+    "opposite clock sign produces a forbidden negative scale": true,
+    "scale coordinate change is invertible by explicit inverse": true,
+    "triangle signed area square has length degree four": true,
+    "unit clock pivot gives the root Hessian Schur block": true,
+    "wrong extra scale stationarity would reject a valid root": true
+  },
+  "claims_existence": false,
+  "controls": {
+    "naive_false_root": {
+      "L": "1/3",
+      "R": "1/9",
+      "x": "2"
+    },
+    "no_root": {
+      "Phi_prime": "-x",
+      "domain": "x>0"
+    },
+    "valid_root": {
+      "L": "1/2",
+      "R": "0",
+      "scale_force": "1/2",
+      "x": "1"
+    }
+  },
+  "coordinate_dictionary": {
+    "action_rows": 223,
+    "fixed_old_geometry": 50,
+    "free_currents": 108,
+    "free_geometry": 115,
+    "mapping": "u_geometry=xi_geometry+2*a; u_current=xi_current",
+    "shooting_scale": 1,
+    "source": "frozen protocol and inspected Engine.unpack; not a new carrier census"
+  },
+  "elapsed_seconds": 0.4262054469999157,
+  "execution_commit": "5a0a8df2173700bc9e071b0031983e5e4c83f9d5",
+  "execution_completed": true,
+  "identities": {
+    "clock_pivot": "1",
+    "naive_action": "kappa^2*g/m^2-kappa",
+    "potential": "Phi=g-m^2/(2*kappa)",
+    "root_schur": "L^2*Hess(Phi)",
+    "rows": "R_i=L^2*Phi_i",
+    "scale": "L=-kappa/m"
+  },
+  "input_sha256": {
+    "docs/gravity/gravity_joint_clock_reduction_protocol.md": "44137d3cc948fb338ea5c5f9ab7f6aece2815f1994cb8c2eba2ea614545c6069",
+    "reproducible/gravity_joint_nonlinear.py": "bbf38dce48dc5fd97449524c77a5f7cd99e93503715307d7a9b25b5c33688888"
+  },
+  "method": "exact differentiation; generic all-index proof in protocol",
+  "passed": 22,
+  "physical_solutions_computed": 0,
+  "source_sha256": "5864fa94aab55ae1867bdd471b38f6e94d43aa224d379c2408ac5c4ae779f06d",
+  "total": 22
+}
