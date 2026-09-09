@@ -13,7 +13,7 @@ import sympy as s
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-OUTPUT = HERE / "gravity_material_global_convexity.json"
+OUTPUT = HERE / "gravity_material_global_convexity_corrected.json"
 FROZEN = {
     "docs/gravity/gravity_material_global_convexity_protocol.md":
         "a254c07a4633e9bdd0479d1c604b448a0ddc4d52211f1ea1e60f787aa205e376",
@@ -77,7 +77,7 @@ def run():
           solution[bulk].subs(incoming, 0) == 0)
     F, ac, ad = s.symbols("F ac ad", real=True)
     check("single-valued radial variation propagates over every transmitting facet",
-          s.expand(ac*F-ad*F) == F*(ac-ad))
+          zero(s.expand(ac*F-ad*F)-F*(ac-ad)))
 
     # Complete the spatial square; h is diagonal in an admissible spatial basis.
     b1, b2, b3, gc, u = s.symbols("b1 b2 b3 gc u", real=True)
@@ -106,9 +106,12 @@ def run():
     phi = g-m*m/(2*k)
     check("clock-functional current stationarity is precisely matter stationarity",
           zero(s.diff(phi, y)+m*s.diff(m, y)/k))
-    check("current Hessian at stationarity retains positive matter multiplier",
-          zero(s.diff(phi, y, 2).subs(s.diff(m, y), 0)+m*s.diff(m, y, 2)/k))
     m0 = s.symbols("m0", negative=True)
+    m1, m2 = s.symbols("m1 m2", real=True)
+    hessian_jet = s.diff(phi, y, 2).xreplace({
+        m:m0, s.diff(m, y):m1, s.diff(m, y, 2):m2})
+    check("current Hessian at stationarity retains positive matter multiplier",
+          zero(hessian_jet.subs(m1, 0)+m0*m2/k))
     check("matter Hessian multiplier is strictly positive", (-m0/k).is_positive is True)
     maa, may, myy = s.symbols("m_aa m_ay m_yy", real=True)
     qdot, ydot = s.symbols("qdot ydot", real=True)
