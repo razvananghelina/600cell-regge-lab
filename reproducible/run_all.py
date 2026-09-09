@@ -11,6 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 os.chdir(HERE)
 
 scripts = [
+    "verify_gravity_joint_clock_reduction_adversarial.py",
     "verify_gravity_joint_clock_reduction.py",
     "verify_gravity_joint_turning_load_continuation_adversarial.py",
     "verify_gravity_joint_turning_load_continuation.py",
