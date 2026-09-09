@@ -1,0 +1,46 @@
+{
+  "checks": {
+    "arbitrary mixed two-jet includes both matter Hessian terms": true,
+    "binding follows preserved primary artifact and all anchors match": true,
+    "both constant row coefficients equal the potential first coefficients": true,
+    "both root coefficients give the symmetric Hessian block": true,
+    "clock is satisfied coefficient by coefficient": true,
+    "clock sign reversal is detected": true,
+    "direct substitution equals a different rational action": true,
+    "jet ring calibration keeps mixed but discards squared directions": true,
+    "log-scale clock coefficient is a unit pivot on the clock": true,
+    "naive action coefficient does not equal the required row coefficient": true,
+    "no-root comparator is strictly negative on the whole open domain": true,
+    "off-shell first-row coefficient has the nonsymmetric correction": true,
+    "off-shell transposed coefficient has its distinct correction": true,
+    "omitting the matter gradient outer product fails generically": true,
+    "positive norm scaling is uniquely fixed by its square and sign": true,
+    "primary terminal record is complete with 22 of 22 checks": true,
+    "rational known root satisfies original row and clock": true,
+    "rational naive stationary point fails the original equation": true,
+    "rational wrong extra scale condition rejects the valid root": true,
+    "reciprocal recursion is exact on arbitrary matter two-jet": true
+  },
+  "claims_existence": false,
+  "elapsed_seconds": 0.09756713000001582,
+  "execution_commit": "bd79a0c7bd2cd31c0d11e3b4e426abfa0b7323df",
+  "execution_completed": true,
+  "input_sha256": {
+    "docs/gravity/gravity_joint_clock_reduction_protocol.md": "44137d3cc948fb338ea5c5f9ab7f6aece2815f1994cb8c2eba2ea614545c6069",
+    "reproducible/gravity_joint_clock_reduction.json": "67493eaa71bd329f901d5fb02bad3a75e653fb73f7fe66cedb53b02fef9e8ee5",
+    "reproducible/gravity_joint_nonlinear.py": "bbf38dce48dc5fd97449524c77a5f7cd99e93503715307d7a9b25b5c33688888",
+    "reproducible/verify_gravity_joint_clock_reduction.py": "5864fa94aab55ae1867bdd471b38f6e94d43aa224d379c2408ac5c4ae779f06d"
+  },
+  "jet_coefficients": {
+    "Phi_e": "(g1*kappa - m0*m1)/kappa",
+    "Phi_ef": "(g12*kappa - m0*m12 - m1*m2)/kappa",
+    "scope": "arbitrary values and directional two-jets; no carrier state sampled"
+  },
+  "method": "arbitrary square-zero jets by convolution and reciprocal recursion",
+  "passed": 20,
+  "physical_solutions_computed": 0,
+  "primary_artifact_commit": "2712b45",
+  "source_sha256": "54e285eb619f084afe9942ff09df1a74b857c6ec60ad191de35730b09b159605",
+  "total": 20,
+  "uses_primary_algebra": false
+}
