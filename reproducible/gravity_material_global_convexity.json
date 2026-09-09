@@ -1,0 +1,49 @@
+{
+  "carrier_or_root_executions": 0,
+  "checks": {
+    "abstract causal-norm comparator has strictly increasing cost on x positive": true,
+    "arbitrary inner-product second variation has the complete Hessian": true,
+    "arbitrary isolated flux component obeys bulk time equals incoming flux": true,
+    "bottom-free component contradicts positive future bulk": true,
+    "clock-functional current stationarity is precisely matter stationarity": true,
+    "current Hessian at stationarity retains positive matter multiplier": false,
+    "flat fixed-density norm has the calibrated stationary minimum": true,
+    "isolated-cell radial variation really is null": true,
+    "matter Hessian multiplier is strictly positive": true,
+    "nonnull-null perturbation improves at square-root order": true,
+    "orthogonal projection has the same transverse quadratic form": true,
+    "positive reference volume gives a finite temporal-component bound": true,
+    "protocol and reused scientific certificates are frozen": true,
+    "rest-frame differentiation gives a positive spatial sum of squares": true,
+    "reuse both accepted affine Stokes certificates without a carrier rerun": true,
+    "reuse faithful incoming-fixed 108-coordinate spaces": true,
+    "shifted Lorentz cone section has the exact compact ellipsoid form": true,
+    "single-valued radial variation propagates over every transmitting facet": false,
+    "stationary elimination keeps the mixed geometric Schur contribution": true,
+    "strict feasibility does not force an interior optimum in the comparator": true,
+    "total-only mass fixing fails strictness for disconnected rest pipes": true,
+    "zero-current perturbation contributes only linear order": true
+  },
+  "elapsed_seconds": 0.2954828129998077,
+  "execution_commit": "11f13e554cc2171d07134f7b525f825f039d12c9",
+  "execution_completed": true,
+  "general_proof": "protocol sections A-D; not inference from samples",
+  "input_sha256": {
+    "docs/gravity/gravity_material_global_convexity_protocol.md": "a254c07a4633e9bdd0479d1c604b448a0ddc4d52211f1ea1e60f787aa205e376",
+    "reproducible/gravity_joint_clock_reduction.json": "67493eaa71bd329f901d5fb02bad3a75e653fb73f7fe66cedb53b02fef9e8ee5",
+    "reproducible/gravity_material_canonical_boundary_adversarial.json": "a09b922c2d3c10d299888698d34f7cbcf5a413f4858fe2a87bed25bb039a6bd3",
+    "reproducible/gravity_material_current_carrier.json": "28746b4f66161d1ed05c0f64960049fa76d8bbf541cf126b2e4a6487ee30e8cb"
+  },
+  "method": "differentiation and component-flux identities",
+  "passed": 20,
+  "physical_history_accepted": false,
+  "result_scope": {
+    "causal_closure": "unique minimizer exists conditional on nonempty strict domain",
+    "control_limit": "abstract dry-pipe example is not an RT0 mesh realization",
+    "fixed_geometry": "strict convexity; at most one interior material stationary point",
+    "geometry": "115-coordinate local critical-point question remains unsolved",
+    "open_domain_existence": "equivalent to no zero-current cell in that minimizer"
+  },
+  "source_sha256": "bd797e62980f01de73ab8e0e7dafcc1d47485a3198de256f03a0d08e0dfe66dc",
+  "total": 22
+}
