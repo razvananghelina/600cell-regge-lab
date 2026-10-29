@@ -11,6 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 os.chdir(HERE)
 
 scripts = [
+    "verify_gravity_material_spacelike_support.py",
     "verify_gravity_material_dual_bound_adversarial.py",
     "verify_gravity_material_dual_bound.py",
     "verify_gravity_material_global_convexity_adversarial.py",
