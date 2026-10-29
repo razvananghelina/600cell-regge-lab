@@ -16,10 +16,12 @@ import verify_gravity_intrinsic_fine_product_action as fine
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-OUTPUT = HERE/'gravity_geometric_stress_compatibility_adversarial.json'
+OUTPUT = HERE/'gravity_geometric_stress_compatibility_adversarial_corrected.json'
 PROTOCOL = 'docs/gravity/gravity_geometric_stress_compatibility_adversarial_protocol.md'
 FROZEN = dict(inp.FROZEN)
 FROZEN.update({
+    'reproducible/gravity_geometric_stress_compatibility_adversarial.json':
+        'b0ce00b38c67fe3aa910910032034b863d218c42d644758b52e61dfda8c52fca',
     'reproducible/gravity_geometric_stress_compatibility.json':
         '2d609e254a5a5c4e1ae4ab288893d195e529a0db871975af2ce32abcddfcb830',
     'reproducible/verify_gravity_material_dual_bound_adversarial.py':
@@ -70,6 +72,9 @@ def optimize(A,F):
 
 
 def controls():
+    ranks = sp.Matrix(15,4,lambda i,j:int(int(i+1).bit_count() == j+1))
+    check('CONTROL symbolic integer callback preserves known subset-rank counts',
+          list(sum((ranks[i,:] for i in range(15)),sp.zeros(1,4))) == [4,6,4,1])
     h = sp.symbols('h',real=True)
     for signature in (1,-1):
         H = sp.diag(4,signature*9); p = sp.Matrix([1,2])
@@ -130,7 +135,7 @@ def run_order(tag,order,primary):
     check(tag+': independent uniform-clock margin agrees',abs(uniform-mp.mpf(primary['clock_margin'])) < mp.mpf('1e-35'))
     top = [facets[i] for i in carrier['top']]
     F = sp.Matrix.vstack(*(sum((val(v) for v in f),sp.zeros(1,15))/4 for f in top))
-    R = sp.Matrix(15,4,lambda i,j:int((i+1).bit_count() == j+1))
+    R = sp.Matrix(15,4,lambda i,j:int(int(i+1).bit_count() == j+1))
     check(tag+': exact 24 top-face average constraints and four rank moments',
           F.shape == (24,15) and F*sp.ones(15,1) == sp.ones(24,1)
           and F*R == sp.ones(24,4)/4)
@@ -186,6 +191,7 @@ if __name__ == '__main__':
     start=time.monotonic()
     RECORD['source_sha256']=sha256(Path(__file__).read_bytes()).hexdigest()
     RECORD['protocol_sha256']=sha256((ROOT/PROTOCOL).read_bytes()).hexdigest()
+    RECORD['correction_sha256']=sha256((ROOT/'docs/gravity/gravity_geometric_stress_compatibility_type_correction.md').read_bytes()).hexdigest()
     RECORD['execution_commit']=subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
     try:
         main(); RECORD['execution_completed']=True
