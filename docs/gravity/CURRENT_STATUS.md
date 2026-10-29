@@ -10,6 +10,45 @@ alone.
 
 ## Active route
 
+**Validated material construction COMPLETE; both frozen shape rays EXCLUDED:**
+[result, proof and exact bounded scope](gravity_material_validated_minimizer_result.md).
+Protocol/source `7b558d1`, primary `51f132f` **13/13**, independent binding
+`4b895cd`, first audit `e12464f` **22/22**. Sessions **21406** and **10677**
+are terminal, exit 0. Runtime 61.264 / 19.504 seconds. No failures or
+retries; no full suite or old coupled solver ran. The user's explicit
+instruction is to avoid running all scripts; only targeted work is allowed.
+
+Each actual unique material minimizer is enclosed in 108 coordinates with
+absolute radius 1e-60. Independent facet-integral and edge-equation intervals
+recheck strict future timelikeness and contraction. After the only common
+scale compatible with T0=0.001, all **115/115** free geometric equations
+independently exclude zero for each shape. Maximum normalized residuals
+are about **0.0353478357567** / **0.0101236732192**. The strongest rows are
+new(1,15) / cross(14,15). Stored matter coordinates are now computed and
+validated; earlier statements that only existence is known are historical.
+
+The new bounded no-go `P-FROZEN-SHAPE-RAYS` covers ONLY the two exact
+dimensionless iteration-24 shapes, ALL positive common scales and ALL
+admissible current redistributions at the fixed masses and clock. It is
+not a neighbourhood or an all-shape nonexistence theorem. To progress,
+dimensionless internal/new geometric ratios must change while retaining
+the original old boundary family and equations. Do not rerun the material
+solve, the two frozen rays, stress tests or either old coupled search.
+
+Next seek a constructive geometric correction or existence condition for
+the remaining 115 normalized variables using the validated elimination.
+Any reduced second derivative must include the full mixed material Schur
+term. No geometric root, neighbourhood, physical history, wave calculation
+or further coupled solver is licensed merely by a nonzero residual. The
+larger goal remains OPEN; the original coupled outcomes remain 0/2.
+
+Targeted consolidation: map **17/17** (47 routes, 52 hard edges),
+documentation layout **7/7**, registry-only guard **315 unique entries**.
+Both executed source hashes match their preregistered commits and all
+frozen input hashes remain unchanged. The rational contraction inequalities
+and all 115 exclusion signs in each artifact were reread and verified.
+No scientific rerun, full suite, PDF/SVG build or external push.
+
 **Geometric stress compatibility diagnostic COMPLETE, no exclusion found:**
 [inequalities, numerical evidence and limits](gravity_geometric_stress_compatibility_result.md).
 Primary **24/24**, first artifact `095409f`; corrected direct hinge-Gram

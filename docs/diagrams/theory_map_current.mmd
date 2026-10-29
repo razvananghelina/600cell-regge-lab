@@ -41,7 +41,8 @@ flowchart TB
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
         NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
         NV["P-CENTERED-VERTEX-DUST<br/>temporal refinement alone fails"]
-        N7["P-WAVES<br/>stress tests nonviolating; reduced geometry OPEN"]
+        NFR["P-FROZEN-SHAPE-RAYS<br/>matter + common scale cannot repair either shape"]
+        N7["P-WAVES<br/>validated matter; constructive geometry OPEN"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -60,7 +61,7 @@ flowchart TB
         C11["CTRL-INTRINSIC-WEAK-REFINEMENT<br/>weak consistency, not fine stationarity"]
         C12["CTRL-MATERIAL-COARSE-DATA<br/>conserved mass; nonlinear spatial map"]
         C13["CTRL-MATERIAL-FLOW-COMPLETION<br/>old source embedded; free-flow equations explicit"]
-        C14["CTRL-MATERIAL-CURRENT-CARRIER<br/>both frozen metrics have unique interior matter"]
+        C14["CTRL-MATERIAL-CURRENT-CARRIER<br/>both unique material roots interval validated"]
         C15["CTRL-JOINT-CANONICAL<br/>coupled local numerical regularity; history open"]
     end
 
@@ -133,6 +134,8 @@ flowchart TB
     C14 -. finite matter, not joint evolution .-> N7
     C10 --> C15
     C14 --> C15
+    C14 --> NFR
+    NFR -. two shape rays excluded .-> N7
     C15 -. local inverse, not a history .-> N7
     C9 --> NV
     C6 --> NV
@@ -176,7 +179,7 @@ flowchart TB
 
     class F0,F1,L0 foundation;
     class H1,H4,H5,N1,N2,N4,N5,L1 accepted;
-    class H2,H3,H7,H9,N3,N6,NL,NS,NC,NH3,NQ,NV,S1,L2 noGo;
+    class H2,H3,H7,H9,N3,N6,NL,NS,NC,NH3,NQ,NV,NFR,S1,L2 noGo;
     class H6,H8,N6R,N8,D0,CL,S3,L3 open;
     class S2,L7 blocked;
     class N7,L4 active;

@@ -86,7 +86,8 @@ flowchart TB
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
         NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
         NV["P-CENTERED-VERTEX-DUST<br/>temporal refinement alone fails"]
-        N7["P-WAVES<br/>stress tests nonviolating; reduced geometry OPEN"]
+        NFR["P-FROZEN-SHAPE-RAYS<br/>matter + common scale cannot repair either shape"]
+        N7["P-WAVES<br/>validated matter; constructive geometry OPEN"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -104,7 +105,7 @@ flowchart TB
         C11["CTRL-INTRINSIC-WEAK-REFINEMENT<br/>weak consistency, not fine stationarity"]
         C12["CTRL-MATERIAL-COARSE-DATA<br/>conserved mass; nonlinear spatial map"]
         C13["CTRL-MATERIAL-FLOW-COMPLETION<br/>old source embedded; free-flow equations explicit"]
-        C14["CTRL-MATERIAL-CURRENT-CARRIER<br/>both frozen metrics have unique interior matter"]
+        C14["CTRL-MATERIAL-CURRENT-CARRIER<br/>both unique material roots interval validated"]
         C15["CTRL-JOINT-CANONICAL<br/>coupled local numerical regularity; history open"]
     end
 
@@ -176,6 +177,8 @@ flowchart TB
     C14 -. finite matter, not joint evolution .-> N7
     C10 --> C15
     C14 --> C15
+    C14 --> NFR
+    NFR -. two shape rays excluded .-> N7
     C15 -. local inverse, not a history .-> N7
     C9 --> NV
     C6 --> NV
@@ -205,7 +208,7 @@ flowchart TB
 
     class F0,F1 foundation;
     class H1,H4,H5,N1,N2,N4,N5 accepted;
-    class H2,H3,H7,H9,N3,N6,NL,NS,NC,NH3,NQ,NV,S1 noGo;
+    class H2,H3,H7,H9,N3,N6,NL,NS,NC,NH3,NQ,NV,NFR,S1 noGo;
     class H6,H8,N6R,N8,D0,CL,S3 open;
     class S2 blocked;
     class N7 active;
@@ -250,7 +253,7 @@ purple node is the only active calculation.
 | `CTRL-INTRINSIC-WEAK-REFINEMENT` | DERIVED | METHOD_CONTROL | Intrinsic same-metric subdivision preserves all coarse P1 constraint tests, but not fine stationarity; weak consistency alone does not select dynamics | [exact dictionary and limits](gravity/gravity_intrinsic_refinement_weak_constraint_result.md) |
 | `CTRL-MATERIAL-COARSE-DATA` | DERIVED | METHOD_CONTROL | Material mass survives metric changes; marked-edge preservation needs a nonlinear lift. Five declared-family geometric parameters remain, not five physical modes | [conditional data and non-selection](gravity/gravity_material_coarse_data_result.md) |
 | `CTRL-MATERIAL-FLOW-COMPLETION` | DERIVED | METHOD_CONTROL | The old source is exactly a restricted volume-flow action; releasing paths adds regular facet momentum equations. 53/53 plus independent 68/68. Finite coupled flow and history are not solved | [extension and missing equations](gravity/gravity_material_prism_completion_result.md) |
-| `CTRL-MATERIAL-CURRENT-CARRIER` | DERIVED | METHOD_CONTROL | All 96 cells at each frozen metric connect to nonzero incoming flux through 72 spacelike internal facets. Primary 21/21 and corrected independent 28/28 prove no zero cells; the global theorem then gives unique strictly timelike material stationarity. Minimizer coordinates and coupled geometry remain unsolved | [support theorem and limits](gravity/gravity_material_spacelike_support_result.md); [global theorem](gravity/gravity_material_global_convexity_result.md) |
+| `CTRL-MATERIAL-CURRENT-CARRIER` | DERIVED | METHOD_CONTROL | Both unique material roots are now constructed in rational 108-dimensional boxes of radius 1e-60; primary 13/13 and independent 22/22 certify contraction and strict future currents. Geometry remains unsolved | [validated roots](gravity/gravity_material_validated_minimizer_result.md); [global theorem](gravity/gravity_material_global_convexity_result.md) |
 | `CTRL-JOINT-CANONICAL` | DERIVED | METHOD_CONTROL | NUMERICAL LOCAL: the full coupled derivative is regular at the saved fine static seed in both orders, primary 28/28 and independent 13/13. Not an interval certificate or a positive-height history | [complete joint derivative and limits](gravity/gravity_joint_current_legendre_result.md) |
 | `R-FRIEDMANN` | PATTERN | PATTERN_CONTROL | Three refinement levels approach the homogeneous Friedmann acceleration; no convergence theorem | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
@@ -262,7 +265,8 @@ purple node is the only active calculation.
 | `P-H3-JACOBI-INTERTWINING` | DERIVED | BOUNDED_NO_GO | Complete simultaneous diagonalization of the current recurrence by intrinsic `H_3` is false; the two independent routes have 24 common resolved-mixing cells | [intertwining result](gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md) |
 | `P-FULL-QEP-NONEXPANSION` | DERIVED | BOUNDED_NO_GO | The direct quadratic-polynomial route resolves roots outside `|z|=23/20` in all 28 mandatory cells; universal frozen strong nonexpansion is false | [full-QEP result](gravity/gravity_600cell_current_full_qep_replication_result.md) |
 | `P-CENTERED-VERTEX-DUST` | DERIVED | BOUNDED_NO_GO | The small concave-sector centered successor fails the free-particle criterion and its signed variation per unit time stays nonzero; temporal refinement alone cannot repair it | [finite-step test](gravity/gravity_centered_vertex_test_result.md); [temporal limit](gravity/gravity_vertex_temporal_residual_result.md) |
-| `P-WAVES` | OPEN | ACTIVE_GATE | Both coupled methods remain 0/2. Material existence is proved. Positive-dust geometric stress and clock tests are nonviolating at both frozen shapes (24/24; direct audit 26/26). Next construct validated material minimizers and assess all 115 reduced geometric rows. History and waves remain open | [compatibility tests and limits](gravity/gravity_geometric_stress_compatibility_result.md); [material existence](gravity/gravity_material_spacelike_support_result.md) |
+| `P-FROZEN-SHAPE-RAYS` | DERIVED | BOUNDED_NO_GO | All 115 free geometric rows exclude zero after validated material elimination and the exact clock lift at each frozen shape. No current redistribution or common scale repairs either ray; other shapes remain open | [interval exclusion and scope](gravity/gravity_material_validated_minimizer_result.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | Both coupled methods remain 0/2. Material roots are validated and both frozen shape rays excluded (13/13; independent 22/22). Seek a constructive geometric correction or existence condition with all material Schur terms. History and waves remain open | [validated elimination and geometric next gate](gravity/gravity_material_validated_minimizer_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -378,7 +382,27 @@ It is not a no-go for Regge gravity or physical waves.
 
 ## Current decision path
 
-**2026-10-29 current priority -- actual reduced geometric residual:**
+The additional bounded no-go `P-FROZEN-SHAPE-RAYS` excludes exactly the
+two original iteration-24 normalized shapes at every positive common
+scale and every admissible current, with the original masses and clock.
+Its reopening condition is a separately justified change of dimensionless
+internal/new geometry preserving the old boundary family and action.
+Changing only currents, common scale or tolerances cannot reopen it.
+It excludes neither a shape neighbourhood nor the full boundary problem.
+
+**2026-10-29 current priority -- constructive geometry after two certified exclusions:**
+the [validated material construction](gravity/gravity_material_validated_minimizer_result.md)
+passes primary **13/13** and independent **22/22**, both first runs. Each
+unique material root has a rational 108-coordinate box of radius 1e-60.
+The only clock lift leaves all **115/115** free geometric rows nonzero
+at each normalized shape. The new bounded no-go P-FROZEN-SHAPE-RAYS
+therefore excludes those two rays under every admissible current and
+positive common scale, not other shapes or the full boundary problem.
+Next derive a constructive correction/existence condition in normalized
+geometry, retaining all mixed material terms. No old solver or material
+certificate is repeated. Evidence: `7b558d1`, `51f132f`, `4b895cd`, `e12464f`.
+
+**2026-10-29 preceding diagnostic -- necessary stress conditions:**
 the [stress-compatibility diagnostic](gravity/gravity_geometric_stress_compatibility_result.md)
 derives necessary inequalities from positive dust metric variation and
 the fixed clock. Primary **24/24** and corrected direct hinge-Gram audit

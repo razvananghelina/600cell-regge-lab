@@ -13,7 +13,14 @@ no-go results, repository-known controls, search aliases and the single
 active gate. The status note records the accepted checkpoint, complete
 hypotheses, exact artifact hashes and current numerical margins.
 
-Latest diagnostic: [geometric stress and clock compatibility](gravity/gravity_geometric_stress_compatibility_result.md),
+Latest result: [validated material roots and two excluded shape rays](gravity/gravity_material_validated_minimizer_result.md),
+primary **13/13**, independent **22/22**, both first runs. Each unique
+material root is enclosed in a rational box of radius 1e-60. All 115
+free geometric rows exclude zero after the unique clock lift. Matter
+redistribution and common rescaling cannot repair either frozen shape;
+a different dimensionless geometry and the full coupled history remain open.
+
+Preceding diagnostic: [geometric stress and clock compatibility](gravity/gravity_geometric_stress_compatibility_result.md),
 primary **24/24**, corrected direct-gravity audit **26/26**. Necessary
 positive-dust inequalities are derived; neither frozen shape is excluded.
 The first audit type-conversion failure is preserved. Next construct the

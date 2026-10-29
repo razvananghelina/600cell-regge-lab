@@ -1,11 +1,15 @@
 # Hard-dependency audit
 
-Date: 2026-08-24; updated 2026-09-08.
+Date: 2026-08-24; updated 2026-10-29.
+
+The current graph has **47 routes / 52 hard edges**. The added
+P-FROZEN-SHAPE-RAYS node records an interval-certified two-ray exclusion,
+with one concrete material-root input and a dotted obstruction to P-WAVES.
 
 The 2026-09-08 nonlinear preparation outcome is recorded under P-WAVES:
 0/2 pairs found by its capped procedure, not a family nonexistence theorem.
-It adds no constructor or hard dependency. The graph remains 46 routes /
-51 hard edges; P-WAVES is still the sole active gate. A failed solver
+It added no constructor or hard dependency. At that checkpoint the graph
+had 46 routes / 51 hard edges; P-WAVES is still the sole active gate. A failed solver
 procedure is not an upstream mathematical object needed to define waves.
 
 ## Purpose
@@ -21,7 +25,7 @@ which merely motivated, preceded, obstructed or calibrated another route is
 represented as a dotted control edge or omitted from `depends_on`.
 
 The complete machine-readable answer is the `dependency_edges` array in
-[`theory_map.json`](theory_map.json).  Every one of its `51` records now
+[`theory_map.json`](theory_map.json).  Every one of its `52` records now
 contains both:
 
 - `provides`: the object supplied by the source;
@@ -42,7 +46,7 @@ first, this pointwise derivative has no specified geometric evaluation
 point; without the second, its material and mixed blocks are undefined.
 Its connection to P-WAVES is dotted, because local regularity on this
 particular model is not a universal wave prerequisite or a solved history.
-The map now has 46 routes and 51 hard edges. Earlier counts below are
+At that stage the map had 46 routes and 51 hard edges. Earlier counts below are
 historical checkpoints.
 
 `CTRL-MATERIAL-CURRENT-CARRIER` has one hard input from the material-flow
@@ -130,6 +134,14 @@ duplicated in prose, so the verifier can detect missing, extra and duplicate
 records.
 
 ## Active-route consequence
+
+**2026-10-29 addition:** `P-FROZEN-SHAPE-RAYS` adds one solid input from
+`CTRL-MATERIAL-CURRENT-CARRIER`: it supplies the full affine current space
+and validated unique material roots needed to exclude ALL current choices
+on each normalized shape ray. Without those, a nonzero geometric residual
+would only exclude a trial state. This brings the current hard-edge count
+to 52. Its arrow to P-WAVES is dotted: excluding two shapes does not
+construct a different geometric solution or a physical wave background.
 
 The material-flow completion adds two concrete inputs. F-ACTION supplies
 the old source and normalization whose extension is being claimed;

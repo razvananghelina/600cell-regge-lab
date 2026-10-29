@@ -10,6 +10,14 @@ evidence.
 
 ## Current result
 
+**The material roots are validated, and both frozen shape rays are excluded:**
+primary **13/13** and independent interval audit **22/22** construct each
+unique material solution in a 108-coordinate box of radius 1e-60. After
+the unique clock scale lift, all **115/115** free geometric rows remain
+nonzero in each order. Neither saved shape can be repaired by changing
+matter or common scale. Different shapes and the full boundary problem
+remain open. See the [certificate and precise no-go scope](docs/gravity/gravity_material_validated_minimizer_result.md).
+
 **A geometric compatibility test is derived, but excludes neither saved
 shape:** positive dust implies a negative semidefinite gravitational test
 matrix and a fixed-clock energy inequality. Primary **24/24** and a direct
