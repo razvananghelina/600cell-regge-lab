@@ -14,10 +14,12 @@ import verify_gravity_material_dual_bound_adversarial as base
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-OUTPUT = HERE / "gravity_material_spacelike_support_adversarial.json"
+OUTPUT = HERE / "gravity_material_spacelike_support_adversarial_corrected.json"
 PROTOCOL = "docs/gravity/gravity_material_spacelike_support_adversarial_protocol.md"
+CORRECTION = "docs/gravity/gravity_material_spacelike_support_indexing_correction.md"
 FROZEN = dict(base.FROZEN)
 FROZEN.update({
+    "reproducible/gravity_material_spacelike_support_adversarial.json": "71c42d7d880004ec2068f1b69b718c165df05b016d4147ca01dfece1c4e49140",
     "reproducible/verify_gravity_material_dual_bound_adversarial.py": "df16877eff6dcd5a0b70d17cca5e2b27059cb7f0d11d78d4dd032775c012dd4f",
     "reproducible/gravity_material_spacelike_support.json": "e4877463d45c981517009060e3b939de0be20358161d0eb84123ff547bb6794b",
     "reproducible/verify_gravity_material_spacelike_support.py": "6b59856084487fdb471fdc02f1aada3098a7f433461be58e002e32421b6b1657",
@@ -92,19 +94,23 @@ def controls():
     check("CONTROL interval cofactor inverse encloses exact rational inverse", all(base.inside(base.I(GG.inv()[i, j]), base.box(H[i][j])) for i in range(4) for j in range(4)))
     check("CONTROL complete chain reaches each of its four cells", chain_coverage([True]*3) == {0, 1, 2, 3})
     check("CONTROL broken chain cannot certify cells beyond the break", chain_coverage([True, False, True]) == {2, 3})
+    mixed = [(1, 1), (3, 1), (7, 1), (15, 0), (15, 1)]
+    check("CONTROL cell identity ignores mask-first versus time-first storage order",
+          tuple(sorted(mixed)) != tuple(sorted(mixed, key=lambda v: (v[1], v[0])))
+          and frozenset(sorted(mixed)) == frozenset(sorted(mixed, key=lambda v: (v[1], v[0]))))
 
 
 def audit_order(tag):
     carrier, facets, normals, B, F0, _, q = base.unpack(tag)
     cells = [tuple(map(tuple, c)) for c in carrier["cells"]]
-    cids = {c: i for i, c in enumerate(cells)}
-    fids = {f: i for i, f in enumerate(facets)}
+    cids = {frozenset(c): i for i, c in enumerate(cells)}
+    fids = {frozenset(f): i for i, f in enumerate(facets)}
     stars = [[] for _ in facets]
     normal_rows = [[] for _ in facets]
     all_norms = []
     trace_ok = True
     for ci, cell in enumerate(cells):
-        fs = [fids[cell[:k]+cell[k+1:]] for k in range(5)]
+        fs = [fids[frozenset(cell[:k]+cell[k+1:])] for k in range(5)]
         N = s.Matrix.vstack(*(normals[k].T for k in fs[:4]))
         Ni = N.inv()
         BB = Ni*B[fs[:4], :]
@@ -140,9 +146,9 @@ def audit_order(tag):
         if tag.endswith("reverse"):
             masks.reverse()
         cc = [tuple(sorted([(m, 0) for m in masks[:k+1]]+[(m, 1) for m in masks[k:]])) for k in range(4)]
-        ids = [cids[c] for c in cc]
-        interfaces = [fids[tuple(sorted(set(cc[k]) & set(cc[k+1])))] for k in range(3)]
-        bottom = fids[tuple(sorted((m, 0) for m in masks))]
+        ids = [cids[frozenset(c)] for c in cc]
+        interfaces = [fids[frozenset(cc[k]) & frozenset(cc[k+1])] for k in range(3)]
+        bottom = fids[frozenset((m, 0) for m in masks)]
         assert bottom in carrier["bottom"] and stars[bottom] == [ids[3]]
         assert all(set(stars[fid]) == {ids[k], ids[k+1]} for k, fid in enumerate(interfaces))
         reached = chain_coverage([f in spacelike for f in interfaces])
@@ -170,6 +176,7 @@ def main():
     record["input_hashes"] = {p: sha256((ROOT/p).read_bytes()).hexdigest() for p in FROZEN}
     record["source_sha256"] = sha256(Path(__file__).read_bytes()).hexdigest()
     record["protocol_sha256"] = sha256((ROOT/PROTOCOL).read_bytes()).hexdigest()
+    record["correction_sha256"] = sha256((ROOT/CORRECTION).read_bytes()).hexdigest()
     try:
         check("all frozen inputs and primary artifact preserved", record["input_hashes"] == FROZEN)
         controls()
