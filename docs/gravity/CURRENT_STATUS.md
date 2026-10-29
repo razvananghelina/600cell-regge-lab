@@ -1,6 +1,6 @@
 # Current gravity status
 
-Updated: 2026-09-09
+Updated: 2026-10-29
 
 This is the authoritative resume bookmark for the active gravity route.  Read
 `CLAUDE.md`, `docs/THEORY_MAP.md`, this file, `git status --short`, and the
@@ -9,6 +9,54 @@ acceptance from an uncommitted artifact, a dimension match, or a modular rank
 alone.
 
 ## Active route
+
+**Material existence at BOTH frozen metrics is now proved:**
+[support theorem and exact limits](gravity_material_spacelike_support_result.md).
+Primary **21/21** (`5ab997d`), corrected independent **28/28** (`7dc70ab`).
+At each original failed iteration-24 metric, 72 shared spacelike facets
+form 24 four-cell chains, each anchored by a fixed incoming mass 1/24.
+All **96/96 cells** are nonzero for EVERY feasible causal current.
+Combined with the accepted unique-minimum/no-nonzero-null theorem, this
+proves a unique strictly timelike solution of all 108 material equations.
+Its coordinates have not been computed and the saved currents are not
+declared stationary. The coupled **0/2 histories** verdict remains.
+
+The first independent attempt is preserved at `3383edc` (exit 1 after
+22 completed assertions). It failed in reverse vertex-order lookup;
+correction `8b4c40c` changes cell identity lookup only. Both successful
+artifacts and the failure are immutable. No computation is live.
+
+Next seek a useful compatibility/existence condition for the remaining
+115 geometric critical-point equations, retaining every mixed Schur term.
+Local material elimination is now justified at these metrics, without a
+quantified neighbourhood or evaluated minimizer. Do not repeat the support
+test, old objective bounds or either failed coupled search. A material-only
+construction may be preregistered if needed for justified geometric analysis.
+
+Targeted consolidation: theory map **17/17** (46 routes, 51 hard edges),
+layout **7/7**, actual registry-only guard **311 entries, 311 unique**.
+Both successful artifacts, their preregistered source commits and all frozen
+input hashes were rechecked without rerunning scientific scripts. The first
+failed audit and its original source remain preserved. No full suite or push.
+
+**Fixed-endpoint matter objective bounds are COMPLETE and corroborated:**
+[result, exact scope and next gate](gravity_material_dual_bound_result.md).
+Protocol/source `1c6359a`, first primary `1f6f3ae` (**24/24**, 5.226 s),
+independent binding `1fa7ffa`, first independent `3097f52` (**27/27**,
+2.738 s). Sessions 87102 and 28363 are terminal, exit 0. No solver ran.
+
+At the two original final FAILED direct-preparation metrics, the saved
+matter action can improve globally by at most **0.016522%** (forward) /
+**0.000073820%** (reverse). Exact rational annihilator certificates and
+100/140-digit outward intervals agree across different current, metric
+and cone constructions. No current or geometry changed. These are bounds
+on objective values ONLY, not current error, absence of dry cells, mixed
+derivatives or a coupled gravitational solution. Both old 0/2 outcomes
+remain unchanged. No actual new minimizer is claimed.
+
+The support/stationarity question left by these objective bounds is now
+resolved by the separate spacelike certificate above. The 115 geometric
+critical-point equations and physical correspondence remain open.
 
 **Fixed-geometry global matter theorem is COMPLETE and corroborated:**
 [result and full scope](gravity_material_global_convexity_result.md).
@@ -30,12 +78,13 @@ Where that minimizer is interior (including near the known static point),
 all 108 material variables may be eliminated with the mixed Schur terms,
 leaving 115 geometric critical-point conditions for Psi after the clock
 reduction. Psi is NOT a new physical action or a proved convex function.
-Next derive a checkable material support/dual certificate and a useful
-condition on geometric stationarity. No coupled solver, geometry census,
+The dual certificate bounds the objective; the later spacelike certificate
+settles support at the two frozen metrics. Geometric stationarity remains open.
+No coupled solver, geometry census,
 old control or full suite is running or should be restarted from this note.
 Do not accept zero-current cells by changing the frozen domain silently.
 
-Targeted consolidation checks: map **17/17** (46 routes, 51 hard edges),
+Earlier consolidation checks: map **17/17** (46 routes, 51 hard edges),
 layout **7/7**, actual registry-only guard **307 entries, 307 unique**.
 These are not a full-suite count. No scientific verifier was launched by
 the registry check. Both maps, Mermaid source and public summaries are

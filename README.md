@@ -10,6 +10,24 @@ evidence.
 
 ## Current result
 
+**Matter existence is now proved at both frozen failed geometries:**
+72 shared spacelike facets connect all 96 cells to fixed nonzero incoming
+mass in each schedule. Primary **21/21** and corrected independent **28/28**
+agree. Combined with the existing global theorem, this proves a unique
+strictly timelike material stationary solution at each metric, without
+computing its coordinates. The first audit indexing failure is preserved.
+The remaining 115 geometric equations and the **0/2 histories found**
+outcome are unchanged. See the [support proof and next gate](docs/gravity/gravity_material_spacelike_support_result.md).
+
+**Global material objective bounds are now certified on both failed endpoints:**
+at fixed geometry, the saved matter action can decrease by at most
+`0.016522%` / `0.000073820%` under all admissible current variations.
+Primary `24/24` and independent facet-integral/positive-matrix `27/27`
+agree, without changing a current or rerunning a solver. These are
+objective-value bounds, not current-error estimates, absence-of-vacuum
+proofs or coupled solutions. The **0/2 histories found** verdict remains.
+See the [certificate, scope and missing physics](docs/gravity/gravity_material_dual_bound_result.md).
+
 **Matter is now unique at fixed geometry, conditionally:** with every
 incoming mass fixed and at least one timelike feasible current, the
 unchanged matter action has one causal minimizer. It solves the original

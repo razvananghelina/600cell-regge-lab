@@ -13,7 +13,20 @@ no-go results, repository-known controls, search aliases and the single
 active gate. The status note records the accepted checkpoint, complete
 hypotheses, exact artifact hashes and current numerical margins.
 
-Latest mathematical result: [fixed-geometry matter uniqueness](gravity/gravity_material_global_convexity_result.md),
+Latest result: [material existence at both frozen metrics](gravity/gravity_material_spacelike_support_result.md),
+primary **21/21**, corrected independent **28/28**. Spacelike facet chains
+exclude zero cells throughout both causal feasible sets, closing the
+material stationarity gate using the existing global theorem. No minimizer
+coordinates or coupled history are computed. The first audit failure is
+preserved; the next question is the remaining geometric critical point.
+
+Preceding applied bound: [frozen-endpoint material objective certificates](gravity/gravity_material_dual_bound_result.md),
+primary `24/24`, independent `27/27`. The maximum possible action decrease
+is below `0.016522%` / `0.000073820%` at the two SAME failed geometries.
+No current or geometry was changed; this does not locate the minimizer,
+exclude zero cells or repair either failed coupled state.
+
+Preceding mathematical result: [fixed-geometry matter uniqueness](gravity/gravity_material_global_convexity_result.md),
 corrected `22/22`, independent `24/24`. Under the full feasibility/boundary
 hypotheses, original material stationarity exists iff the unique causal
 minimizer has no zero-current cell. Geometry and a history remain unsolved.

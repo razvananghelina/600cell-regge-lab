@@ -1,6 +1,6 @@
 # Authoritative theory map
 
-Updated: 2026-09-09
+Updated: 2026-10-29
 
 This is the navigation and duplication-control map for the active public
 600-cell Regge programme.  It is not a promotional summary.  Every route has
@@ -86,7 +86,7 @@ flowchart TB
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
         NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
         NV["P-CENTERED-VERTEX-DUST<br/>temporal refinement alone fails"]
-        N7["P-WAVES<br/>matter support and geometric critical point OPEN"]
+        N7["P-WAVES<br/>material existence proved; geometric critical point OPEN"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -104,7 +104,7 @@ flowchart TB
         C11["CTRL-INTRINSIC-WEAK-REFINEMENT<br/>weak consistency, not fine stationarity"]
         C12["CTRL-MATERIAL-COARSE-DATA<br/>conserved mass; nonlinear spatial map"]
         C13["CTRL-MATERIAL-FLOW-COMPLETION<br/>old source embedded; free-flow equations explicit"]
-        C14["CTRL-MATERIAL-CURRENT-CARRIER<br/>fixed-geometry matter unique; zero-cell test OPEN"]
+        C14["CTRL-MATERIAL-CURRENT-CARRIER<br/>both frozen metrics have unique interior matter"]
         C15["CTRL-JOINT-CANONICAL<br/>coupled local numerical regularity; history open"]
     end
 
@@ -250,7 +250,7 @@ purple node is the only active calculation.
 | `CTRL-INTRINSIC-WEAK-REFINEMENT` | DERIVED | METHOD_CONTROL | Intrinsic same-metric subdivision preserves all coarse P1 constraint tests, but not fine stationarity; weak consistency alone does not select dynamics | [exact dictionary and limits](gravity/gravity_intrinsic_refinement_weak_constraint_result.md) |
 | `CTRL-MATERIAL-COARSE-DATA` | DERIVED | METHOD_CONTROL | Material mass survives metric changes; marked-edge preservation needs a nonlinear lift. Five declared-family geometric parameters remain, not five physical modes | [conditional data and non-selection](gravity/gravity_material_coarse_data_result.md) |
 | `CTRL-MATERIAL-FLOW-COMPLETION` | DERIVED | METHOD_CONTROL | The old source is exactly a restricted volume-flow action; releasing paths adds regular facet momentum equations. 53/53 plus independent 68/68. Finite coupled flow and history are not solved | [extension and missing equations](gravity/gravity_material_prism_completion_result.md) |
-| `CTRL-MATERIAL-CURRENT-CARRIER` | DERIVED | METHOD_CONTROL | With geometry and every incoming mass fixed, matter is strictly convex and has a unique causal minimizer; an original material solution exists iff that minimizer has no zero-current cell. Corrected 22/22 plus independent 24/24; not a coupled history | [global theorem and limits](gravity/gravity_material_global_convexity_result.md); [earlier boundary theorem](gravity/gravity_material_canonical_boundary_result.md) |
+| `CTRL-MATERIAL-CURRENT-CARRIER` | DERIVED | METHOD_CONTROL | All 96 cells at each frozen metric connect to nonzero incoming flux through 72 spacelike internal facets. Primary 21/21 and corrected independent 28/28 prove no zero cells; the global theorem then gives unique strictly timelike material stationarity. Minimizer coordinates and coupled geometry remain unsolved | [support theorem and limits](gravity/gravity_material_spacelike_support_result.md); [global theorem](gravity/gravity_material_global_convexity_result.md) |
 | `CTRL-JOINT-CANONICAL` | DERIVED | METHOD_CONTROL | NUMERICAL LOCAL: the full coupled derivative is regular at the saved fine static seed in both orders, primary 28/28 and independent 13/13. Not an interval certificate or a positive-height history | [complete joint derivative and limits](gravity/gravity_joint_current_legendre_result.md) |
 | `R-FRIEDMANN` | PATTERN | PATTERN_CONTROL | Three refinement levels approach the homogeneous Friedmann acceleration; no convergence theorem | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
 | `S-SCALE-NOGO` | DERIVED | BOUNDED_NO_GO | The scale-covariant classical action cannot select an absolute nonzero tick | [scale-covariance theorem](gravity/gravity_600cell_tick_scale_covariance_result.md) |
@@ -262,7 +262,7 @@ purple node is the only active calculation.
 | `P-H3-JACOBI-INTERTWINING` | DERIVED | BOUNDED_NO_GO | Complete simultaneous diagonalization of the current recurrence by intrinsic `H_3` is false; the two independent routes have 24 common resolved-mixing cells | [intertwining result](gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md) |
 | `P-FULL-QEP-NONEXPANSION` | DERIVED | BOUNDED_NO_GO | The direct quadratic-polynomial route resolves roots outside `|z|=23/20` in all 28 mandatory cells; universal frozen strong nonexpansion is false | [full-QEP result](gravity/gravity_600cell_current_full_qep_replication_result.md) |
 | `P-CENTERED-VERTEX-DUST` | DERIVED | BOUNDED_NO_GO | The small concave-sector centered successor fails the free-particle criterion and its signed variation per unit time stays nonzero; temporal refinement alone cannot repair it | [finite-step test](gravity/gravity_centered_vertex_test_result.md); [temporal limit](gravity/gravity_vertex_temporal_residual_result.md) |
-| `P-WAVES` | OPEN | ACTIVE_GATE | Both direct and load-path methods found 0/2 pairs. The latter is corroborated (6/6 controls, 33/33 audit); no further solver before mathematical boundary-compatibility evidence. Joint history and physical waves remain open | [completed load-path result](gravity/gravity_joint_turning_load_continuation_result.md); [boundary question](gravity/gravity_joint_turning_boundary_compatibility_prior_art.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | Both coupled methods remain 0/2. Material existence is proved at the SAME two fixed metrics; local elimination retains every mixed term. Seek a useful compatibility/existence condition for the remaining 115 geometric equations. Joint history and waves remain open | [material existence and geometric next gate](gravity/gravity_material_spacelike_support_result.md); [completed load-path result](gravity/gravity_joint_turning_load_continuation_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -378,7 +378,22 @@ It is not a no-go for Regge gravity or physical waves.
 
 ## Current decision path
 
-**2026-09-09 current priority -- material support and geometric stationarity:**
+**2026-10-29 current priority -- geometric stationarity after material existence:**
+the [spacelike support theorem](gravity/gravity_material_spacelike_support_result.md)
+passes primary **21/21** and corrected independent **28/28** on both exact
+iteration-24 metrics. Each of 24 incoming masses anchors a four-cell chain
+through three strictly spacelike internal facets. All 96 cells are nonzero
+for every feasible causal current. The accepted global theorem then proves
+a unique strictly timelike solution of all 108 material equations.
+No minimizer coordinates or geometric root were computed. The first
+independent indexing failure is preserved and corrected without changing
+the problem. Local current elimination is justified here with all mixed
+Schur terms; a useful compatibility/existence condition for the remaining
+115 geometric equations is the next question. Both old coupled searches
+remain 0/2 and are not restarted. Evidence: `0d969ca`, `5ab997d`,
+`7670941`, preserved failure `3383edc`, correction `8b4c40c`, audit `7dc70ab`.
+
+**2026-09-09 preceding conditional material theorem:**
 the [global fixed-geometry matter theorem](gravity/gravity_material_global_convexity_result.md)
 passes corrected **22/22** and a distinct positive weighted-Stokes **24/24**.
 The first 20/22 implementation failure remains preserved. Under all stated
@@ -390,9 +405,9 @@ No actual minimizer on a new geometry or physical history was computed.
 Near an interior material solution, all 108 material variables can be
 eliminated with every mixed term, leaving 115 geometric critical-point
 conditions. That does not make the geometric functional convex or solve it.
-Next seek a checkable material support/dual certificate and a useful
-condition on the remaining geometric problem, not another unmotivated
-coupled root search. Evidence: protocol `11f13e5`, failure `8d2ea7f`,
+The subsequent objective and spacelike certificates close the frozen-metric
+support question; the geometric problem remains open. Evidence: protocol
+`11f13e5`, failure `8d2ea7f`,
 correction `3510da3`, primary `dd91d82`, binding `a4b60db`, audit `5f72b89`.
 
 **2026-09-09 preceding clock reduction, retained:**
