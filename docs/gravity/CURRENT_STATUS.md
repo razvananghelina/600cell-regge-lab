@@ -10,6 +10,33 @@ alone.
 
 ## Active route
 
+**Geometric stress compatibility diagnostic COMPLETE, no exclusion found:**
+[inequalities, numerical evidence and limits](gravity_geometric_stress_compatibility_result.md).
+Primary **24/24**, first artifact `095409f`; corrected direct hinge-Gram
+audit **26/26**, `9c38131`. All 225 gravitational test-matrix entries agree
+below 2.27e-89. Both matrices are numerically negative definite. Uniform
+clock, four-rank and proposed rational boundary-mass tests are nonviolating.
+This necessary test does not explain the old coupled failures and does not
+prove a solution. No interval exclusion or global optimizer proof is claimed.
+
+The first audit failed before the stronger test (14 completed assertions,
+execution incomplete), preserved at `3872931`. Correction `2928efa` only
+converts a symbolic integer before bit_count; corrected output is separate.
+All computations are terminal. Do not rerun this diagnostic or old solvers.
+
+Consolidation checks: map **17/17**, layout **7/7**, actual registry-only
+guard **313 unique entries**. All three execution-source hashes match
+their historical commits and all frozen input hashes remain unchanged.
+No full science suite, diagram build or push ran.
+
+Next construct the unique material minimizer on the SAME two metrics with
+validated error control, then evaluate the resulting 115 geometric rows.
+This would distinguish material adjustment from the remaining geometric
+residual and supply actual data for the accepted reduced problem. Keep
+all mixed Schur terms for any second derivative. A new prospective
+material-only protocol is required; no coupled search, changed shape or
+new boundary data follows automatically from these nonviolating tests.
+
 **Material existence at BOTH frozen metrics is now proved:**
 [support theorem and exact limits](gravity_material_spacelike_support_result.md).
 Primary **21/21** (`5ab997d`), corrected independent **28/28** (`7dc70ab`).

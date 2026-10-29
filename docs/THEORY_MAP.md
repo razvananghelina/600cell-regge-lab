@@ -86,7 +86,7 @@ flowchart TB
         NH3["P-H3-JACOBI-INTERTWINING<br/>simultaneous H3 modes: bounded no-go"]
         NQ["P-FULL-QEP-NONEXPANSION<br/>28/28 cells expand: bounded no-go"]
         NV["P-CENTERED-VERTEX-DUST<br/>temporal refinement alone fails"]
-        N7["P-WAVES<br/>material existence proved; geometric critical point OPEN"]
+        N7["P-WAVES<br/>stress tests nonviolating; reduced geometry OPEN"]
         N8["P-C<br/>limiting speed open"]
     end
 
@@ -262,7 +262,7 @@ purple node is the only active calculation.
 | `P-H3-JACOBI-INTERTWINING` | DERIVED | BOUNDED_NO_GO | Complete simultaneous diagonalization of the current recurrence by intrinsic `H_3` is false; the two independent routes have 24 common resolved-mixing cells | [intertwining result](gravity/gravity_600cell_current_h3_jacobi_intertwining_result.md) |
 | `P-FULL-QEP-NONEXPANSION` | DERIVED | BOUNDED_NO_GO | The direct quadratic-polynomial route resolves roots outside `|z|=23/20` in all 28 mandatory cells; universal frozen strong nonexpansion is false | [full-QEP result](gravity/gravity_600cell_current_full_qep_replication_result.md) |
 | `P-CENTERED-VERTEX-DUST` | DERIVED | BOUNDED_NO_GO | The small concave-sector centered successor fails the free-particle criterion and its signed variation per unit time stays nonzero; temporal refinement alone cannot repair it | [finite-step test](gravity/gravity_centered_vertex_test_result.md); [temporal limit](gravity/gravity_vertex_temporal_residual_result.md) |
-| `P-WAVES` | OPEN | ACTIVE_GATE | Both coupled methods remain 0/2. Material existence is proved at the SAME two fixed metrics; local elimination retains every mixed term. Seek a useful compatibility/existence condition for the remaining 115 geometric equations. Joint history and waves remain open | [material existence and geometric next gate](gravity/gravity_material_spacelike_support_result.md); [completed load-path result](gravity/gravity_joint_turning_load_continuation_result.md) |
+| `P-WAVES` | OPEN | ACTIVE_GATE | Both coupled methods remain 0/2. Material existence is proved. Positive-dust geometric stress and clock tests are nonviolating at both frozen shapes (24/24; direct audit 26/26). Next construct validated material minimizers and assess all 115 reduced geometric rows. History and waves remain open | [compatibility tests and limits](gravity/gravity_geometric_stress_compatibility_result.md); [material existence](gravity/gravity_material_spacelike_support_result.md) |
 | `P-C` | OPEN | OPEN_GATE | No effective limiting speed is derived | [scale and Jacobi limits](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-DIMENSIONAL-SOURCE` | OPEN | OPEN_GATE | No non-fitted dimensional and quantum normalization exists in the current scale-covariant classical theory | [scale no-go](gravity/gravity_600cell_tick_scale_covariance_result.md) |
 | `P-CONTINUUM-LIMIT` | OPEN | OPEN_GATE | The homogeneous three-level trend is only finite PATTERN evidence; no local physical continuum limit is derived | [refinement comparison](gravity/gravity_600cell_projected_refinement_acceleration_comparison_result.md) |
@@ -378,7 +378,21 @@ It is not a no-go for Regge gravity or physical waves.
 
 ## Current decision path
 
-**2026-10-29 current priority -- geometric stationarity after material existence:**
+**2026-10-29 current priority -- actual reduced geometric residual:**
+the [stress-compatibility diagnostic](gravity/gravity_geometric_stress_compatibility_result.md)
+derives necessary inequalities from positive dust metric variation and
+the fixed clock. Primary **24/24** and corrected direct hinge-Gram audit
+**26/26** agree on both matrices, each numerically negative definite.
+Uniform, four-rank and rational boundary-mass witnesses supply no violation.
+These are necessary tests, not existence or a global absence of obstructions.
+The first audit failed in symbolic-index conversion and is preserved.
+Next construct the unique material minimizer with error control on the
+same frozen metrics, then assess all 115 reduced geometric derivatives.
+No coupled solve, changed data or physical history is authorized by this
+diagnostic. Evidence: `8cf2dd8`, `095409f`, `b74db8d`, failure `3872931`,
+correction `2928efa`, audit `9c38131`. The overall goal remains OPEN.
+
+**2026-10-29 preceding result -- geometric stationarity after material existence:**
 the [spacelike support theorem](gravity/gravity_material_spacelike_support_result.md)
 passes primary **21/21** and corrected independent **28/28** on both exact
 iteration-24 metrics. Each of 24 incoming masses anchors a four-cell chain

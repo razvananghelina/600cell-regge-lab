@@ -10,6 +10,14 @@ evidence.
 
 ## Current result
 
+**A geometric compatibility test is derived, but excludes neither saved
+shape:** positive dust implies a negative semidefinite gravitational test
+matrix and a fixed-clock energy inequality. Primary **24/24** and a direct
+hinge audit **26/26** corroborate the numerical matrices. Stronger boundary
+mass tests also find no violation. This is a necessary-condition tool,
+not a solution or a no-go; the next task is a validated material minimizer
+and the resulting geometric residual. See the [result and limits](docs/gravity/gravity_geometric_stress_compatibility_result.md).
+
 **Matter existence is now proved at both frozen failed geometries:**
 72 shared spacelike facets connect all 96 cells to fixed nonzero incoming
 mass in each schedule. Primary **21/21** and corrected independent **28/28**

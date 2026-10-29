@@ -13,7 +13,14 @@ no-go results, repository-known controls, search aliases and the single
 active gate. The status note records the accepted checkpoint, complete
 hypotheses, exact artifact hashes and current numerical margins.
 
-Latest result: [material existence at both frozen metrics](gravity/gravity_material_spacelike_support_result.md),
+Latest diagnostic: [geometric stress and clock compatibility](gravity/gravity_geometric_stress_compatibility_result.md),
+primary **24/24**, corrected direct-gravity audit **26/26**. Necessary
+positive-dust inequalities are derived; neither frozen shape is excluded.
+The first audit type-conversion failure is preserved. Next construct the
+unique material minimizers with error control to assess the actual reduced
+geometric equations. No coupled history is accepted.
+
+Preceding result: [material existence at both frozen metrics](gravity/gravity_material_spacelike_support_result.md),
 primary **21/21**, corrected independent **28/28**. Spacelike facet chains
 exclude zero cells throughout both causal feasible sets, closing the
 material stationarity gate using the existing global theorem. No minimizer

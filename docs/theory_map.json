@@ -1301,7 +1301,7 @@
       "branch": "physics-gates",
       "status": "OPEN",
       "route_state": "ACTIVE_GATE",
-      "claim": "The earlier reduced-source recurrence and its bounded negatives retain their scopes. Both full-current coupled searches remain 0/2. The clock is eliminated exactly. At both original failed endpoint metrics, spacelike facet support (21/21 and corrected independent 28/28) plus the accepted global theorem now PROVES unique strictly timelike material stationarity. No minimizer coordinates, geometric root or history are computed. All 108 material variables can locally be eliminated at these metrics with mixed terms retained, leaving 115 geometric critical-point equations. Physical spatial frequency, gauge-invariant wave observables, dispersion and polarization count remain OPEN.",
+      "claim": "Both full-current coupled searches remain 0/2. The clock is eliminated and unique interior material stationarity is proved at both frozen endpoint metrics. The new positive-dust rank-one stress and clock inequalities are necessary, and their numerical tests find no obstruction (24/24; corrected direct-gravity 26/26). All 225 matrix entries agree below 2.27e-89; both matrices are negative definite numerically, and uniform, four-rank and rational boundary-mass tests are nonviolating. This is not sufficient compatibility, interval exclusion or a solution. The next construction is validated material minimizers and all 115 reduced geometric rows, retaining mixed derivatives. History and physical waves remain OPEN.",
       "scope": "Derive a physical constraint quotient or gauge-invariant tensor/curvature observable carrier and an action-derived spatial operator on the same carrier before pairing temporal roots with a wavenumber. Then classify unit-circle roots and long-wavelength dispersion without deleting the already certified expanding directions. Later-slab nonautonomous stability and refinement remain separate required interpretation tests.",
       "hypotheses": [
         "NH-SECOND-TANGENT",
@@ -1311,6 +1311,14 @@
         "for a physical rather than structural interpretation, an independently derived invariant observable or physical constraint carrier and spatial operator"
       ],
       "evidence": [
+        "docs/gravity/gravity_geometric_stress_compatibility_result.md",
+        "docs/gravity/gravity_geometric_stress_compatibility_prior_art.md",
+        "docs/gravity/gravity_geometric_stress_compatibility_protocol.md",
+        "docs/gravity/gravity_geometric_stress_compatibility_adversarial_protocol.md",
+        "docs/gravity/gravity_geometric_stress_compatibility_type_correction.md",
+        "reproducible/gravity_geometric_stress_compatibility.json",
+        "reproducible/gravity_geometric_stress_compatibility_adversarial.json",
+        "reproducible/gravity_geometric_stress_compatibility_adversarial_corrected.json",
         "docs/gravity/gravity_material_spacelike_support_result.md",
         "docs/gravity/gravity_material_spacelike_support_prior_art.md",
         "docs/gravity/gravity_material_spacelike_support_protocol.md",
@@ -1385,9 +1393,12 @@
         "unit clock pivot shooting scale not an action variable",
         "naive substituted action false stationary point",
         "fixed geometry material unique minimizer zero cell obstruction",
-        "Psi 115 geometric critical point after 108 current elimination", "spacelike facet support propagation nonzero current", "72 spacelike interfaces 24 staircase chains interior material existence"
+        "Psi 115 geometric critical point after 108 current elimination", "spacelike facet support propagation nonzero current", "72 spacelike interfaces 24 staircase chains interior material existence",
+        "rank one metric stress variation positive dust negative semidefinite geometric matrix",
+        "fixed clock Cauchy Schwarz energy bound all uniform scales",
+        "boundary mass simplex face average rational witness four rank quadratic constraint"
       ],
-      "next_test": "Seek a useful compatibility/existence condition for the remaining 115 geometric critical-point equations, or an explicitly justified prescription for free boundary data. Fixed-metric material existence is now proved; a validated material-only construction on those same metrics may be preregistered when needed for justified geometric analysis. Retain all mixed Schur terms and original physical gluing conditions. No quantified neighbourhood, conditioning, convexity of Psi or geometric critical point is established. Both coupled searches remain CLOSED at 0/2, not a nonexistence theorem. Do not rerun the completed support gate, restart a coupled search without new mathematical motivation, choose favorable geometry or treat Psi as a physical wave action. M and T0 remain inputs."
+      "next_test": "Preregister a validated material-only construction at the SAME two frozen metrics, whose unique interior minimizers are proved, then evaluate all 115 reduced geometric derivatives with error control. The completed stress/clock diagnostic supplies no obstruction and is not repeated. Retain all mixed Schur terms for second derivatives and original gluing conditions. No quantified neighbourhood, conditioning, convexity of Psi or geometric root is established. Both coupled searches remain CLOSED at 0/2, not nonexistence. No changed shape, arbitrary boundary data or further coupled solver without new mathematical motivation. M and T0 remain inputs."
     },
     {
       "id": "P-H3-JACOBI-INTERTWINING",
